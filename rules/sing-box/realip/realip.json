@@ -1,0 +1,32 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "captive.apple.com",
+        "dns.msftncsi.com",
+        "ipv6.msftconnecttest.com",
+        "time-ios.apple.com",
+        "time-macos.apple.com",
+        "time.apple.com",
+        "time.windows.com",
+        "www.msftconnecttest.com"
+      ],
+      "domain_suffix": [
+        "example",
+        "example.com",
+        "example.net",
+        "example.org",
+        "home.arpa",
+        "invalid",
+        "ipv4only.arpa",
+        "local",
+        "localhost",
+        "onion",
+        "resolver.arpa",
+        "service.arpa",
+        "test"
+      ]
+    }
+  ]
+}

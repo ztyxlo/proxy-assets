@@ -1,0 +1,21 @@
+{
+  "version": 5,
+  "rules": [
+    {
+      "domain": [
+        "news-app-events.apple.com",
+        "news-assets.apple.com",
+        "news-client.apple.com",
+        "news-edge.apple.com",
+        "news-events.apple.com",
+        "news-nar-aud.apple.com",
+        "news-sports-events.apple.com",
+        "news-todayconfig-edge.apple.com",
+        "newsletter-edge.apple.com"
+      ],
+      "domain_suffix": [
+        "apple.news"
+      ]
+    }
+  ]
+}

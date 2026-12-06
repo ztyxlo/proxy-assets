@@ -1,0 +1,17 @@
+# Client: mihomo
+# Rule Name: united-states
+# Rule Type: domain
+# Total Rules: 10
+# Generated At: 2026-12-07 00:50:13 +0800
+
+payload:
+  - +.apple.news
+  - news-app-events.apple.com
+  - news-assets.apple.com
+  - news-client.apple.com
+  - news-edge.apple.com
+  - news-events.apple.com
+  - news-nar-aud.apple.com
+  - news-sports-events.apple.com
+  - news-todayconfig-edge.apple.com
+  - newsletter-edge.apple.com

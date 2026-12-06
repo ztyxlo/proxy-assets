@@ -1,0 +1,27 @@
+# Client: mihomo
+# Rule Name: realip
+# Rule Type: all-in-one (classical)
+# Total Rules: 21
+# Generated At: 2026-12-07 00:50:11 +0800
+
+DOMAIN,captive.apple.com
+DOMAIN,dns.msftncsi.com
+DOMAIN,ipv6.msftconnecttest.com
+DOMAIN,time-ios.apple.com
+DOMAIN,time-macos.apple.com
+DOMAIN,time.apple.com
+DOMAIN,time.windows.com
+DOMAIN,www.msftconnecttest.com
+DOMAIN-SUFFIX,example
+DOMAIN-SUFFIX,example.com
+DOMAIN-SUFFIX,example.net
+DOMAIN-SUFFIX,example.org
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,invalid
+DOMAIN-SUFFIX,ipv4only.arpa
+DOMAIN-SUFFIX,local
+DOMAIN-SUFFIX,localhost
+DOMAIN-SUFFIX,onion
+DOMAIN-SUFFIX,resolver.arpa
+DOMAIN-SUFFIX,service.arpa
+DOMAIN-SUFFIX,test

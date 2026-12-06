@@ -1,0 +1,9 @@
+# Client: mihomo
+# Rule Name: webtoon
+# Rule Type: domain
+# Total Rules: 3
+# Generated At: 2026-12-07 00:50:13 +0800
+
++.webtoon-phinf.pstatic.net
++.webtoons-static.pstatic.net
++.webtoons.com
