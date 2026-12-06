@@ -1,0 +1,22 @@
+name: Update Rules
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3 10 * * *"
+  push:
+    paths:
+      - ".build/defs/rules/**"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build and sync rules
+        run: bash .build/scripts/build-rules.sh --sync

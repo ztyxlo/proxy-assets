@@ -1,0 +1,120 @@
+bypass: {}
+
+realip: {}
+
+global:
+  includes: {}
+  excludes:
+    domain-set:
+      - "*"
+
+rules:
+  direct:
+    domain-set:
+      remote:
+        mrd-site-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list
+      inline:
+        - dns.msftncsi.com
+        - www.msftconnecttest.com
+        - ipv6.msftconnecttest.com
+        - time.windows.com
+        - captive.apple.com
+        - time-ios.apple.com
+        - time.apple.com
+        - time-macos.apple.com
+    rule-set:
+      remote:
+        mrd-ip-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.list
+      inline:
+        - PROCESS-NAME,LocalSend
+
+  direct-china: {}
+
+  reject:
+    domain-set:
+      remote:
+        db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt
+
+  reject-china:
+    domain-set:
+      remote:
+        aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
+
+  united-states:
+    domain-set:
+      inline:
+        - .apple.news
+        - news-app-events.apple.com
+        - news-assets.apple.com
+        - news-client.apple.com
+        - news-edge.apple.com
+        - news-events.apple.com
+        - news-nar-aud.apple.com
+        - news-sports-events.apple.com
+        - news-todayconfig-edge.apple.com
+        - newsletter-edge.apple.com
+
+  youtube:
+    domain-set:
+      remote:
+        mrd-site-youtube: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
+
+  netflix:
+    domain-set:
+      remote:
+        mrd-site-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list
+    rule-set:
+      remote:
+        mrd-ip-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list
+
+  spotify:
+    domain-set:
+      remote:
+        mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+
+  webtoon:
+    domain-set:
+      inline:
+        - .webtoons.com
+        - .webtoon-phinf.pstatic.net
+        - .webtoons-static.pstatic.net
+
+  paypal:
+    domain-set:
+      remote:
+        mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
+
+  crypto:
+    domain-set:
+      remote:
+        mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list
+        mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.list
+        mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huobi.list
+      inline:
+        - .hyperliquid.xyz
+
+  telegram:
+    domain-set:
+      remote:
+        mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+    rule-set:
+      remote:
+        mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
+
+  github:
+    domain-set:
+      remote:
+        mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
+
+  steam:
+    domain-set:
+      remote:
+        mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
+
+  final-china:
+    domain-set:
+      remote:
+        mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
+    rule-set:
+      remote:
+        mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list

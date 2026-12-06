@@ -1,0 +1,145 @@
+bypass: {}
+
+global:
+  includes: {}
+  excludes:
+    domain:
+      - "*"
+
+rules:
+  realip:
+    domain:
+      inline:
+        - +.home.arpa
+        - +.ipv4only.arpa
+        - +.resolver.arpa
+        - +.service.arpa
+        - +.example
+        - +.example.com
+        - +.example.net
+        - +.example.org
+        - +.invalid
+        - +.local
+        - +.localhost
+        - +.onion
+        - +.test
+        - dns.msftncsi.com
+        - www.msftconnecttest.com
+        - ipv6.msftconnecttest.com
+        - time.windows.com
+        - captive.apple.com
+        - time-ios.apple.com
+        - time.apple.com
+        - time-macos.apple.com
+
+  direct:
+    domain:
+      remote:
+        mrd-site-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list
+      inline:
+        - dns.msftncsi.com
+        - www.msftconnecttest.com
+        - ipv6.msftconnecttest.com
+        - time.windows.com
+        - captive.apple.com
+        - time-ios.apple.com
+        - time.apple.com
+        - time-macos.apple.com
+    ipcidr:
+      remote:
+        mrd-ip-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/private.list
+    classical:
+      inline:
+        - PROCESS-NAME,localsend_app.exe
+        - PROCESS-NAME,qbittorrent.exe
+
+  direct-china: {}
+
+  reject:
+    domain:
+      remote:
+        db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt
+
+  reject-china:
+    domain:
+      remote:
+        aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
+
+  united-states:
+    domain:
+      inline:
+        - +.apple.news
+        - news-app-events.apple.com
+        - news-assets.apple.com
+        - news-client.apple.com
+        - news-edge.apple.com
+        - news-events.apple.com
+        - news-nar-aud.apple.com
+        - news-sports-events.apple.com
+        - news-todayconfig-edge.apple.com
+        - newsletter-edge.apple.com
+
+  youtube:
+    domain:
+      remote:
+        mrd-site-youtube: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
+
+  netflix:
+    domain:
+      remote:
+        mrd-site-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.list
+    ipcidr:
+      remote:
+        mrd-ip-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.list
+
+  spotify:
+    domain:
+      remote:
+        mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+
+  webtoon:
+    domain:
+      inline:
+        - +.webtoons.com
+        - +.webtoon-phinf.pstatic.net
+        - +.webtoons-static.pstatic.net
+
+  paypal:
+    domain:
+      remote:
+        mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
+
+  crypto:
+    domain:
+      remote:
+        mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list
+        mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.list
+        mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huobi.list
+      inline:
+        - +.hyperliquid.xyz
+
+  telegram:
+    domain:
+      remote:
+        mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+    ipcidr:
+      remote:
+        mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
+
+  github:
+    domain:
+      remote:
+        mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
+
+  steam:
+    domain:
+      remote:
+        mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
+
+  final-china:
+    domain:
+      remote:
+        mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
+    ipcidr:
+      remote:
+        mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list

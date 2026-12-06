@@ -1,0 +1,128 @@
+bypass: {}
+
+global:
+  includes: {}
+  excludes:
+    - domain:
+        - "*"
+
+rules:
+  realip:
+    inline:
+      - domain_suffix:
+          - home.arpa
+          - ipv4only.arpa
+          - resolver.arpa
+          - service.arpa
+          - example
+          - example.com
+          - example.net
+          - example.org
+          - invalid
+          - local
+          - localhost
+          - onion
+          - test
+        domain:
+          - dns.msftncsi.com
+          - www.msftconnecttest.com
+          - ipv6.msftconnecttest.com
+          - time.windows.com
+          - captive.apple.com
+          - time-ios.apple.com
+          - time.apple.com
+          - time-macos.apple.com
+
+  direct:
+    remote:
+      mrd-site-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/private.json
+      mrd-ip-private: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/private.json
+    inline:
+      - domain:
+          - dns.msftncsi.com
+          - www.msftconnecttest.com
+          - ipv6.msftconnecttest.com
+          - time.windows.com
+          - captive.apple.com
+          - time-ios.apple.com
+          - time.apple.com
+          - time-macos.apple.com
+      - process_name:
+          - localsend_app.exe
+          - qbittorrent.exe
+
+  direct-china: {}
+
+  reject:
+    remote:
+      db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt
+
+  reject-china:
+    remote:
+      aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
+
+  united-states:
+    inline:
+      - domain_suffix:
+          - apple.news
+        domain:
+          - news-app-events.apple.com
+          - news-assets.apple.com
+          - news-client.apple.com
+          - news-edge.apple.com
+          - news-events.apple.com
+          - news-nar-aud.apple.com
+          - news-sports-events.apple.com
+          - news-todayconfig-edge.apple.com
+          - newsletter-edge.apple.com
+
+  youtube:
+    remote:
+      mrd-site-youtube: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/youtube.json
+
+  netflix:
+    remote:
+      mrd-site-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/netflix.json
+      mrd-ip-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.json
+
+  spotify:
+    remote:
+      mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/spotify.json
+
+  webtoon:
+    inline:
+      - domain_suffix:
+          - webtoons.com
+          - webtoon-phinf.pstatic.net
+          - webtoons-static.pstatic.net
+
+  paypal:
+    remote:
+      mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/paypal.json
+
+  crypto:
+    remote:
+      mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/binance.json
+      mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/okx.json
+      mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/huobi.json
+    inline:
+      - domain_suffix:
+          - hyperliquid.xyz
+
+  telegram:
+    remote:
+      mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.json
+      mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.json
+
+  github:
+    remote:
+      mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.json
+
+  steam:
+    remote:
+      mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.json
+
+  final-china:
+    remote:
+      mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.json
+      mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.json

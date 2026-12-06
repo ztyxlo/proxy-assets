@@ -1,0 +1,28 @@
+icons:
+  brands:
+    youtube: https://cdn.worldvectorlogo.com/logos/youtube-icon-8.svg
+    netflix: https://cdn.worldvectorlogo.com/logos/netflix-logo-icon.svg
+    spotify: https://cdn.worldvectorlogo.com/logos/spotify-2.svg
+    webtoon: https://cdn.worldvectorlogo.com/logos/webtoon-logo.svg
+    paypal: https://cdn.worldvectorlogo.com/logos/paypal-4.svg
+    binance: https://cdn.worldvectorlogo.com/logos/binance-logo.svg
+    telegram: https://cdn.worldvectorlogo.com/logos/telegram-2019-logo.svg
+
+  flags:
+    switzerland: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ch.svg
+    germany: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/de.svg
+    australia: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/au.svg
+    hong-kong: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/hk.svg
+    netherlands: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nl.svg
+    singapore: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/sg.svg
+    united-kingdom: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/gb.svg
+    united-states: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg
+    korea: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/kr.svg
+    japan: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/jp.svg
+    france: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg
+    india: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/in.svg
+    taiwan: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/tw.svg
+
+  misc:
+    plug: https://uxwing.com/wp-content/themes/uxwing/download/computers-mobile-hardware/connected-plug-icon.svg
+    unplug: https://uxwing.com/wp-content/themes/uxwing/download/computers-mobile-hardware/disconnect-plug-icon.svg

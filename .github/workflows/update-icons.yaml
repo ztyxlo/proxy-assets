@@ -1,0 +1,20 @@
+name: Update Icons
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".build/defs/icons.yaml"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Build and sync icons
+        run: bash .build/scripts/build-icons.sh --sync
