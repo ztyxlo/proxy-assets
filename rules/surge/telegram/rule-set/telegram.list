@@ -2,7 +2,7 @@
 # Rule Name: telegram
 # Rule Type: rule-set
 # Total Rules: 12
-# Generated At: 2026-12-07 00:50:26 +0800
+# Generated At: 2026-12-07 19:08:40 +0800
 
 IP-CIDR,149.154.160.0/20
 IP-CIDR,185.76.151.0/24

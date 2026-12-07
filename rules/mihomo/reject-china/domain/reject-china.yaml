@@ -2,7 +2,7 @@
 # Rule Name: reject-china
 # Rule Type: domain
 # Total Rules: 108784
-# Generated At: 2026-12-07 00:50:12 +0800
+# Generated At: 2026-12-07 19:08:25 +0800
 
 payload:
   - 0.myikas.com
