@@ -2,7 +2,7 @@
 # Rule Name: netflix
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 146
-# Generated At: 2026-12-07 19:08:40 +0800
+# Generated At: 2026-12-09 07:55:31 +0800
 
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,netflix.ca
