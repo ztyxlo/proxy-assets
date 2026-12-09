@@ -2,7 +2,7 @@
 # Rule Name: realip
 # Rule Type: all-in-one (classical)
 # Total Rules: 21
-# Generated At: 2026-12-09 07:55:10 +0800
+# Generated At: 2026-12-09 19:38:37 +0800
 
 DOMAIN,captive.apple.com
 DOMAIN,dns.msftncsi.com
