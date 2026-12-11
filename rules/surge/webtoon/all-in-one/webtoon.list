@@ -2,7 +2,7 @@
 # Rule Name: webtoon
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 3
-# Generated At: 2026-12-10 19:39:08 +0800
+# Generated At: 2026-12-11 19:29:11 +0800
 
 DOMAIN-SUFFIX,webtoon-phinf.pstatic.net
 DOMAIN-SUFFIX,webtoons-static.pstatic.net
