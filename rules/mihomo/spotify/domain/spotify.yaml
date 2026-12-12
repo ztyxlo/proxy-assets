@@ -2,7 +2,7 @@
 # Rule Name: spotify
 # Rule Type: domain
 # Total Rules: 28
-# Generated At: 2026-12-11 19:29:04 +0800
+# Generated At: 2026-12-12 18:58:23 +0800
 
 payload:
   - +.byspotify.com

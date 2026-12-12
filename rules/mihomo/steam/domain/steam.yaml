@@ -2,7 +2,7 @@
 # Rule Name: steam
 # Rule Type: domain
 # Total Rules: 61
-# Generated At: 2026-12-11 19:29:04 +0800
+# Generated At: 2026-12-12 18:58:23 +0800
 
 payload:
   - +.client-update.queniuqe.com

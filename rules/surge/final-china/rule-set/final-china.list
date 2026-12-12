@@ -2,7 +2,7 @@
 # Rule Name: final-china
 # Rule Type: rule-set
 # Total Rules: 5424
-# Generated At: 2026-12-11 19:29:11 +0800
+# Generated At: 2026-12-12 18:58:31 +0800
 
 IP-CIDR,1.1.8.0/24
 IP-CIDR,1.116.0.0/15

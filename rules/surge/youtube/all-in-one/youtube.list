@@ -2,7 +2,7 @@
 # Rule Name: youtube
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 178
-# Generated At: 2026-12-11 19:29:11 +0800
+# Generated At: 2026-12-12 18:58:32 +0800
 
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,ads.youtube.com

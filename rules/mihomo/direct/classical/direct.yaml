@@ -2,7 +2,7 @@
 # Rule Name: direct
 # Rule Type: classical
 # Total Rules: 2
-# Generated At: 2026-12-11 19:29:01 +0800
+# Generated At: 2026-12-12 18:58:20 +0800
 
 payload:
   - PROCESS-NAME,localsend_app.exe
