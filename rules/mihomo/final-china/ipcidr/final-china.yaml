@@ -2,7 +2,7 @@
 # Rule Name: final-china
 # Rule Type: ipcidr
 # Total Rules: 5431
-# Generated At: 2026-12-14 19:51:12 +0800
+# Generated At: 2026-12-15 19:34:13 +0800
 
 payload:
   - 1.1.8.0/24

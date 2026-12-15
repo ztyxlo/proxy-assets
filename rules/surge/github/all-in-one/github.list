@@ -2,7 +2,7 @@
 # Rule Name: github
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 66
-# Generated At: 2026-12-14 19:51:25 +0800
+# Generated At: 2026-12-15 19:34:33 +0800
 
 DOMAIN,copilot-proxy.githubusercontent.com
 DOMAIN,copilot-telemetry-service.githubusercontent.com
