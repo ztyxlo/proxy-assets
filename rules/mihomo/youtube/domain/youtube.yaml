@@ -2,7 +2,7 @@
 # Rule Name: youtube
 # Rule Type: domain
 # Total Rules: 179
-# Generated At: 2026-12-18 18:38:27 +0800
+# Generated At: 2026-12-19 18:27:36 +0800
 
 payload:
   - +.ads.youtube.com
