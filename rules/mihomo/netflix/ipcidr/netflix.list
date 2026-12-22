@@ -2,7 +2,7 @@
 # Rule Name: netflix
 # Rule Type: ipcidr
 # Total Rules: 122
-# Generated At: 2026-12-21 18:46:52 +0800
+# Generated At: 2026-12-22 18:43:09 +0800
 
 108.175.32.0/20
 185.2.220.0/22
