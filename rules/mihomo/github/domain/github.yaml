@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: github
 # Rule Type: domain
-# Total Rules: 66
-# Generated At: 2026-12-23 18:44:09 +0800
+# Total Rules: 64
+# Generated At: 2026-12-24 18:48:30 +0800
 
 payload:
   - +.atom.io
@@ -38,10 +38,8 @@ payload:
   - +.opensource.guide
   - +.repo.new
   - +.thegithubshop.com
-  - copilot-proxy.githubusercontent.com
   - copilot-telemetry-service.githubusercontent.com
   - copilot-telemetry.githubusercontent.com
-  - copilot-workspace.githubnext.com
   - copilotprodattachments.blob.core.windows.net
   - github-api.arkoselabs.com
   - github-cloud.s3.amazonaws.com
