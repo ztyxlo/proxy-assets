@@ -1,9 +1,6 @@
-bypass: {}
-
 global:
-  includes: {}
-  excludes:
-    domain:
+  domain:
+    excludes:
       - "*"
 
 rules:
@@ -53,19 +50,17 @@ rules:
         - PROCESS-NAME,localsend_app.exe
         - PROCESS-NAME,qbittorrent.exe
 
-  direct-china: {}
+  direct-cn: {}
 
   reject:
     domain:
       remote:
         db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt
 
-  reject-china:
+  reject-cn:
     domain:
       remote:
         aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
-
-  united-states: {}
 
   youtube:
     domain:
@@ -87,10 +82,8 @@ rules:
 
   webtoon:
     domain:
-      inline:
-        - +.webtoons.com
-        - +.webtoon-phinf.pstatic.net
-        - +.webtoons-static.pstatic.net
+      remote:
+        mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/naver.list
 
   paypal:
     domain:
@@ -124,7 +117,37 @@ rules:
       remote:
         mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
 
-  final-china:
+  comics-cn:
+    domain:
+      remote:
+        mrd-site-manhuaren: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/manhuaren.list
+      inline:
+        - +.copy5000.com
+        - +.hisoman.com
+        - +.m.g-mh.org
+        - +.baozimh.org
+        - +.cloudme.one
+        - +.tomereader.cc
+        - +.hipmh.com
+        - +.hippescans.com
+        - +.xipmh.com
+        - +.idxbase.com
+        - +.hipmh.top
+        - +.s3file.top
+        - +.s3imgs.top
+
+  comics:
+    domain:
+      remote:
+        mrd-site-copymanga: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/copymanga.list
+        mrd-site-manhuagui: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/manhuagui.list
+        mrd-site-manhuaren: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/manhuaren.list
+      inline:
+        - +.soman.com
+        - +.mangabz.com
+        - +.komiic.com
+
+  final-cn:
     domain:
       remote:
         mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.list
