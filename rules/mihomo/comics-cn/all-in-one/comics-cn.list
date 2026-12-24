@@ -1,0 +1,29 @@
+# Client: mihomo
+# Rule Name: comics-cn
+# Rule Type: all-in-one (classical)
+# Total Rules: 23
+# Generated At: 2026-12-24 19:27:54 +0800
+
+DOMAIN-SUFFIX,1kkk.com
+DOMAIN-SUFFIX,baozimh.org
+DOMAIN-SUFFIX,cdndm5.com
+DOMAIN-SUFFIX,cloudme.one
+DOMAIN-SUFFIX,copy5000.com
+DOMAIN-SUFFIX,dm5.cn
+DOMAIN-SUFFIX,dm5.com
+DOMAIN-SUFFIX,dm9.com
+DOMAIN-SUFFIX,gmanhua.com
+DOMAIN-SUFFIX,hipmh.com
+DOMAIN-SUFFIX,hipmh.top
+DOMAIN-SUFFIX,hippescans.com
+DOMAIN-SUFFIX,hisoman.com
+DOMAIN-SUFFIX,hkmanga.com
+DOMAIN-SUFFIX,idxbase.com
+DOMAIN-SUFFIX,m.g-mh.org
+DOMAIN-SUFFIX,manben.com
+DOMAIN-SUFFIX,manbenapi.com
+DOMAIN-SUFFIX,manhuaren.com
+DOMAIN-SUFFIX,s3file.top
+DOMAIN-SUFFIX,s3imgs.top
+DOMAIN-SUFFIX,tomereader.cc
+DOMAIN-SUFFIX,xipmh.com

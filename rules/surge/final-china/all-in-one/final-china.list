@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: final-china
 # Rule Type: all-in-one (rule-set)
-# Total Rules: 114085
-# Generated At: 2026-12-24 18:48:45 +0800
+# Total Rules: 114095
+# Generated At: 2026-12-24 19:28:09 +0800
 
 DOMAIN,account-cn.alibabacloud.com
 DOMAIN,ads3-normal-hl.zijieapi.com
@@ -1444,6 +1444,7 @@ DOMAIN-SUFFIX,123aoe.com
 DOMAIN-SUFFIX,123baofeng.com
 DOMAIN-SUFFIX,123bo.com
 DOMAIN-SUFFIX,123boligang.com
+DOMAIN-SUFFIX,123cha.com
 DOMAIN-SUFFIX,123clouddisk.com
 DOMAIN-SUFFIX,123clouddrive.net
 DOMAIN-SUFFIX,123du.cc
@@ -8015,6 +8016,7 @@ DOMAIN-SUFFIX,95007.com
 DOMAIN-SUFFIX,95013.com
 DOMAIN-SUFFIX,95015.com
 DOMAIN-SUFFIX,95021.com
+DOMAIN-SUFFIX,95081.com
 DOMAIN-SUFFIX,950901.com
 DOMAIN-SUFFIX,95095.com
 DOMAIN-SUFFIX,95105105.com
@@ -9952,6 +9954,7 @@ DOMAIN-SUFFIX,air-matters.io
 DOMAIN-SUFFIX,air-world.com
 DOMAIN-SUFFIX,air.cc
 DOMAIN-SUFFIX,airacm.com
+DOMAIN-SUFFIX,airasia.com
 DOMAIN-SUFFIX,airbft.com
 DOMAIN-SUFFIX,airboo.com
 DOMAIN-SUFFIX,airchangan.com
@@ -16599,6 +16602,7 @@ DOMAIN-SUFFIX,bustoprint.com
 DOMAIN-SUFFIX,bustruckexpo.com
 DOMAIN-SUFFIX,busuanzi.cc
 DOMAIN-SUFFIX,busyming.com
+DOMAIN-SUFFIX,busytrade.com
 DOMAIN-SUFFIX,but7.com
 DOMAIN-SUFFIX,butair.com
 DOMAIN-SUFFIX,butao.com
@@ -22295,6 +22299,7 @@ DOMAIN-SUFFIX,cnbaosi.com
 DOMAIN-SUFFIX,cnbaowen.net
 DOMAIN-SUFFIX,cnbct.org
 DOMAIN-SUFFIX,cnbeinuo.com
+DOMAIN-SUFFIX,cnbetacdn.com
 DOMAIN-SUFFIX,cnbfjt.com
 DOMAIN-SUFFIX,cnbidding.com
 DOMAIN-SUFFIX,cnbio.net
@@ -29017,6 +29022,7 @@ DOMAIN-SUFFIX,duanxin.com
 DOMAIN-SUFFIX,duanxin520.com
 DOMAIN-SUFFIX,duanxindao.com
 DOMAIN-SUFFIX,duanzao001.com
+DOMAIN-SUFFIX,duanzhihu.com
 DOMAIN-SUFFIX,duanzikuaizui.com
 DOMAIN-SUFFIX,duanziya.com
 DOMAIN-SUFFIX,duapp-preview.com
@@ -34700,9 +34706,11 @@ DOMAIN-SUFFIX,galaxyasset.com
 DOMAIN-SUFFIX,galaxycarepair.com
 DOMAIN-SUFFIX,galaxyfont.com
 DOMAIN-SUFFIX,galaxyinfo.com
+DOMAIN-SUFFIX,galaxymacau.com
 DOMAIN-SUFFIX,galaxymagnets.com
 DOMAIN-SUFFIX,galaxyoversea.com
 DOMAIN-SUFFIX,galileo.work
+DOMAIN-SUFFIX,galstars.net
 DOMAIN-SUFFIX,galsun.com
 DOMAIN-SUFFIX,galudisu.info
 DOMAIN-SUFFIX,galvincdn.com
@@ -65140,6 +65148,7 @@ DOMAIN-SUFFIX,myshoptago.com
 DOMAIN-SUFFIX,myshou.com
 DOMAIN-SUFFIX,myshow360.net
 DOMAIN-SUFFIX,myshow800.com
+DOMAIN-SUFFIX,mysinablog.com
 DOMAIN-SUFFIX,mysinamail.com
 DOMAIN-SUFFIX,mysipo.com
 DOMAIN-SUFFIX,mysiteres.com
@@ -99297,6 +99306,7 @@ DOMAIN-SUFFIX,yangguangxinye.com
 DOMAIN-SUFFIX,yangguanjun.com
 DOMAIN-SUFFIX,yangguiweihuo.com
 DOMAIN-SUFFIX,yanghd.com
+DOMAIN-SUFFIX,yanghengjun.com
 DOMAIN-SUFFIX,yanghong.art
 DOMAIN-SUFFIX,yanghuaxing.com
 DOMAIN-SUFFIX,yangji.com

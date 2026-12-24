@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: reject
 # Rule Type: all-in-one (classical)
-# Total Rules: 124273
-# Generated At: 2026-12-24 18:48:32 +0800
+# Total Rules: 124444
+# Generated At: 2026-12-24 19:27:57 +0800
 
 DOMAIN,0--d.com
 DOMAIN,0-0.fr
@@ -74,6 +74,7 @@ DOMAIN,00k456wyh.com
 DOMAIN,00name.com
 DOMAIN,00o.info
 DOMAIN,00p.live
+DOMAIN,00px.com.br
 DOMAIN,00px.net
 DOMAIN,00web.net
 DOMAIN,00webcams.com
@@ -1612,6 +1613,7 @@ DOMAIN,22yy6.com
 DOMAIN,22zalo.com
 DOMAIN,23094583-wonder-products-fatyl.sitebeat.crazydomains.com
 DOMAIN,232665.com
+DOMAIN,234.hr
 DOMAIN,2345.cc
 DOMAIN,2345.cn
 DOMAIN,2345.com
@@ -3140,6 +3142,7 @@ DOMAIN,63c66ap.63c66a571fb28778d1e13047a20d8a50005bb3a2.com
 DOMAIN,63caa179-uynsk4n4.cname.ebis.ne.jp
 DOMAIN,63cf61e813.com
 DOMAIN,63pbgpbeey.data.adobedc.net
+DOMAIN,63wtvn4rt3.com
 DOMAIN,64011db6.org
 DOMAIN,641523609775483.wt-eu02.net
 DOMAIN,642216731269756.wt-eu02.net
@@ -3624,6 +3627,7 @@ DOMAIN,7pud.com
 DOMAIN,7r6qnj3yhe.data.adobedc.net
 DOMAIN,7s8cwogyyp.data.adobedc.net
 DOMAIN,7sag.com
+DOMAIN,7searchppc.com
 DOMAIN,7signs-online.fr
 DOMAIN,7soyhrnb.xyz
 DOMAIN,7su4939e0l.data.adobedc.net
@@ -4305,6 +4309,7 @@ DOMAIN,9xqbq3-rtbix.top
 DOMAIN,9xxne23lm.com
 DOMAIN,9yy0lre3bt.data.adobedc.net
 DOMAIN,9z6p1shhsh.top
+DOMAIN,a--ds.com
 DOMAIN,a-0004.a-msedge.net
 DOMAIN,a-0005.a-msedge.net
 DOMAIN,a-0006.a-msedge.net
@@ -6121,7 +6126,6 @@ DOMAIN,aarki.com
 DOMAIN,aarki.net
 DOMAIN,aaronabel.com
 DOMAIN,aaronautosandtrucks.com
-DOMAIN,aaronstory2026.xyz
 DOMAIN,aaronzlight.com
 DOMAIN,aarp.tt.omtrdc.net
 DOMAIN,aarpeerubber.com
@@ -6356,6 +6360,7 @@ DOMAIN,ablyft.com
 DOMAIN,abm-tracking.demandscience.com
 DOMAIN,abmlkakuxs.in
 DOMAIN,abmr.net
+DOMAIN,abn-ad.com
 DOMAIN,abnad.net
 DOMAIN,abnamro.sc.omtrdc.net
 DOMAIN,abnamro.tt.omtrdc.net
@@ -6912,6 +6917,7 @@ DOMAIN,actionsoldes.fr
 DOMAIN,actionsplash.com
 DOMAIN,actionteaser.ru
 DOMAIN,actiontracking.jp
+DOMAIN,actirise.com
 DOMAIN,actiumfug.com
 DOMAIN,activ8global.com
 DOMAIN,activa3-dinamica.w3spaces.com
@@ -7148,6 +7154,7 @@ DOMAIN,ad-manager.matsukiyococokara-online.com
 DOMAIN,ad-mapps.com
 DOMAIN,ad-maven.com
 DOMAIN,ad-mediation.tuanguwen.com
+DOMAIN,ad-monetize.com
 DOMAIN,ad-move.jp
 DOMAIN,ad-mxq.shortv.net
 DOMAIN,ad-network-click-sg-688545960.ap-southeast-1.elb.amazonaws.com
@@ -7256,12 +7263,10 @@ DOMAIN,ad.abishkking.com
 DOMAIN,ad.about.co.kr
 DOMAIN,ad.abum.com
 DOMAIN,ad.aceplanet.co.kr
-DOMAIN,ad.actirise.com
 DOMAIN,ad.ad-tracking.tech
 DOMAIN,ad.adamexam.com
 DOMAIN,ad.adbkm.com
 DOMAIN,ad.adconnect.pl
-DOMAIN,ad.adgora.net
 DOMAIN,ad.adjw.co.kr
 DOMAIN,ad.admin.ourgame.com.wscdns.com
 DOMAIN,ad.admine.co.kr
@@ -7721,7 +7726,6 @@ DOMAIN,ad.velomania.ru
 DOMAIN,ad.verda2.akadns.net
 DOMAIN,ad.vexora.press
 DOMAIN,ad.vfl-wolfsburg.de
-DOMAIN,ad.video-mech.ru
 DOMAIN,ad.viet.date
 DOMAIN,ad.virtual-nights.com
 DOMAIN,ad.vonna.com
@@ -8013,6 +8017,7 @@ DOMAIN,adbetnet.com
 DOMAIN,adbg.hit.gemius.pl
 DOMAIN,adbid.biz
 DOMAIN,adbility-media.com
+DOMAIN,adbility-online.com
 DOMAIN,adbinead.com
 DOMAIN,adbit.biz
 DOMAIN,adbite.com
@@ -8049,6 +8054,7 @@ DOMAIN,adbreak.ch
 DOMAIN,adbridg.com
 DOMAIN,adbright.io
 DOMAIN,adbrite.com
+DOMAIN,adbrite.eu
 DOMAIN,adbrix.io
 DOMAIN,adbro.me
 DOMAIN,adbroker.de
@@ -8118,6 +8124,7 @@ DOMAIN,adcolony.com
 DOMAIN,adcomplete.com
 DOMAIN,adconclave.com
 DOMAIN,adconfig.wynk.in
+DOMAIN,adconflux.com
 DOMAIN,adconion.com
 DOMAIN,adconnect.co
 DOMAIN,adconnect.vn
@@ -8208,6 +8215,7 @@ DOMAIN,adelement.com
 DOMAIN,adeli-msh.com
 DOMAIN,adelivery.se
 DOMAIN,adelixir.com
+DOMAIN,adello.com
 DOMAIN,adelphic.net
 DOMAIN,adelva.com
 DOMAIN,ademails.com
@@ -8231,6 +8239,7 @@ DOMAIN,adeptdoorstep.com
 DOMAIN,adeptgripthreshold.com
 DOMAIN,adeptmind.ai
 DOMAIN,adeqmedia.com
+DOMAIN,aderbid.co
 DOMAIN,aderserve.com
 DOMAIN,adespresso.com
 DOMAIN,adetracking.com
@@ -8305,6 +8314,7 @@ DOMAIN,adfreestyle.pl
 DOMAIN,adfrontiers.com
 DOMAIN,adfrut.cl
 DOMAIN,adfstat.yandex.ru
+DOMAIN,adfully.jp
 DOMAIN,adfun.ru
 DOMAIN,adfunlink.com
 DOMAIN,adfurikun.jp
@@ -8339,6 +8349,7 @@ DOMAIN,adglobal.hit.gemius.pl
 DOMAIN,adgocoo.com
 DOMAIN,adgoji.com
 DOMAIN,adgomob.com
+DOMAIN,adgora.net
 DOMAIN,adgorithms.com
 DOMAIN,adgreed.com
 DOMAIN,adgrid.io
@@ -8443,6 +8454,8 @@ DOMAIN,adinfuse.com
 DOMAIN,adingo.jp
 DOMAIN,adinjector.net
 DOMAIN,adinplay.com
+DOMAIN,adinserter.pro
+DOMAIN,adinsertplatform.com
 DOMAIN,adinsight.co.kr
 DOMAIN,adinsight.com
 DOMAIN,adinstantpage16-normal-useastred.tiktokv.eu
@@ -8578,7 +8591,6 @@ DOMAIN,admanager-ad-contents.cjamng.com
 DOMAIN,admanager.btopenworld.com
 DOMAIN,admanager.carsoup.com
 DOMAIN,admanager.magyarhirlap.hu
-DOMAIN,admanagerplus.yahoo.com
 DOMAIN,admane.jp
 DOMAIN,admanmedia.com
 DOMAIN,admantx.com
@@ -8754,6 +8766,7 @@ DOMAIN,adnext.co
 DOMAIN,adnext.fr
 DOMAIN,adnext.pl
 DOMAIN,adnexus.net
+DOMAIN,adnexusmarketing.com
 DOMAIN,adngin.com
 DOMAIN,adnico.jp
 DOMAIN,adnigma.com
@@ -8833,16 +8846,19 @@ DOMAIN,adonspot.com
 DOMAIN,adonweb.ru
 DOMAIN,adop.asia
 DOMAIN,adop.cc
+DOMAIN,adop.co.kr
 DOMAIN,adopdf.shop
 DOMAIN,adoperator.com
 DOMAIN,adopexchange.com
 DOMAIN,adopsboost.com
 DOMAIN,adopstar.uk
 DOMAIN,adoptim.com
+DOMAIN,adoptimix.com
 DOMAIN,adoptionbecoming.com
 DOMAIN,adoptiongroundtraced.com
 DOMAIN,adoptworkplace.com
 DOMAIN,adopx.com
+DOMAIN,adora.network
 DOMAIN,adorableattention.com
 DOMAIN,adorablebass.com
 DOMAIN,adorablebonnet.biz
@@ -8898,6 +8914,7 @@ DOMAIN,adpinion.com
 DOMAIN,adpionier.de
 DOMAIN,adpkdquestions.com.data.adobedc.net
 DOMAIN,adplace.cz
+DOMAIN,adplatform.io
 DOMAIN,adplatform.jp
 DOMAIN,adplay.it
 DOMAIN,adplay.ru
@@ -8998,6 +9015,7 @@ DOMAIN,adright.com
 DOMAIN,adrino.cloud
 DOMAIN,adrino.io
 DOMAIN,adrino.pl
+DOMAIN,adrise.com
 DOMAIN,adriver.ru
 DOMAIN,adriviera.com
 DOMAIN,adrizer.com
@@ -9125,6 +9143,7 @@ DOMAIN,ads-js-record.techsolutions.com.tw
 DOMAIN,ads-kc-nfl.yinzcam.com
 DOMAIN,ads-leona-s1.xhscdn.com
 DOMAIN,ads-library.globo.com
+DOMAIN,ads-lightad.com
 DOMAIN,ads-links.com
 DOMAIN,ads-lot.ru
 DOMAIN,ads-m.rustore.ru
@@ -9231,7 +9250,6 @@ DOMAIN,ads.achilles-running.de
 DOMAIN,ads.activestate.com
 DOMAIN,ads.adbeat.club
 DOMAIN,ads.adbeat.xyz
-DOMAIN,ads.adbility-online.com
 DOMAIN,ads.adctv.com.edgesuite.net
 DOMAIN,ads.adfluxsp.com
 DOMAIN,ads.adfox.ru
@@ -9247,7 +9265,6 @@ DOMAIN,ads.adrivo.com
 DOMAIN,ads.adsense.al
 DOMAIN,ads.adsflyapp.com
 DOMAIN,ads.adsflydev.com
-DOMAIN,ads.adsmedia.ro
 DOMAIN,ads.adstore.com.cy
 DOMAIN,ads.adsvelio.com
 DOMAIN,ads.adswag.ai
@@ -9437,7 +9454,6 @@ DOMAIN,ads.connectedinteractive.com
 DOMAIN,ads.consents-management.prod.aws.statista.com
 DOMAIN,ads.contactociudadano.gob.ec
 DOMAIN,ads.contents.fc2.com
-DOMAIN,ads.cordlessmedia.com
 DOMAIN,ads.coupang.com
 DOMAIN,ads.crakmedia.com
 DOMAIN,ads.creatives.no
@@ -9532,7 +9548,6 @@ DOMAIN,ads.epiotrkow.pl
 DOMAIN,ads.epp.mk
 DOMAIN,ads.epsilonscan.to
 DOMAIN,ads.epsilonsoft.to
-DOMAIN,ads.erohub.com
 DOMAIN,ads.erotictouch.com
 DOMAIN,ads.estrenarvivienda.com
 DOMAIN,ads.eu.interpals.net
@@ -9971,7 +9986,6 @@ DOMAIN,ads.panelamineirastore.com.br
 DOMAIN,ads.paolinestore.it
 DOMAIN,ads.papi.homes
 DOMAIN,ads.partner.mercari.com.cdn.cloudflare.net
-DOMAIN,ads.paytunes.in
 DOMAIN,ads.pennet.com
 DOMAIN,ads.penreader.com
 DOMAIN,ads.periodistadigital.com
@@ -10604,6 +10618,7 @@ DOMAIN,adsalad.co.kr
 DOMAIN,adsales.snidigital.com
 DOMAIN,adsame.com
 DOMAIN,adsanalytics.org
+DOMAIN,adsanityplugin.com
 DOMAIN,adsapi.snapchat.com
 DOMAIN,adsapi.togothermany.cn
 DOMAIN,adsaronepal.com.np
@@ -10756,7 +10771,6 @@ DOMAIN,adserver.dennisdittrich.de
 DOMAIN,adserver.digitoday.com
 DOMAIN,adserver.doccheck.com
 DOMAIN,adserver.doctoreto.com
-DOMAIN,adserver.dsp.onprospects.com
 DOMAIN,adserver.earlygame.com
 DOMAIN,adserver.egospodarka.pl
 DOMAIN,adserver.energie-und-management.de
@@ -10819,6 +10833,7 @@ DOMAIN,adserver.o2.pl
 DOMAIN,adserver.oddschecker.com
 DOMAIN,adserver.ogcnice.com
 DOMAIN,adserver.omroepzeeland.nl
+DOMAIN,adserver.online
 DOMAIN,adserver.pandora.com
 DOMAIN,adserver.partcommunity.com
 DOMAIN,adserver.partner-versicherung.de
@@ -10980,6 +10995,7 @@ DOMAIN,adsmart.net
 DOMAIN,adsmartget.datads.cn
 DOMAIN,adsmeasurement.com
 DOMAIN,adsmeda.com
+DOMAIN,adsmedia.ro
 DOMAIN,adsmediabox.com
 DOMAIN,adsmediacl.com
 DOMAIN,adsmediator.com
@@ -11030,6 +11046,7 @@ DOMAIN,adspector.pro
 DOMAIN,adspeed.com
 DOMAIN,adspend.space
 DOMAIN,adspics.com
+DOMAIN,adspirit.com
 DOMAIN,adspirit.de
 DOMAIN,adspirit.net
 DOMAIN,adsplash.de
@@ -11039,6 +11056,7 @@ DOMAIN,adsplus.vn
 DOMAIN,adspmg.com
 DOMAIN,adsponse.de
 DOMAIN,adspop.me
+DOMAIN,adspostx.com
 DOMAIN,adspredictiv.com
 DOMAIN,adspro.it
 DOMAIN,adspro.name
@@ -11067,6 +11085,7 @@ DOMAIN,adsrvr.io
 DOMAIN,adsrvr.org
 DOMAIN,adsrvx-targeting.com
 DOMAIN,adss.b-cdn.net
+DOMAIN,adssets.com
 DOMAIN,adssettings.365scores.com
 DOMAIN,adssistem.com
 DOMAIN,adsstat.com
@@ -11077,6 +11096,7 @@ DOMAIN,adstanding.com
 DOMAIN,adstarget.net
 DOMAIN,adstargets.com
 DOMAIN,adstarsmedia.co.id
+DOMAIN,adstat.pro
 DOMAIN,adstate.com
 DOMAIN,adstatistics.av380.net
 DOMAIN,adstats.fastadsonline.com
@@ -11252,6 +11272,7 @@ DOMAIN,adtrading.de
 DOMAIN,adtradr.com
 DOMAIN,adtraff.ru
 DOMAIN,adtrafficquality.google
+DOMAIN,adtrafico.com
 DOMAIN,adtrak.org
 DOMAIN,adtrapper.com
 DOMAIN,adtraxx.de
@@ -11465,6 +11486,7 @@ DOMAIN,advertisercommunity.com
 DOMAIN,advertiserubyproximity.com
 DOMAIN,advertiseserve.com
 DOMAIN,advertisespace.com
+DOMAIN,advertising-alliance.de
 DOMAIN,advertising-api-eu.amazon.com
 DOMAIN,advertising-api.amazon.com
 DOMAIN,advertising-cdn.dpgmedia.cloud
@@ -11482,6 +11504,7 @@ DOMAIN,advertising.b2bmarketing-adtech-prod.aws.oath.cloud
 DOMAIN,advertising.civitai.com
 DOMAIN,advertising.cms.web.gc.wstservices.co.uk
 DOMAIN,advertising.entensity.net
+DOMAIN,advertising.flipkart.com
 DOMAIN,advertising.freefy.app
 DOMAIN,advertising.inmobi.com
 DOMAIN,advertising.media-solutions.aaas.amadeus.com
@@ -11508,6 +11531,7 @@ DOMAIN,advertlineadge.hit.gemius.pl
 DOMAIN,advertmarket.com
 DOMAIN,advertmedia.de
 DOMAIN,advertnative.com
+DOMAIN,advertoix.com
 DOMAIN,advertpay-vip-ssl.xunlei.com
 DOMAIN,advertpay.vip.xunlei.com
 DOMAIN,advertpro.com
@@ -11612,6 +11636,7 @@ DOMAIN,adwcleaner.fr
 DOMAIN,adwdadd.sbs
 DOMAIN,adwddaw.top
 DOMAIN,adweave.cc
+DOMAIN,adweb.gr
 DOMAIN,adwebone.com
 DOMAIN,adwerx.com
 DOMAIN,adwhirl.com
@@ -11693,6 +11718,7 @@ DOMAIN,adx.op.cp18.ott.cibntv.net
 DOMAIN,adx.opera.com
 DOMAIN,adx.promo
 DOMAIN,adx.shvoong.co.il
+DOMAIN,adx.space
 DOMAIN,adx.trackrsad.com
 DOMAIN,adx.ws
 DOMAIN,adx.xemvtv.net
@@ -12027,6 +12053,7 @@ DOMAIN,affiliatetracker.io
 DOMAIN,affiliatetracking.com
 DOMAIN,affiliatetracking.net
 DOMAIN,affiliatetrading.net
+DOMAIN,affiliatevalley.com
 DOMAIN,affiliatewindow.com
 DOMAIN,affiliationjs.s3.amazonaws.com
 DOMAIN,affiliator.com
@@ -12540,6 +12567,7 @@ DOMAIN,aide-carte.fr
 DOMAIN,aide-centre.fr
 DOMAIN,aide-renouvellement.fr
 DOMAIN,aide-rentre.fr
+DOMAIN,aidem.com
 DOMAIN,aidemsrv.com
 DOMAIN,aidennapus.qpon
 DOMAIN,aideppalay.com
@@ -14004,7 +14032,6 @@ DOMAIN,amronail.com
 DOMAIN,amropeway.com
 DOMAIN,amrox.org
 DOMAIN,ams-ads.op-mobile.opera.com
-DOMAIN,ams-af.opera.com
 DOMAIN,ams-pageview-public.s3.amazonaws.com
 DOMAIN,ams-rtb.goadserver.com
 DOMAIN,ams-tracking.king.com
@@ -20518,7 +20545,6 @@ DOMAIN,aphrofem.com
 DOMAIN,aphthaskiapod.com
 DOMAIN,api-05.com
 DOMAIN,api-4know-em.hismarttv.com
-DOMAIN,api-a.oleads.com
 DOMAIN,api-a.op-mobile.opera.com
 DOMAIN,api-abtest-cdn.learnings.ai
 DOMAIN,api-access.pangolin-sdk-toutiao-b.com.bytedns1.com
@@ -21332,6 +21358,7 @@ DOMAIN,appmon.shinhan.com
 DOMAIN,appmonet.com
 DOMAIN,appmonsta.ai
 DOMAIN,appnerve.com
+DOMAIN,appnerve.net
 DOMAIN,appnext.com
 DOMAIN,appnexus.com
 DOMAIN,appnexus.net
@@ -22582,6 +22609,7 @@ DOMAIN,attainhealtha.com
 DOMAIN,attainplatform.io
 DOMAIN,attainstupelos.cfd
 DOMAIN,attalidtunisia.com
+DOMAIN,attekmi.com
 DOMAIN,attemptspeakerbrim.com
 DOMAIN,attemptsstately.com
 DOMAIN,attempttensionfrom.com
@@ -22720,7 +22748,9 @@ DOMAIN,audienceinsights.net
 DOMAIN,audiencelab-sdk-backend-1051822917.eu-central-1.elb.amazonaws.com
 DOMAIN,audiencelab.io
 DOMAIN,audiencemanager.de
+DOMAIN,audienceproject.com
 DOMAIN,audiencerate.com
+DOMAIN,audiencereport.com
 DOMAIN,audiencerun.com
 DOMAIN,audienceye.com
 DOMAIN,audiencies.3cat.cat
@@ -22782,7 +22812,6 @@ DOMAIN,aukcja-73829758.cfd
 DOMAIN,aukcja-73956842.cfd
 DOMAIN,aukcja-741837452.cfd
 DOMAIN,aukcja-742567421.cfd
-DOMAIN,aukcja-74526142.cfd
 DOMAIN,aukcja-78451147.cfd
 DOMAIN,aukcja-78461384.cfd
 DOMAIN,aukgiecbioahe.website
@@ -22898,6 +22927,7 @@ DOMAIN,authentificationsg.fr
 DOMAIN,authoritativepaulbasic.com
 DOMAIN,authoritativewhet.com
 DOMAIN,authoritieswoundjoint.com
+DOMAIN,authorizedvault.com
 DOMAIN,authowareinc1.screenconnect.com
 DOMAIN,authslatteringmisinters.com
 DOMAIN,authzrrrwcrctblivmailssocl.web.app
@@ -23095,6 +23125,7 @@ DOMAIN,aviationweek.com.sc.omtrdc.net
 DOMAIN,aviationweek.com.ssl.sc.omtrdc.net
 DOMAIN,aviatorgragers.cyou
 DOMAIN,aviatorreproducesauciness.com
+DOMAIN,avidadserver.com
 DOMAIN,avideo.ifengcdn.com
 DOMAIN,avidhosting.uk
 DOMAIN,avidnewssource.com
@@ -23347,6 +23378,7 @@ DOMAIN,axill.com
 DOMAIN,axiokorfi.net
 DOMAIN,axiom-energie.fr
 DOMAIN,axiomatics.actonsoftware.com
+DOMAIN,axiombid.com
 DOMAIN,axionasports.com
 DOMAIN,axioneaai.net
 DOMAIN,axis-group.fr
@@ -23944,6 +23976,7 @@ DOMAIN,bamboolake.pro
 DOMAIN,bambun.ru
 DOMAIN,bambusratte.com
 DOMAIN,bameb.com
+DOMAIN,bamifyads.com
 DOMAIN,bamnvzwazmlzn.space
 DOMAIN,bamtech.tt.omtrdc.net
 DOMAIN,ban.alukah.net
@@ -24099,6 +24132,7 @@ DOMAIN,banner.volynnews.com
 DOMAIN,banner.webmersion.com
 DOMAIN,banner.ws.pho.to
 DOMAIN,banneradder.se
+DOMAIN,banneradexchange.net
 DOMAIN,bannerads.de
 DOMAIN,banneradsday.com
 DOMAIN,bannerbank.ru
@@ -24631,6 +24665,7 @@ DOMAIN,bd4r9zmnvq.data.adobedc.net
 DOMAIN,bd4travel.com
 DOMAIN,bd51static.com
 DOMAIN,bd742.com
+DOMAIN,bdadsnetwork.com
 DOMAIN,bdagxixncozzw.site
 DOMAIN,bdapi-ads.realmemobile.com
 DOMAIN,bdapi-in-ads.realmemobile.com
@@ -24726,6 +24761,7 @@ DOMAIN,bea4c.v.fwmrm.net
 DOMAIN,beachbody.com.102.122.2o7.net
 DOMAIN,beachfront-match.dotomi.com
 DOMAIN,beachfront.com
+DOMAIN,beachfrontmedia.com
 DOMAIN,beachvibesnow.com
 DOMAIN,beacon--c.vf.force.com
 DOMAIN,beacon-all.walmart.com.akadns.net
@@ -26024,6 +26060,7 @@ DOMAIN,bidease.b-cdn.net
 DOMAIN,bidease.com
 DOMAIN,bidence.net
 DOMAIN,bideryprotyl.cfd
+DOMAIN,bidfluence.com
 DOMAIN,bidfly.net
 DOMAIN,bidgear.com
 DOMAIN,bidgx.com
@@ -26437,6 +26474,7 @@ DOMAIN,biswanet.com
 DOMAIN,bit-airdrop.com
 DOMAIN,bit-casino.fr
 DOMAIN,bit-gpt-app.com
+DOMAIN,bit-gpt-app.net
 DOMAIN,bit-gpt.app
 DOMAIN,bit-indexai.com
 DOMAIN,bit-iq.co
@@ -26641,6 +26679,7 @@ DOMAIN,bjzksj.com.cn
 DOMAIN,bjzm365.com
 DOMAIN,bk3jfgkl35.data.adobedc.net
 DOMAIN,bk3s2j9fmi.data.adobedc.net
+DOMAIN,bk789-login.com
 DOMAIN,bk8.com
 DOMAIN,bk8.live
 DOMAIN,bk8app.net
@@ -26686,7 +26725,6 @@ DOMAIN,bkujqma.cn
 DOMAIN,bkvgymxeiresc.online
 DOMAIN,bkvoydbakinlq.online
 DOMAIN,bkyplumbing.myportfolio.com
-DOMAIN,bkyzscpwkzncx.space
 DOMAIN,bl-1.com
 DOMAIN,bl.flirthits.com
 DOMAIN,bl230126pb.com
@@ -27098,6 +27136,7 @@ DOMAIN,blyrcarsysnux.site
 DOMAIN,blzsnd02.com
 DOMAIN,blzuqiqqvosqt.online
 DOMAIN,blzz09ans3.data.adobedc.net
+DOMAIN,bm-ads.io
 DOMAIN,bm-rx.atatus.com
 DOMAIN,bm.annonce.cz
 DOMAIN,bm.ebacdn.com
@@ -27847,6 +27886,7 @@ DOMAIN,bpj9qt97jk87c6.cyou
 DOMAIN,bpl.kr
 DOMAIN,bplay-argentina.com
 DOMAIN,bplenterprises.com
+DOMAIN,bppb.link
 DOMAIN,bpqdwnklzaklg.site
 DOMAIN,bprem-69c16.web.app
 DOMAIN,bpro1.top
@@ -28006,6 +28046,7 @@ DOMAIN,bravefrontiercheats.com
 DOMAIN,braveglobal.tv
 DOMAIN,bravejersey.mobi
 DOMAIN,bravelyallocationbeseech.com
+DOMAIN,bravenetmedia.com
 DOMAIN,braverybreezebinding.com
 DOMAIN,braveryriftraining.com
 DOMAIN,bravesentry.com
@@ -28760,6 +28801,7 @@ DOMAIN,bulletads.com
 DOMAIN,bulletnews.org
 DOMAIN,bulletproof-analytics.com
 DOMAIN,bulletytwi.com
+DOMAIN,bullion.media
 DOMAIN,bullionglidingscuttle.com
 DOMAIN,bullionyield.com
 DOMAIN,bullseye.backbeatmedia.com
@@ -29029,6 +29071,7 @@ DOMAIN,bvmcdn.net
 DOMAIN,bvmlt.top
 DOMAIN,bvnnxhmypzrpbe.com
 DOMAIN,bvnswoiconvxd.site
+DOMAIN,bvnxsdf.bond
 DOMAIN,bvog.com
 DOMAIN,bvondaruven.shop
 DOMAIN,bvot9hruq9h2i39gi35h35hk.cfd
@@ -29729,6 +29772,7 @@ DOMAIN,cammpaign.com
 DOMAIN,camonster.io
 DOMAIN,camp-api.naver.com
 DOMAIN,camp-api.naver.com.nheos.com
+DOMAIN,camp.fastcompany.com
 DOMAIN,camp.inc.com
 DOMAIN,campaign-remp.444.hu
 DOMAIN,campaign-sentry.hepsiburada.com
@@ -31205,6 +31249,7 @@ DOMAIN,cdn-gw-dv.vip
 DOMAIN,cdn-iberia-com.affex.org
 DOMAIN,cdn-jp.gsecondscreen.com
 DOMAIN,cdn-ketchapp.akamaized.net
+DOMAIN,cdn-library.su
 DOMAIN,cdn-media.brightline.tv
 DOMAIN,cdn-media.brightline.tv.edgekey.net
 DOMAIN,cdn-mktg.bash.com
@@ -31277,7 +31322,6 @@ DOMAIN,cdn.defractal.com
 DOMAIN,cdn.dengage.com
 DOMAIN,cdn.destinilocators.com
 DOMAIN,cdn.dfsdk.com
-DOMAIN,cdn.diginetica.net
 DOMAIN,cdn.doubleverify.com
 DOMAIN,cdn.dv.tech
 DOMAIN,cdn.e.boohoo.com
@@ -31296,6 +31340,7 @@ DOMAIN,cdn.feathr.co
 DOMAIN,cdn.first-id.fr
 DOMAIN,cdn.firstpromoter.com
 DOMAIN,cdn.g5e.com
+DOMAIN,cdn.gadgets360.com
 DOMAIN,cdn.gallery
 DOMAIN,cdn.getkoala.com
 DOMAIN,cdn.gggal.com
@@ -31404,6 +31449,7 @@ DOMAIN,cdn.yapaytech.com
 DOMAIN,cdn.yld.is
 DOMAIN,cdn1.anime-stream24.com
 DOMAIN,cdn1.skrill.com
+DOMAIN,cdn1.smartadserver.com.edgesuite.net
 DOMAIN,cdn10125976.ahacdn.me
 DOMAIN,cdn10940717.ahacdn.me
 DOMAIN,cdn11.anime-stream24.com
@@ -31639,6 +31685,7 @@ DOMAIN,cemiocw.com
 DOMAIN,cemvzlagirols.website
 DOMAIN,cemx.app
 DOMAIN,cenaclesuccoth.com
+DOMAIN,ceneoads.pl
 DOMAIN,cengzcpiqyeqt.online
 DOMAIN,cennter.com
 DOMAIN,cenobpoten.casa
@@ -31687,6 +31734,7 @@ DOMAIN,centralonline.shop
 DOMAIN,centralparkebikerentals.com
 DOMAIN,centralprovidentfundboard.data.adobedc.net
 DOMAIN,centralsave.com
+DOMAIN,centraltag.com
 DOMAIN,centre-compte.fr
 DOMAIN,centre-hospitalier-ruffec.fr
 DOMAIN,centre-hospitalier-saint-louis.fr
@@ -32372,6 +32420,7 @@ DOMAIN,chickenscratchny.com
 DOMAIN,chickensstation.com
 DOMAIN,chickgoddess.com
 DOMAIN,chicoraz.com
+DOMAIN,chicory.co
 DOMAIN,chicoryapp.com
 DOMAIN,chicoryasteer.com
 DOMAIN,chicos.com.102.122.2o7.net
@@ -32422,6 +32471,7 @@ DOMAIN,china-sxw.net
 DOMAIN,china-zhenao.com
 DOMAIN,china012.com
 DOMAIN,chinabestex.com
+DOMAIN,chinabrt.com
 DOMAIN,chinaciaf.org
 DOMAIN,chinaplanning.org
 DOMAIN,chinataiwan.org
@@ -33488,6 +33538,7 @@ DOMAIN,clicktripz.com
 DOMAIN,clicktroute.com
 DOMAIN,clicktx.jp
 DOMAIN,clickupto.com
+DOMAIN,clickvoraads.com
 DOMAIN,clickwhitecode.com
 DOMAIN,clickwifi.net
 DOMAIN,clickwinks.com
@@ -34407,6 +34458,7 @@ DOMAIN,coin-hive.com
 DOMAIN,coin-official.fr
 DOMAIN,coin-strike-fr.fr
 DOMAIN,coin-strikes.fr
+DOMAIN,coin.network
 DOMAIN,coinad.ai
 DOMAIN,coinad.com
 DOMAIN,coinad.in
@@ -34650,6 +34702,7 @@ DOMAIN,collect.wehearfm.com
 DOMAIN,collectaction.com
 DOMAIN,collectandgo.be.data.adobedc.net
 DOMAIN,collectandgo.be.ssl.sc.omtrdc.net
+DOMAIN,collectcent.com
 DOMAIN,collectfasttracks.com
 DOMAIN,collectfront.nector.io
 DOMAIN,collection-day.com
@@ -35881,6 +35934,7 @@ DOMAIN,connect.cdnsb.net
 DOMAIN,connect.numecent.com
 DOMAIN,connect.ok.ru
 DOMAIN,connectad.io
+DOMAIN,connectadrealtime.com
 DOMAIN,connectagainstcovid.com
 DOMAIN,connected-stories.com
 DOMAIN,connectedflownow.com
@@ -35918,6 +35972,8 @@ DOMAIN,conredsottise.com
 DOMAIN,consciencedefacesteering.com
 DOMAIN,conscientiouscabbageadrift.com
 DOMAIN,conscious.besties.house
+DOMAIN,consciousadnetwork.com
+DOMAIN,consciousadnetwork.org
 DOMAIN,consciousdirt.com
 DOMAIN,consciousremnant.com
 DOMAIN,conseiletat.fr
@@ -36165,6 +36221,7 @@ DOMAIN,conversions.appsflyer.com
 DOMAIN,conversions.clickmeter.com
 DOMAIN,conversionsapigateway.com
 DOMAIN,conversiontracking.com
+DOMAIN,convertadv.com
 DOMAIN,convertagain.net
 DOMAIN,convertap.com
 DOMAIN,convertcart.com
@@ -36351,6 +36408,7 @@ DOMAIN,cordialbail.com
 DOMAIN,cordialinsnare.com
 DOMAIN,cordillera.alcantara.cl
 DOMAIN,corditraficos.com
+DOMAIN,cordlessmedia.com
 DOMAIN,core-api-frontendlogger.front.vpgrp.net
 DOMAIN,core-apps.b-cdn.net
 DOMAIN,core-cen-54.com
@@ -36654,6 +36712,7 @@ DOMAIN,cortconnect.com.ssl.sc.omtrdc.net
 DOMAIN,cortefiel.com.ssl.sc.omtrdc.net
 DOMAIN,cortelisventures.shop
 DOMAIN,cortevents.com.ssl.sc.omtrdc.net
+DOMAIN,cortexbid.com
 DOMAIN,cortexmg.com
 DOMAIN,cortfurnitureoutlet.com.data.adobedc.net
 DOMAIN,cortfurnitureoutlet.com.sc.omtrdc.net
@@ -37471,6 +37530,7 @@ DOMAIN,cpx.golem.de
 DOMAIN,cpx.smind.si
 DOMAIN,cpx.to
 DOMAIN,cpx24.com
+DOMAIN,cpx24.net
 DOMAIN,cpxebtgzgo.data.adobedc.net
 DOMAIN,cpxinteractive.com
 DOMAIN,cpylzuozp.com
@@ -37782,7 +37842,6 @@ DOMAIN,creatopy.net
 DOMAIN,creator.zmags.com
 DOMAIN,creatorssky.com
 DOMAIN,creatortraffic.com
-DOMAIN,creaznf.bond
 DOMAIN,creceluna.com
 DOMAIN,credenciales-microsoftt.zz.com.ve
 DOMAIN,credilo.vn
@@ -38348,8 +38407,10 @@ DOMAIN,csykvhl.com
 DOMAIN,csymyphcoxlbg.site
 DOMAIN,csyn-r.cxense.com
 DOMAIN,csyn.cxense.com
+DOMAIN,csync-apac.smartadserver.com.akamaized.net
 DOMAIN,csync-eu.smartadserver.com.akamaized.net
 DOMAIN,csync-global.smartadserver.com.edgesuite.net
+DOMAIN,csync-us.smartadserver.com.akamaized.net
 DOMAIN,csync.smartadserver.com.edgesuite.net
 DOMAIN,cszlks.com
 DOMAIN,ct-3.io
@@ -38537,6 +38598,7 @@ DOMAIN,cuntwars.com
 DOMAIN,cuohzhwjjwupd.online
 DOMAIN,cuongtws.xyz
 DOMAIN,cuonyqkrjmqie.space
+DOMAIN,cuotanexa-partners.net
 DOMAIN,cuozzjtmcmcgd.online
 DOMAIN,cupbearergrowllurch.com
 DOMAIN,cupcakesandshakes.com
@@ -41544,6 +41606,7 @@ DOMAIN,deficitacknowledgedownward.com
 DOMAIN,defigroups.com
 DOMAIN,defilerbrooder.cyou
 DOMAIN,definehaughty.com
+DOMAIN,definemedia.de
 DOMAIN,definiteflop.com
 DOMAIN,definitive-priority.com
 DOMAIN,definitivedinner.com
@@ -41951,6 +42014,7 @@ DOMAIN,destefanisas.it
 DOMAIN,desteneer.com
 DOMAIN,destination.se
 DOMAIN,destinationdara.com
+DOMAIN,destinationtravelnetwork.com
 DOMAIN,destinyabowser.shop
 DOMAIN,destock-apple.fr
 DOMAIN,destockoutlet.fr
@@ -42634,6 +42698,7 @@ DOMAIN,directaclick.com
 DOMAIN,directadvert.ru
 DOMAIN,directavenue.tech
 DOMAIN,directcounter.de
+DOMAIN,directcpv.com
 DOMAIN,directcrm.ru
 DOMAIN,directdexchange.com
 DOMAIN,directenergy.ca.data.adobedc.net
@@ -43688,6 +43753,7 @@ DOMAIN,doraabd.com
 DOMAIN,dorangesource.alicdn.com
 DOMAIN,dorcelcash.com
 DOMAIN,doregeneracji.pl
+DOMAIN,doreviankintarro.net
 DOMAIN,doriahedgingetymons.cyou
 DOMAIN,dorkexspffjmk.online
 DOMAIN,dorkland-bet.fr
@@ -44387,7 +44453,6 @@ DOMAIN,dsp.mts.ru
 DOMAIN,dsp.newsbreak.com
 DOMAIN,dsp.nrich.ai
 DOMAIN,dsp.playgama.com
-DOMAIN,dsp.upscale.digital
 DOMAIN,dsp.v.fwmrm.net
 DOMAIN,dsp2-activation.fr
 DOMAIN,dsp2-ak1-static.edgesuite.net
@@ -45281,6 +45346,7 @@ DOMAIN,easygrowthpath.com
 DOMAIN,easyhash.io
 DOMAIN,easyhitcounters.com
 DOMAIN,easyhits4u.com
+DOMAIN,easyhits4u.net
 DOMAIN,easyhomedecorating.com
 DOMAIN,easyhotel.com.my
 DOMAIN,easying-f108c.web.app
@@ -45331,6 +45397,7 @@ DOMAIN,eazqiicorbzpm.site
 DOMAIN,eb9cg4trk.com
 DOMAIN,eb9dc0ac-scxitlgt.cname.ebis.ne.jp
 DOMAIN,ebaay.it
+DOMAIN,ebads.net
 DOMAIN,ebahire.com.au
 DOMAIN,ebanq2025.site
 DOMAIN,ebase01.wt-eu02.net
@@ -45552,7 +45619,6 @@ DOMAIN,edf-en.fr
 DOMAIN,edfpartenaires.fr
 DOMAIN,edge-cgi.silpo.ua
 DOMAIN,edge-kit.io
-DOMAIN,edge-mcdn.secure.yahoo.com
 DOMAIN,edge-prebid-pbs.g03.yahoodns.net
 DOMAIN,edge.bredg.com
 DOMAIN,edge.ca.ssl.sc.omtrdc.net
@@ -45746,7 +45812,6 @@ DOMAIN,efbgeebqzeqbs.space
 DOMAIN,efbkuemaoscnc.space
 DOMAIN,efclqcsealqvh.online
 DOMAIN,efcmdpfbepeba.site
-DOMAIN,efeamip.top
 DOMAIN,efecto7.com
 DOMAIN,efeedbacktrk.com
 DOMAIN,efendirestaurants.com
@@ -46925,6 +46990,7 @@ DOMAIN,epibenie.dz
 DOMAIN,epic-drop.net
 DOMAIN,epic-matomo-prd-fxccc0gmebhpdjgh.z01.azurefd.net
 DOMAIN,epic-skins.com
+DOMAIN,epicads.net
 DOMAIN,epiccash.com
 DOMAIN,epiccheats.com
 DOMAIN,epicclicks.net
@@ -47156,6 +47222,7 @@ DOMAIN,erodiumvodums.com
 DOMAIN,erogazo-sekurosu.com
 DOMAIN,erogazopple.com
 DOMAIN,erogenypiddler.click
+DOMAIN,erohub.com
 DOMAIN,erollar.com.tr
 DOMAIN,erolmusavirlik.com.tr
 DOMAIN,eromatchi.jp
@@ -47267,7 +47334,6 @@ DOMAIN,erste.pl.data.adobedc.net
 DOMAIN,erstegrouperstedigital.112.2o7.net
 DOMAIN,erstegroupitinternat.tt.omtrdc.net
 DOMAIN,erstegroupsbau.112.2o7.net
-DOMAIN,erstzwd.bond
 DOMAIN,ert3my6gucx3obctb34fui2hf.cfd
 DOMAIN,ertya.com
 DOMAIN,ertyu.com
@@ -48306,7 +48372,6 @@ DOMAIN,evt.red-conversion.com
 DOMAIN,evt.uchi.ru
 DOMAIN,evvivabet-casino.fr
 DOMAIN,evvivabet.fr
-DOMAIN,evxzvrc.bond
 DOMAIN,evynujgbglxzi.space
 DOMAIN,evzmbveddp.com
 DOMAIN,ew.caixa.gov.br
@@ -49181,7 +49246,6 @@ DOMAIN,fanatics-intl.com.ssl.sc.omtrdc.net
 DOMAIN,fanatics.bet
 DOMAIN,fanatics.com.data.adobedc.net
 DOMAIN,fanaticscommerce.com.data.adobedc.net
-DOMAIN,fanatikbet257.com
 DOMAIN,fancifuidates.com
 DOMAIN,fancl.112.2o7.net
 DOMAIN,fancnbcglobal.112.2o7.net
@@ -49815,6 +49879,7 @@ DOMAIN,fepete.ch
 DOMAIN,fepsacco.co.ke
 DOMAIN,feqpkva7jl.data.adobedc.net
 DOMAIN,feraciumus.com
+DOMAIN,feradonmanilosaki.com
 DOMAIN,feralfop.com
 DOMAIN,ferank.fr
 DOMAIN,ferdimac.com
@@ -49949,7 +50014,6 @@ DOMAIN,fflvibejrazhp.online
 DOMAIN,ffnetbeteeguu.site
 DOMAIN,ffqevpkzcysxf.online
 DOMAIN,ffsrxeamzwtsl.website
-DOMAIN,fft.delovoemesto.ru
 DOMAIN,ffthhjnnrznmu.space
 DOMAIN,ffuonqdlvkdpm.online
 DOMAIN,ffvdkfnqfcbhl.space
@@ -49995,7 +50059,6 @@ DOMAIN,fh-main.measure.agilemeasure.com
 DOMAIN,fh-wgt.com
 DOMAIN,fh.under9.co
 DOMAIN,fhamortgagehelp.com
-DOMAIN,fhbhwdepmifbv.website
 DOMAIN,fhbukww9wotn51x51.cyou
 DOMAIN,fhdsuqjm.com
 DOMAIN,fhefrnwqsjozv.site
@@ -50639,6 +50702,7 @@ DOMAIN,fkzcrofqtjawk.space
 DOMAIN,fkzovmouhli.com
 DOMAIN,fl.floriittee.com
 DOMAIN,fl0hg5wlr.com
+DOMAIN,fl29112.lat
 DOMAIN,fl7i15bxzr.com
 DOMAIN,flabileoxyopiawholism.cfd
 DOMAIN,flackethatress.com
@@ -51003,6 +51067,7 @@ DOMAIN,flymyads.com
 DOMAIN,flyqatar.com.data.adobedc.net
 DOMAIN,flyrighttees.com
 DOMAIN,flysacred.com
+DOMAIN,flytedesk.com
 DOMAIN,flytteregister.no
 DOMAIN,flyturkmenistanairlines.eu
 DOMAIN,flywheel-yieldmark.live
@@ -51541,7 +51606,6 @@ DOMAIN,fortunamor.com
 DOMAIN,fortunateambiguous.com
 DOMAIN,fortunatelychastise.com
 DOMAIN,fortuneclockcasino.fr
-DOMAIN,fortunegrassrecreate.com
 DOMAIN,fortunejack-fr.fr
 DOMAIN,fortunejackpartners.com
 DOMAIN,fortuneo-contact.fr
@@ -52745,6 +52809,7 @@ DOMAIN,futuro360.com.ssl.sc.omtrdc.net
 DOMAIN,fuwzmotjcbanj.site
 DOMAIN,fuybwvvhmdtrh.website
 DOMAIN,fuyviz.com
+DOMAIN,fuze360.com
 DOMAIN,fuzeon.com.sc.omtrdc.net
 DOMAIN,fuzeon.com.ssl.sc.omtrdc.net
 DOMAIN,fuzeszoeal.com
@@ -53358,6 +53423,7 @@ DOMAIN,gammassp.com
 DOMAIN,gammatraffic.com
 DOMAIN,gammi-ltd.ru
 DOMAIN,gamnorard.cfd
+DOMAIN,gamoshi.com
 DOMAIN,gamoshi.io
 DOMAIN,gamutscrewed.com
 DOMAIN,ganalytics.live
@@ -54082,6 +54148,7 @@ DOMAIN,get4click.ru
 DOMAIN,get4games.com
 DOMAIN,getaawp.com
 DOMAIN,getacovidtest.com
+DOMAIN,getadlib.com
 DOMAIN,getadmiral.com
 DOMAIN,getads.ru
 DOMAIN,getaesylvite.click
@@ -54123,6 +54190,7 @@ DOMAIN,getflash.info
 DOMAIN,getflits.com
 DOMAIN,getflowads.net
 DOMAIN,getfluxfile.com
+DOMAIN,getforked.in
 DOMAIN,getformsonline.com
 DOMAIN,getget.rs
 DOMAIN,getglue.com
@@ -54261,6 +54329,7 @@ DOMAIN,gfi.com.ssl.d2.sc.omtrdc.net
 DOMAIN,gfigiicejfeeaafiaadh.world
 DOMAIN,gfiobicsiwurg.space
 DOMAIN,gfjcmnxyiuugp.site
+DOMAIN,gfjfgl3cc6.com
 DOMAIN,gfobrtfibwfaz.space
 DOMAIN,gfp.veta.naver.com
 DOMAIN,gfpxw.com
@@ -54414,6 +54483,7 @@ DOMAIN,giaitrihi88.com
 DOMAIN,giangho.biz
 DOMAIN,gianghomang.com
 DOMAIN,gianteagle.com.102.122.2o7.net
+DOMAIN,giantmobi.com
 DOMAIN,giantpanda.media
 DOMAIN,giaohangnhanh.online
 DOMAIN,giaohangtietkiem.online
@@ -54787,6 +54857,7 @@ DOMAIN,globalacademycme.sc.omtrdc.net
 DOMAIN,globaladblocker.com
 DOMAIN,globaladmedia.com
 DOMAIN,globaladmedia.net
+DOMAIN,globaladredirecttracking.com
 DOMAIN,globaladv.net
 DOMAIN,globalautoliners.com
 DOMAIN,globalbrandsmagazine.com
@@ -55165,6 +55236,7 @@ DOMAIN,gobfrtoxaihsj.online
 DOMAIN,goblin.hupu.com
 DOMAIN,goblinsmanitus.com
 DOMAIN,goblinz-game-analytics-production.up.railway.app
+DOMAIN,gobrowsi.com
 DOMAIN,gobusinessloan.com
 DOMAIN,gocashouts.com
 DOMAIN,gocchiaseit.com
@@ -56329,6 +56401,7 @@ DOMAIN,gscfreight.com.sg
 DOMAIN,gscontxt.net
 DOMAIN,gsdm.tt.omtrdc.net
 DOMAIN,gsdmairforceprod.112.2o7.net
+DOMAIN,gsdthkz.bond
 DOMAIN,gsehwkovtl.data.adobedc.net
 DOMAIN,gsfaasgyuskxq.site
 DOMAIN,gsfresh.com.ssl.sc.omtrdc.net
@@ -56799,13 +56872,8 @@ DOMAIN,guppiessunyietucuna.cyou
 DOMAIN,guppycmp.com
 DOMAIN,guppymedia.com
 DOMAIN,guqownh4gz.data.adobedc.net
-DOMAIN,gurgle.babycenter.com
-DOMAIN,gurgle.ign.com
-DOMAIN,gurgle.mashable.com
 DOMAIN,gurgle.pcmag.com
-DOMAIN,gurgle.retailmenot.com
 DOMAIN,gurgle.spiceworks.com
-DOMAIN,gurgle.whattoexpect.com
 DOMAIN,gurgle.zdbb.net
 DOMAIN,gurletvalidly.cyou
 DOMAIN,gurnetkabbala.com
@@ -57088,6 +57156,7 @@ DOMAIN,h4htfgrei0.com
 DOMAIN,h4tmdz92jq.com
 DOMAIN,h4z2ko7lb.com
 DOMAIN,h5.asterax.top
+DOMAIN,h5.isnssdk.com
 DOMAIN,h5.tv.mi.com
 DOMAIN,h516.thereporteronline.com
 DOMAIN,h559.stamfordadvocate.com
@@ -57329,7 +57398,6 @@ DOMAIN,hamamatsu.com.sc.omtrdc.net
 DOMAIN,hamamelprincessa.com
 DOMAIN,hamanalife.rest
 DOMAIN,hamaraswaraj.in
-DOMAIN,hamburgerblatt.live
 DOMAIN,hamburgerblatt.net
 DOMAIN,hamburgmode.com
 DOMAIN,hameemislam.com
@@ -57998,6 +58066,7 @@ DOMAIN,heimarbeit.top
 DOMAIN,heimdall.hearstapps.com
 DOMAIN,heimdalunwired.cfd
 DOMAIN,heiminfitness.cyou
+DOMAIN,heimsferdir.cloud
 DOMAIN,heimvoll.de
 DOMAIN,heinbfmpsdxnv.online
 DOMAIN,heineken-b2b.edge.nc0.co
@@ -58429,6 +58498,7 @@ DOMAIN,highcpmrevenuegate.com
 DOMAIN,highcpmrevenuenetwork.com
 DOMAIN,highdatabase.com
 DOMAIN,higherhub.com
+DOMAIN,highfivve.com
 DOMAIN,highflyingfood.com
 DOMAIN,highlight.io
 DOMAIN,highlight.run
@@ -59253,6 +59323,7 @@ DOMAIN,hot-tv.com
 DOMAIN,hot.m.shouji.360tpcdn.com
 DOMAIN,hot4k.org
 DOMAIN,hotadultcontent.com
+DOMAIN,hotapi-va.isnssdk.com
 DOMAIN,hotbbuvifu.cc
 DOMAIN,hotbcivuya.today
 DOMAIN,hotbedsleafdom.com
@@ -60264,6 +60335,7 @@ DOMAIN,i.iamgia.com
 DOMAIN,i.idio.co
 DOMAIN,i.im8health.com
 DOMAIN,i.insideweather.com
+DOMAIN,i.isnssdk.com
 DOMAIN,i.jaxxon.com
 DOMAIN,i.jonesroadbeauty.com
 DOMAIN,i.littlesleepies.com
@@ -60315,6 +60387,7 @@ DOMAIN,i1-analytics-use2.serverdata.net.cdn.cloudflare.net
 DOMAIN,i1.go2yd.com
 DOMAIN,i1.services.social.microsoft.com
 DOMAIN,i138.keski-hame.fi
+DOMAIN,i16-tb.isnssdk.com
 DOMAIN,i16-tb.isnssdk.com.edgekey.net
 DOMAIN,i18nmmstat.ucweb.com
 DOMAIN,i1zuobehgr.data.adobedc.net
@@ -60584,6 +60657,7 @@ DOMAIN,icetything.cfd
 DOMAIN,icg-in.com
 DOMAIN,icg-in.info
 DOMAIN,icgirls.com
+DOMAIN,ichannel.isnssdk.com
 DOMAIN,icharlotte.com.ssl.sc.omtrdc.net
 DOMAIN,ichef.com.au
 DOMAIN,ichemia.pl
@@ -60811,6 +60885,7 @@ DOMAIN,idm.skplanet.com
 DOMAIN,idmapper.microsoftcasualgames.com
 DOMAIN,idmb.app.chat.global.xiaomi.net
 DOMAIN,idmchina.net
+DOMAIN,idmgroup.com
 DOMAIN,idnusaplay.org
 DOMAIN,idnzhexoymrlc.space
 DOMAIN,idobridalphotography.com
@@ -61784,6 +61859,7 @@ DOMAIN,incielle.com
 DOMAIN,incimxpfyvtty.online
 DOMAIN,incitystroy.ru
 DOMAIN,inclemassula.shop
+DOMAIN,inclick.net
 DOMAIN,inclick.sk
 DOMAIN,incloak.com
 DOMAIN,includedmotley.com
@@ -61837,6 +61913,7 @@ DOMAIN,independentcitymarket.ca.ssl.sc.omtrdc.net
 DOMAIN,independentmail.com.ssl.sc.omtrdc.net
 DOMAIN,index-log.getresponse.com
 DOMAIN,index-support9.firebaseapp.com
+DOMAIN,index.digital
 DOMAIN,index.ru
 DOMAIN,indexa-matomo.up.railway.app
 DOMAIN,indexad.net
@@ -61968,6 +62045,7 @@ DOMAIN,infestnolle.com
 DOMAIN,infi.net
 DOMAIN,infibroker.com
 DOMAIN,infideloutwaitidion.cfd
+DOMAIN,infillion.com
 DOMAIN,infinario.com
 DOMAIN,infineon-community.com
 DOMAIN,infineoncommunity.com
@@ -61997,6 +62075,7 @@ DOMAIN,infinity-info.com
 DOMAIN,infinity-tracking.com
 DOMAIN,infinity-tracking.net
 DOMAIN,infinityads.com
+DOMAIN,infinityadvt.com
 DOMAIN,infinitycasino-online.fr
 DOMAIN,infinitycasinos.fr
 DOMAIN,infinitydownline.com
@@ -62181,9 +62260,9 @@ DOMAIN,inhabitantquestions.com
 DOMAIN,inhabitedgangoppose.com
 DOMAIN,inhaledrew.com
 DOMAIN,inhckfiknsvba.space
+DOMAIN,inhclick.uk
 DOMAIN,inherefullom.com
 DOMAIN,inheritedgeneralrailroad.com
-DOMAIN,inhouse-ads.kahfads.com
 DOMAIN,inhousead.net
 DOMAIN,inhousedsp.com
 DOMAIN,inhousepharmacy.vu
@@ -62970,6 +63049,7 @@ DOMAIN,ipinyou.com
 DOMAIN,ipkopolski.com
 DOMAIN,ipl.t-liga.ru
 DOMAIN,iplabmilvfbeu.space
+DOMAIN,iplexad.com
 DOMAIN,iplis.ru
 DOMAIN,iplocation-api.wp.trt.com.tr
 DOMAIN,iplogger.cn
@@ -63001,6 +63081,7 @@ DOMAIN,iprimmo.com
 DOMAIN,ipro.com
 DOMAIN,iproanalytics.com
 DOMAIN,iprodeveloper.com.ssl.sc.omtrdc.net
+DOMAIN,iprom.eu
 DOMAIN,iprom.net
 DOMAIN,ipromcloud.com
 DOMAIN,iprotrk.com
@@ -63017,6 +63098,7 @@ DOMAIN,iptvdeals.com
 DOMAIN,iptvpro-france.fr
 DOMAIN,iptvsmarters-tv.com
 DOMAIN,iptvsubscription.fr
+DOMAIN,ipublishmedia.com
 DOMAIN,ipumkcstqolgp.online
 DOMAIN,ipuss.tv
 DOMAIN,ipv4.music.163.com
@@ -63253,7 +63335,6 @@ DOMAIN,ismtpfncxnelg.online
 DOMAIN,ismwhoosis.cfd
 DOMAIN,ismyagiosdiodont.cyou
 DOMAIN,isn.nl
-DOMAIN,isnssdk.com
 DOMAIN,iso100.ru
 DOMAIN,isoamylhagbuts.com
 DOMAIN,isobarswhitier.qpon
@@ -63734,6 +63815,7 @@ DOMAIN,jabamluepvebg.space
 DOMAIN,jabe.kz
 DOMAIN,jablay123lol.com
 DOMAIN,jablonka.info
+DOMAIN,jabmo.app
 DOMAIN,jabra-xpressonline-prod-analytics.azurewebsites.net
 DOMAIN,jabturfembitter.com
 DOMAIN,jacaminfley.com
@@ -65379,7 +65461,6 @@ DOMAIN,jvsspnnctftej.site
 DOMAIN,jvvykkopbzejv.site
 DOMAIN,jvxas.greenrow.com
 DOMAIN,jvxas.wsib2b.com
-DOMAIN,jvxpxl.marriott.com
 DOMAIN,jvxzqiwzgxglg.website
 DOMAIN,jvz5.com
 DOMAIN,jvz8.com
@@ -65625,6 +65706,7 @@ DOMAIN,kaggle.io
 DOMAIN,kaginawa.jp
 DOMAIN,kagonst.com
 DOMAIN,kahblkqxbjscd.website
+DOMAIN,kahfads.com
 DOMAIN,kahrmannsown.de
 DOMAIN,kahuna-fr.fr
 DOMAIN,kahzlsujylqiqe.com
@@ -65786,7 +65868,6 @@ DOMAIN,kapcotool.com
 DOMAIN,kapddlwucuzvz.space
 DOMAIN,kapetracking.com
 DOMAIN,kapital-one.net
-DOMAIN,kapital-one.pro
 DOMAIN,kaplanindex.com
 DOMAIN,kaplanlawpractice.com
 DOMAIN,kaporal-stores.fr
@@ -65823,6 +65904,7 @@ DOMAIN,karrot-pixel.business.daangn.com
 DOMAIN,karsticsoars.cfd
 DOMAIN,kartalescortkizlar.com
 DOMAIN,kartcalques.rest
+DOMAIN,kartenaboch99.site
 DOMAIN,kartenabrechnung-de.firebaseapp.com
 DOMAIN,kartinka.com.ua
 DOMAIN,kartinki.cz
@@ -65876,6 +65958,7 @@ DOMAIN,kaurqcckxtmxz.online
 DOMAIN,kaushiktradingsystem.com
 DOMAIN,kavacanada.ca
 DOMAIN,kavanethique.com
+DOMAIN,kavanga.com
 DOMAIN,kavanga.ru
 DOMAIN,kavblcvs.com
 DOMAIN,kavebi.site
@@ -66926,6 +67009,7 @@ DOMAIN,knzympordzwua.website
 DOMAIN,ko-racingshop.com
 DOMAIN,ko.snstatic.fi
 DOMAIN,ko.stripchat.dad
+DOMAIN,ko.stripchat.nexus
 DOMAIN,ko7u8b.space
 DOMAIN,koadubvn.telemetry.connect.us-east-1.amazonaws.com
 DOMAIN,koalaaspen.com
@@ -67295,6 +67379,7 @@ DOMAIN,ks2rescue.co.uk
 DOMAIN,ks49swu6lo.data.adobedc.net
 DOMAIN,ks96.vip
 DOMAIN,ksa8888.com
+DOMAIN,ksartenaboch67.site
 DOMAIN,ksceuuupvjpes.space
 DOMAIN,ksdnewr.com
 DOMAIN,ksds.jp
@@ -67586,7 +67671,6 @@ DOMAIN,kwanquam.cyou
 DOMAIN,kway.co.il
 DOMAIN,kwbdjazbglump.space
 DOMAIN,kwbezdvbz5.data.adobedc.net
-DOMAIN,kwbrtpsruanue.site
 DOMAIN,kwdddymzcebzh.site
 DOMAIN,kwdimbolgl.data.adobedc.net
 DOMAIN,kwf.122.2o7.net
@@ -68518,6 +68602,7 @@ DOMAIN,leadmediapartners.com
 DOMAIN,leadmy.pl
 DOMAIN,leadn.pl
 DOMAIN,leadobur.com
+DOMAIN,leadpoint.com
 DOMAIN,leadrebel.io
 DOMAIN,leads.black
 DOMAIN,leads.radioedit.iheart.com
@@ -68534,6 +68619,7 @@ DOMAIN,leadstar.pl
 DOMAIN,leadsy.ai
 DOMAIN,leadtracking.plumvoice.com
 DOMAIN,leady.com
+DOMAIN,leadzai.com
 DOMAIN,leadzu.com
 DOMAIN,leadzupc.com
 DOMAIN,leafcupdarting.qpon
@@ -68989,6 +69075,7 @@ DOMAIN,lfzerayskzafi.online
 DOMAIN,lg-gartengestaltung-gmbh.de
 DOMAIN,lg-npltf.com
 DOMAIN,lg-onecom-io.web.app
+DOMAIN,lg.media
 DOMAIN,lg.naukri.com
 DOMAIN,lgaadv.actonsoftware.com
 DOMAIN,lgadamericas.tt.omtrdc.net
@@ -69590,6 +69677,7 @@ DOMAIN,live-draw-hk-tercepat.xyz
 DOMAIN,live-ifs.tanx.com
 DOMAIN,live-legerdesktop.wixstudio.com
 DOMAIN,live-microsoft.fr
+DOMAIN,live-microsoft.online
 DOMAIN,live-redpackrain.ksapisrv.com
 DOMAIN,live-streted.wixstudio.com
 DOMAIN,live-tfs-omnilytics.azurewebsites.net
@@ -69867,6 +69955,7 @@ DOMAIN,lm1o9ejjs.com
 DOMAIN,lm865.com
 DOMAIN,lm882.com
 DOMAIN,lmadps.jp
+DOMAIN,lmads.net
 DOMAIN,lmbejswnqoift.space
 DOMAIN,lmbmr7zw3.com
 DOMAIN,lmbsy.qq.com
@@ -69988,6 +70077,7 @@ DOMAIN,localhussies.com
 DOMAIN,localmantra.com
 DOMAIN,localmediabuying.com
 DOMAIN,localpoint.ch
+DOMAIN,localsensor.com
 DOMAIN,localworld.co.uk.ssl.sc.omtrdc.net
 DOMAIN,localytics.com
 DOMAIN,locatedcontemn.com
@@ -70183,6 +70273,7 @@ DOMAIN,log-lf.snssdk.com
 DOMAIN,log-lq.snssdk.com
 DOMAIN,log-mediation.easemobi.net
 DOMAIN,log-mediation.smartvisionapp.com
+DOMAIN,log-mva.isnssdk.com
 DOMAIN,log-nontt.bytegsdk.com
 DOMAIN,log-operate-1.eye4.cn
 DOMAIN,log-pq.shopfully.cloud
@@ -70379,6 +70470,7 @@ DOMAIN,log.immergo.tv
 DOMAIN,log.internetat.tv
 DOMAIN,log.ireader.com
 DOMAIN,log.irkwdp.com
+DOMAIN,log.isnssdk.com
 DOMAIN,log.iwnchbwgroup.com
 DOMAIN,log.iypkb6.com
 DOMAIN,log.jackpotfriendsslots.com
@@ -70548,7 +70640,6 @@ DOMAIN,log.tbs.qq.com
 DOMAIN,log.tec73.com
 DOMAIN,log.thebestoneapp.top
 DOMAIN,log.theqweasdzxc.com
-DOMAIN,log.thumbnails.opera.com
 DOMAIN,log.tidycleanerpro.com
 DOMAIN,log.tienphong.vn
 DOMAIN,log.tiktokv.com
@@ -71469,7 +71560,6 @@ DOMAIN,lr-ingest.com
 DOMAIN,lr-ingest.io
 DOMAIN,lr-intake.com
 DOMAIN,lr8znx4rnowrb5owqkq1kmh.cfd
-DOMAIN,lrabpzlebrgxh.website
 DOMAIN,lrafahzbolzqk.space
 DOMAIN,lrahczlcvkioo.online
 DOMAIN,lraline.com
@@ -71761,6 +71851,7 @@ DOMAIN,luckywavecasino-fr.fr
 DOMAIN,luckywins-casino.fr
 DOMAIN,lucrevante.net
 DOMAIN,lucrinearraign.com
+DOMAIN,lucronai.net
 DOMAIN,lucroustoxcatl.com
 DOMAIN,lucrumvoyaged.com
 DOMAIN,ludashi.com
@@ -71790,6 +71881,7 @@ DOMAIN,luisrivera.com
 DOMAIN,luizmatoso.com.br
 DOMAIN,lukpiot0dz.ru
 DOMAIN,lukycat.com
+DOMAIN,luladiffusion.com
 DOMAIN,luljmaambnzkd.website
 DOMAIN,lullianweezle.com
 DOMAIN,lullscomarca.com
@@ -72407,6 +72499,7 @@ DOMAIN,maebtjn.com
 DOMAIN,maestro-ue1.tps.dv.tech
 DOMAIN,maestrocard.com.102.122.2o7.net
 DOMAIN,maestrogulpedgag.com
+DOMAIN,maf.ad
 DOMAIN,mafacture-orange.fr
 DOMAIN,mafeyyoyo.com
 DOMAIN,maffledevour.rest
@@ -72990,6 +73083,7 @@ DOMAIN,marionneau.fr
 DOMAIN,marionstar.com.sc.omtrdc.net
 DOMAIN,marionstar.com.ssl.d1.sc.omtrdc.net
 DOMAIN,marisappear.pro
+DOMAIN,mariusleontiuc.ro
 DOMAIN,mariuszmroz.pl
 DOMAIN,mark-media.com.ua
 DOMAIN,mark.l.qq.com
@@ -73247,6 +73341,7 @@ DOMAIN,matcaogeujmco.website
 DOMAIN,match-mate.jp
 DOMAIN,match-view-photos.weebly.com
 DOMAIN,match.p4p.1688.com
+DOMAIN,match2one.com
 DOMAIN,match2one.net
 DOMAIN,matchbin-assets.s3.amazonaws.com
 DOMAIN,matchbin.com
@@ -76729,6 +76824,7 @@ DOMAIN,media.gameduell.de
 DOMAIN,media.innity.net.edgekey.net
 DOMAIN,media.liquidus.net
 DOMAIN,media.net
+DOMAIN,media.reviewjournal.com
 DOMAIN,media.richrelevance.com
 DOMAIN,media.syracuse.com
 DOMAIN,media01.s24.com
@@ -76785,6 +76881,7 @@ DOMAIN,median.eu
 DOMAIN,medianet-match.dotomi.com
 DOMAIN,medianewsonline.com
 DOMAIN,mediaownerscloud.com
+DOMAIN,mediapal.net
 DOMAIN,mediapalmtree.com
 DOMAIN,mediapass.com
 DOMAIN,mediapipe.org
@@ -79184,6 +79281,7 @@ DOMAIN,mlnznkfputwiw.site
 DOMAIN,mlobzaakifapu.website
 DOMAIN,mlog.aipai.com
 DOMAIN,mlog.bigda.com
+DOMAIN,mlog.dianping.com
 DOMAIN,mlog.wangsu.com
 DOMAIN,mlog.wangsu.com.wswebcdn.com
 DOMAIN,mlpbbontwcvbj.online
@@ -79406,6 +79504,7 @@ DOMAIN,mobileactive.com
 DOMAIN,mobilead.kuwo.cn
 DOMAIN,mobilead.vn
 DOMAIN,mobileadexchange.net
+DOMAIN,mobileads.com
 DOMAIN,mobileads.indiatimes.com
 DOMAIN,mobileads.msn.com
 DOMAIN,mobileadstrk.com
@@ -79545,6 +79644,7 @@ DOMAIN,moen.122.2o7.net
 DOMAIN,moengagewebsdk.imgix.net
 DOMAIN,moetxylosid.qpon
 DOMAIN,moevideo.biz
+DOMAIN,moevideo.com
 DOMAIN,mof-analytics.apps.fslabs.net
 DOMAIN,mofaenterprises.com
 DOMAIN,moffpubsweary.cyou
@@ -79640,6 +79740,7 @@ DOMAIN,mon.ad.xelements.cn
 DOMAIN,mon.avito.ru
 DOMAIN,mon.byteoversea.com
 DOMAIN,mon.capcutapi.us
+DOMAIN,mon.isnssdk.com
 DOMAIN,mon.sgsnssdk.com
 DOMAIN,mon.snssdk.com
 DOMAIN,mon.tiktokv.com
@@ -79717,6 +79818,7 @@ DOMAIN,monetizer.co
 DOMAIN,monetizer.com
 DOMAIN,monetizer101.com
 DOMAIN,monetizze.com.br
+DOMAIN,monetumo.com
 DOMAIN,monexis.co
 DOMAIN,money.dailyhunt.in
 DOMAIN,moneybot.net
@@ -79842,6 +79944,7 @@ DOMAIN,moonhub.work
 DOMAIN,moonhunt.pro
 DOMAIN,moonicorn.network
 DOMAIN,moonlighthathel.org
+DOMAIN,moonlitads.com
 DOMAIN,moonliteco.in
 DOMAIN,moonrocketaffiliates.com
 DOMAIN,moonsbioto.casa
@@ -79975,6 +80078,7 @@ DOMAIN,motomundohn.com.data.adobedc.net
 DOMAIN,motorcycleshows.com.102.122.2o7.net
 DOMAIN,motorik.io
 DOMAIN,motorsnag.com
+DOMAIN,motorsport-cdn.ex.co
 DOMAIN,motorsportmanagement.co.uk
 DOMAIN,motorsportreg.com.sc.omtrdc.net
 DOMAIN,motorsportreg.com.ssl.sc.omtrdc.net
@@ -80571,6 +80675,7 @@ DOMAIN,muskokaregion.com.data.adobedc.net
 DOMAIN,muskpromo.com
 DOMAIN,muskurahat.com
 DOMAIN,muskurahatmusic.com
+DOMAIN,muslimadnetwork.com
 DOMAIN,musoearlap.com
 DOMAIN,musquawchoky.click
 DOMAIN,mussedcraal.com
@@ -80758,6 +80863,7 @@ DOMAIN,mybbc-analytics.files.bbci.co.uk
 DOMAIN,mybestclick.net
 DOMAIN,mybestcpm.com
 DOMAIN,mybia4music.com
+DOMAIN,mybid.io
 DOMAIN,mybidad.com
 DOMAIN,mybloglog.com
 DOMAIN,myblogshop.top
@@ -81208,7 +81314,6 @@ DOMAIN,napcard.net
 DOMAIN,napgame24h.com
 DOMAIN,napierkiaki.qpon
 DOMAIN,napiujsag.hu
-DOMAIN,napl.pl
 DOMAIN,naplau.com
 DOMAIN,naplesnews.com.sc.omtrdc.net
 DOMAIN,naplesnews.com.ssl.sc.omtrdc.net
@@ -81255,6 +81360,7 @@ DOMAIN,nasieieviller.cfd
 DOMAIN,nasimobi.com
 DOMAIN,nasm.actonsoftware.com
 DOMAIN,nasodresser.com
+DOMAIN,nasrev.com
 DOMAIN,nasrispit.com
 DOMAIN,nasrollully.cfd
 DOMAIN,nassauparadiseisland.com.102.122.2o7.net
@@ -81270,6 +81376,7 @@ DOMAIN,natalesivers.com
 DOMAIN,nataliawalthphotography.com
 DOMAIN,natanpronta.imfast.io
 DOMAIN,natero.com
+DOMAIN,natexo-programmatic.com
 DOMAIN,natgeotv.com.data.adobedc.net
 DOMAIN,natgeotv.com.sc.omtrdc.net
 DOMAIN,nathanaonnen.shop
@@ -81305,7 +81412,10 @@ DOMAIN,native.tportal.hr
 DOMAIN,nativead.s3.amazonaws.com
 DOMAIN,nativeadmatch.com
 DOMAIN,nativeads.com
+DOMAIN,nativeadscamp.com
 DOMAIN,nativeadsfeed.com
+DOMAIN,nativeadvertising.com
+DOMAIN,nativeadvertisinginstitute.com
 DOMAIN,nativegram.com
 DOMAIN,nativemedia.rs
 DOMAIN,nativemem.com
@@ -81556,6 +81666,7 @@ DOMAIN,needlive.com
 DOMAIN,needtosellmyhousefast.com
 DOMAIN,needyoudate.com
 DOMAIN,neekstore.com
+DOMAIN,nefta.io
 DOMAIN,nefujrvspmhmo.site
 DOMAIN,negatedebits.com
 DOMAIN,negerpeptizetez.qpon
@@ -81804,6 +81915,7 @@ DOMAIN,newchallenges-dsp.com
 DOMAIN,newcommreview.com
 DOMAIN,newcreatework.monster
 DOMAIN,newdosug.eu
+DOMAIN,newdreamglobal.com
 DOMAIN,neweed.org
 DOMAIN,newengland.sla.org
 DOMAIN,newequipment.com.sc.omtrdc.net
@@ -81846,7 +81958,6 @@ DOMAIN,news-cdn.site
 DOMAIN,news-events.apple.com
 DOMAIN,news-glance.com
 DOMAIN,news-headlines.co
-DOMAIN,news-id.feednews.com
 DOMAIN,news-img.site
 DOMAIN,news-leader.com.ssl.d1.sc.omtrdc.net
 DOMAIN,news-press.com.sc.omtrdc.net
@@ -81964,6 +82075,7 @@ DOMAIN,nexoscans.com
 DOMAIN,nexrtb.com
 DOMAIN,nexsource.de
 DOMAIN,nexstar.data.adobedc.net
+DOMAIN,nexstardigital.com
 DOMAIN,next-bahn.de.ssl.sc.omtrdc.net
 DOMAIN,next.lv
 DOMAIN,next14.com
@@ -81978,6 +82090,7 @@ DOMAIN,nextia.d1.sc.omtrdc.net
 DOMAIN,nextlevel.com
 DOMAIN,nextlevelagency.com
 DOMAIN,nextleveltracking.eu
+DOMAIN,nextmillennium.com
 DOMAIN,nextmillennium.io
 DOMAIN,nextsmarty.com
 DOMAIN,nextspain.com.data.adobedc.net
@@ -81985,6 +82098,7 @@ DOMAIN,nextstat.com
 DOMAIN,nextstudent.com
 DOMAIN,nexttads.com
 DOMAIN,nexttopchef.com
+DOMAIN,nexus-soft.org
 DOMAIN,nexus.firecrown.com
 DOMAIN,nexus.vin
 DOMAIN,nexusbloom.xyz
@@ -82115,6 +82229,7 @@ DOMAIN,nicelyfrom.com
 DOMAIN,nicelymodulo.com
 DOMAIN,nicepage.io
 DOMAIN,niche3d.us
+DOMAIN,nicheadnetwork.com
 DOMAIN,nichedlinks.com
 DOMAIN,nichehuset.dk
 DOMAIN,nichtkendir.com
@@ -82909,6 +83024,7 @@ DOMAIN,nsfera.pl
 DOMAIN,nsg.symantec.com
 DOMAIN,nshvjayrvuykf.online
 DOMAIN,nshyeddlmogud.site
+DOMAIN,nsightful.com
 DOMAIN,nsignal.net
 DOMAIN,nsis.bisrv.com
 DOMAIN,nsjqdwapjiwbe.site
@@ -84153,6 +84269,7 @@ DOMAIN,omnatuor.com
 DOMAIN,omni-ads.omni.news
 DOMAIN,omni-dex.io
 DOMAIN,omniappz.com
+DOMAIN,omnicommediagroup.nl
 DOMAIN,omniconvert.com
 DOMAIN,omnijay.com
 DOMAIN,omnikick.com
@@ -84223,6 +84340,7 @@ DOMAIN,onclckstr.com
 DOMAIN,onclcktg.com
 DOMAIN,onclckvd.com
 DOMAIN,onclick.ir
+DOMAIN,onclicka.com
 DOMAIN,onclickads.net
 DOMAIN,onclickalgo.com
 DOMAIN,onclickgenius.com
@@ -84320,6 +84438,7 @@ DOMAIN,onetag.co.kr
 DOMAIN,onetag.com
 DOMAIN,onetag.net
 DOMAIN,onetarget.ru
+DOMAIN,onetech.group
 DOMAIN,onethingpcs.com
 DOMAIN,onetime.com.ssl.sc.omtrdc.net
 DOMAIN,onetouch8.info
@@ -84437,6 +84556,7 @@ DOMAIN,onmicrosoft.co
 DOMAIN,onmitsu.jp
 DOMAIN,onne.link
 DOMAIN,onpharmvermen.com
+DOMAIN,onprospects.com
 DOMAIN,onrio.com.br
 DOMAIN,onrt-stsdk.vivo.com.cn
 DOMAIN,onsclick.com
@@ -85348,6 +85468,7 @@ DOMAIN,outplayed.com
 DOMAIN,outplotplates.com
 DOMAIN,outpost.co.ke
 DOMAIN,outpro.net
+DOMAIN,outpush.io
 DOMAIN,outpush.net
 DOMAIN,outraveprinkledrought.cfd
 DOMAIN,outrigger.com.ssl.sc.omtrdc.net
@@ -85560,6 +85681,7 @@ DOMAIN,oznsetopzuhuj.online
 DOMAIN,oznyzuzjdymjy.site
 DOMAIN,ozonateamoebid.cfd
 DOMAIN,ozone.10jqka.com.cn
+DOMAIN,ozoneproject.com
 DOMAIN,ozonereimfluids.qpon
 DOMAIN,ozonizeardish.cfd
 DOMAIN,ozotypealisp.com
@@ -85819,6 +85941,7 @@ DOMAIN,packwaxtoner.shop
 DOMAIN,pacontainer.s3.amazonaws.com
 DOMAIN,pacsun.com.ssl.d2.sc.omtrdc.net
 DOMAIN,pad.mymovies.it
+DOMAIN,paddlewaver.com
 DOMAIN,paddypower.it
 DOMAIN,padgntohmxigt.site
 DOMAIN,padmainvest.store
@@ -86078,6 +86201,7 @@ DOMAIN,pangolin-sdk-toutiao-b.com
 DOMAIN,pangolin-sdk-toutiao.com
 DOMAIN,pangolin-sdk-toutiao1.com
 DOMAIN,pangolin.snssdk.com
+DOMAIN,pangolin16.isnssdk.com
 DOMAIN,pangolin16.sgsnssdk.com
 DOMAIN,pangsymmory.com
 DOMAIN,panhardware.com
@@ -86362,6 +86486,7 @@ DOMAIN,paupsoborofoow.net
 DOMAIN,pausible.flaq.ai
 DOMAIN,pauuyzkjladqm.space
 DOMAIN,pavanesbedizen.com
+DOMAIN,paved.com
 DOMAIN,paves.prudishfakerswaag.cyou
 DOMAIN,pavilioncollect.com
 DOMAIN,pavinginperth.com.au
@@ -86424,6 +86549,7 @@ DOMAIN,paypopup.com
 DOMAIN,paysafecard.com.102.122.2o7.net
 DOMAIN,payserve.com
 DOMAIN,paytogether.net
+DOMAIN,paytunes.in
 DOMAIN,paywall-ad-bucket.s3.amazonaws.com
 DOMAIN,paywall.folha.uol.com.br
 DOMAIN,paywall.forbes.ua
@@ -86855,6 +86981,7 @@ DOMAIN,performancerevenue.com
 DOMAIN,performancerevenues.com
 DOMAIN,performancing.com
 DOMAIN,performax.cz
+DOMAIN,performena.com
 DOMAIN,performgroup.com.102.122.2o7.net
 DOMAIN,performics.com
 DOMAIN,performmedia.com
@@ -87050,6 +87177,7 @@ DOMAIN,pg-ad-lgsmartad-com.aws-prd.net
 DOMAIN,pg-analytics.picogear.com
 DOMAIN,pg-prebid-server.rubiconproject.com
 DOMAIN,pg.ssl.sc.omtrdc.net
+DOMAIN,pg.ziffstatic.com
 DOMAIN,pg8wfspjch.data.adobedc.net
 DOMAIN,pgalvaoteles.pt
 DOMAIN,pgammedia.com
@@ -87124,6 +87252,7 @@ DOMAIN,pharm-discounter.com
 DOMAIN,pharm-store.com
 DOMAIN,pharmacal.com
 DOMAIN,pharmacie-centrale-annecy.fr
+DOMAIN,pharmacie-du-lion-thionville.fr
 DOMAIN,pharmacie-espacesaintquentin.fr
 DOMAIN,pharmacie-gare-austerlitz.fr
 DOMAIN,pharmacie-sterling.fr
@@ -87418,7 +87547,6 @@ DOMAIN,pilierplacange.store
 DOMAIN,pilinedates.qpon
 DOMAIN,pilinehallingwat.cyou
 DOMAIN,pilkarskisklep.com
-DOMAIN,pillar-mintblock.live
 DOMAIN,pillar-trovera.cloud
 DOMAIN,pillarmintblock.net
 DOMAIN,pillarscorbeau.cfd
@@ -88228,7 +88356,6 @@ DOMAIN,pixel.nordicdataresources.net
 DOMAIN,pixel.np6.net
 DOMAIN,pixel.nudgify.com
 DOMAIN,pixel.onead.com.tw
-DOMAIN,pixel.onprospects.com
 DOMAIN,pixel.ops-waf.dpprod.cp1.news.com.au
 DOMAIN,pixel.optimeeze.data.adeo.cloud
 DOMAIN,pixel.orichi.info
@@ -88287,6 +88414,7 @@ DOMAIN,pixelcounter.expansion.com
 DOMAIN,pixelcounter.marca.com
 DOMAIN,pixelcounter.telva.com
 DOMAIN,pixeleze.com
+DOMAIN,pixelflow.so
 DOMAIN,pixelglobal.sojern.com
 DOMAIN,pixelhere.com
 DOMAIN,pixelkatze.de
@@ -88295,6 +88423,7 @@ DOMAIN,pixellog.io
 DOMAIN,pixelmoonstudio.com
 DOMAIN,pixelpluses.com
 DOMAIN,pixelpop.co
+DOMAIN,pixelprose.fr
 DOMAIN,pixelriverforge.com
 DOMAIN,pixels-1.ingbank.com.tr
 DOMAIN,pixels-cache.icelandair.com
@@ -89315,6 +89444,7 @@ DOMAIN,pocustrack.com
 DOMAIN,pocxnvchjggmx.online
 DOMAIN,podawacz.cmcmedia.pl
 DOMAIN,podbex.com
+DOMAIN,podcastswaves.com
 DOMAIN,podcorn.com
 DOMAIN,poddon-moskva.ru
 DOMAIN,podefr2.net
@@ -89580,6 +89710,7 @@ DOMAIN,popunder.bid
 DOMAIN,popunder.net
 DOMAIN,popunderstar.com
 DOMAIN,popunderz.com
+DOMAIN,popunderzone.com
 DOMAIN,popup-static.unisender.com
 DOMAIN,popup.msn.com
 DOMAIN,popup.sapoapps.vn
@@ -89940,7 +90071,6 @@ DOMAIN,powertunnel.org
 DOMAIN,powr-counter.herokuapp.com
 DOMAIN,pows-of-japan.net
 DOMAIN,powv1deo.cc
-DOMAIN,powvideo.net
 DOMAIN,poxedtigress.com
 DOMAIN,poyva.com
 DOMAIN,pozka.icu
@@ -89981,7 +90111,6 @@ DOMAIN,pppghkwlocxby.space
 DOMAIN,pps-log.feednews.com
 DOMAIN,pps-log.oleads.com
 DOMAIN,pps-log.op-mobile.opera.com
-DOMAIN,pps-token.op-mobile.opera.com
 DOMAIN,pps.mycard.com.au.greylabeldelivery.com
 DOMAIN,pps.nab.com.au.greylabeldelivery.com
 DOMAIN,pps.nabtrade.com.au.greylabeldelivery.com
@@ -90100,6 +90229,7 @@ DOMAIN,prebid-server.rubiconproject.com
 DOMAIN,prebid.attekmi.co
 DOMAIN,prebid.b-cdn.net
 DOMAIN,prebid.bangladsp.com
+DOMAIN,prebid.blogcluster.nl
 DOMAIN,prebid.glance.com
 DOMAIN,prebid.inmobi.com
 DOMAIN,prebid.jazzdsp.com
@@ -90144,6 +90274,7 @@ DOMAIN,predictivadvertising.com
 DOMAIN,predictivdisplay.com
 DOMAIN,predictive-booking-analytics.streamlit.app
 DOMAIN,predictiveresponse.net
+DOMAIN,predicto.ai
 DOMAIN,predmety.in.ua
 DOMAIN,prednisone.digital
 DOMAIN,predskolaci.cz
@@ -90488,7 +90619,6 @@ DOMAIN,prod.log.frsbg01.shadow.tech
 DOMAIN,prod.report.nacustomerexperience.citi.com
 DOMAIN,prod.telemetry.suds.wwro.aws.dev
 DOMAIN,prod.us-east-1.telemetry-v2.kiro.dev
-DOMAIN,prod.welocal.cloud
 DOMAIN,proddedfrantic.cfd
 DOMAIN,prodentim101.com
 DOMAIN,prodhome1analyticslistener.mysoluto.com
@@ -90581,6 +90711,7 @@ DOMAIN,programalban.org
 DOMAIN,programandojuntos.us.tempcloudsite.com
 DOMAIN,programattik.com
 DOMAIN,programdiag.com
+DOMAIN,programetrix.com
 DOMAIN,programloader.click
 DOMAIN,programmatic.cz
 DOMAIN,programmatic.ru
@@ -90598,6 +90729,7 @@ DOMAIN,project-dapp.vercel.app
 DOMAIN,project-page-loading.firebaseapp.com
 DOMAIN,project-xai.com
 DOMAIN,project0.cc
+DOMAIN,projectadv.it
 DOMAIN,projectagora.com
 DOMAIN,projectagora.net
 DOMAIN,projectagora.s3.amazonaws.com
@@ -91349,6 +91481,7 @@ DOMAIN,pushdy.vn
 DOMAIN,pushe.co
 DOMAIN,pushengage.com
 DOMAIN,pusherism.com
+DOMAIN,pushground.com
 DOMAIN,pushify.co
 DOMAIN,pushify.com
 DOMAIN,pushimg.com
@@ -92701,7 +92834,6 @@ DOMAIN,ramp.city
 DOMAIN,rampanel.com
 DOMAIN,rampidads.com
 DOMAIN,rampmetrics.com
-DOMAIN,ramsalt.com
 DOMAIN,ramtaperla.com
 DOMAIN,ramu.ru
 DOMAIN,ramuleupbrim.com
@@ -93412,6 +93544,7 @@ DOMAIN,reg.techweb.com
 DOMAIN,regal88movies.com
 DOMAIN,regalcapitalinvestment.digital
 DOMAIN,regalminttreasury.store
+DOMAIN,regalrisemedia.com
 DOMAIN,regalvestbrook.store
 DOMAIN,regardingpectoralcollapse.com
 DOMAIN,rege-reifungswerk.online
@@ -93423,12 +93556,12 @@ DOMAIN,reggabiberon.cyou
 DOMAIN,regi.di.atlas.samsung.com
 DOMAIN,regi.tech
 DOMAIN,regianfrisure.cfd
+DOMAIN,regie-sc.ch
 DOMAIN,regie.story-fr.com
 DOMAIN,regie.touleco.fr
 DOMAIN,regiobank.nl.ssl.sc.omtrdc.net
 DOMAIN,regiofondencia.store
 DOMAIN,regiofondione.store
-DOMAIN,regioncreditunions.live
 DOMAIN,regions.com.sc.omtrdc.net
 DOMAIN,regions.com.ssl.sc.omtrdc.net
 DOMAIN,register.appsflyer.com
@@ -93475,6 +93608,7 @@ DOMAIN,reindeermaple.mobi
 DOMAIN,reindeersea.com
 DOMAIN,reinvconge.casa
 DOMAIN,reinvigorate.net
+DOMAIN,reisbungslosch95.site
 DOMAIN,reiscortezia.adv.br
 DOMAIN,reiseklarheit.de
 DOMAIN,reishus.de
@@ -93777,7 +93911,6 @@ DOMAIN,res-elle-fr-cddc.at-o.net
 DOMAIN,res-femina-fr-cddc.at-o.net
 DOMAIN,res-franc-tireur-fr-cddc.at-o.net
 DOMAIN,res-marianne-net-cddc.at-o.net
-DOMAIN,res-odx.op-mobile.opera.com
 DOMAIN,res-t18-fr-cddc.at-o.net
 DOMAIN,res.mi.baidu.com
 DOMAIN,res.mmstat.com
@@ -94217,6 +94350,8 @@ DOMAIN,richmetrics.com
 DOMAIN,richmondraceway.com.data.adobedc.net
 DOMAIN,richpops.com
 DOMAIN,richpopup.com
+DOMAIN,richpush.co
+DOMAIN,richpush.com
 DOMAIN,richreceipt.com
 DOMAIN,richthof.com
 DOMAIN,richwebmaster.com
@@ -94397,6 +94532,7 @@ DOMAIN,riverlandsfreerange.com.au
 DOMAIN,riverspin-fr.fr
 DOMAIN,riverspin.fr
 DOMAIN,riverspins.fr
+DOMAIN,rivertraffic.com
 DOMAIN,rivervaultessa.store
 DOMAIN,riverviewcacheaways.com
 DOMAIN,rivinadinomic.qpon
@@ -94404,6 +94540,7 @@ DOMAIN,rivlathieeton.cfd
 DOMAIN,rivo-frrance.fr
 DOMAIN,rivocasino.fr
 DOMAIN,rivona-valsartan.com
+DOMAIN,rixbeedesk.com
 DOMAIN,rixengine.com
 DOMAIN,rixie-kauf.com
 DOMAIN,rixyzarf.qpon
@@ -94696,6 +94833,7 @@ DOMAIN,rogers.com.d1.sc.omtrdc.net
 DOMAIN,rogers.com.ssl.d1.sc.omtrdc.net
 DOMAIN,rogerscommunicaitonp.tt.omtrdc.net
 DOMAIN,rogerscommunicationspartnership.data.adobedc.net
+DOMAIN,rogersmedia.com
 DOMAIN,rogersmedia.com.sc.omtrdc.net
 DOMAIN,rogersmedia.com.ssl.sc.omtrdc.net
 DOMAIN,rogersmedia.tt.omtrdc.net
@@ -94712,6 +94850,7 @@ DOMAIN,rohiems.com
 DOMAIN,rohn-shop.com
 DOMAIN,roi.soulapp.cn
 DOMAIN,roia.biz
+DOMAIN,roiads.co
 DOMAIN,roibest-report-sdk.qiliangjia.com
 DOMAIN,roilayensttruish.cyou
 DOMAIN,roilbereave.click
@@ -95049,6 +95188,8 @@ DOMAIN,rsc-mntz.vidaahub.com
 DOMAIN,rscisi-hguzf-6q7cws-relh.pages.dev
 DOMAIN,rscomponentsltd.tt.omtrdc.net
 DOMAIN,rsecahgkyjzas.site
+DOMAIN,rseibungslosch89.top
+DOMAIN,rseibungslosch99.xyz
 DOMAIN,rsepzlidkwtdt.site
 DOMAIN,rsezsegxpjyps.site
 DOMAIN,rsfgthx.bond
@@ -95184,6 +95325,7 @@ DOMAIN,rtbuzz.net
 DOMAIN,rtbwave.com
 DOMAIN,rtbweb.com
 DOMAIN,rtbwise.com
+DOMAIN,rtbyield.com
 DOMAIN,rtc-logger-ie.tiktokv.eu.ttdns3.com
 DOMAIN,rtc-logger-ttp2.tiktokv.eu
 DOMAIN,rtc-logger-ttp2.tiktokv.eu.ttdns3.com
@@ -95588,6 +95730,7 @@ DOMAIN,ruytsxohizytc.online
 DOMAIN,ruzi-hana.co.jp
 DOMAIN,ruzrrgqtqukxm.online
 DOMAIN,rv-ads.supplyframe.com
+DOMAIN,rv-assets.softonic.com
 DOMAIN,rv.furaffinity.net
 DOMAIN,rvapps.io
 DOMAIN,rvbmvjzymhmai.website
@@ -95823,7 +95966,6 @@ DOMAIN,s-mania.com
 DOMAIN,s-matomo-prod.secourspop.fr
 DOMAIN,s-matomo01.lulea.se
 DOMAIN,s-odx.oleads.com
-DOMAIN,s-odx.osite99.com
 DOMAIN,s-onetag.com
 DOMAIN,s-parta.za.pl
 DOMAIN,s-ring-fallback.msedge.net
@@ -95920,6 +96062,7 @@ DOMAIN,s19a.biz
 DOMAIN,s1block.com
 DOMAIN,s1plumbing.com
 DOMAIN,s1vesta.com
+DOMAIN,s2.adform.net.cn-v1.edgekey.net
 DOMAIN,s2.go-mpulse.net
 DOMAIN,s21-ad.ap4r.com
 DOMAIN,s211.mcall.com
@@ -95993,6 +96136,7 @@ DOMAIN,s90yfdobey.data.adobedc.net
 DOMAIN,s95.cnzz.com
 DOMAIN,s96.cnzz.com
 DOMAIN,s981.pitajalainen.fi
+DOMAIN,s99i.org
 DOMAIN,s9ypm2ajxo.data.adobedc.net
 DOMAIN,sa-ad-lgsmartad-com.aws-prd.net
 DOMAIN,sa-api.hilman.space
@@ -96021,6 +96165,7 @@ DOMAIN,sabagame.com
 DOMAIN,sabaidea.cloud
 DOMAIN,sabakhalassoes.com
 DOMAIN,sabavision.com
+DOMAIN,sabio.inc
 DOMAIN,sabio.us
 DOMAIN,sabirspartancarayan.cfd
 DOMAIN,sabjwjgulugag.website
@@ -96062,7 +96207,6 @@ DOMAIN,saclongchamp-solde.fr
 DOMAIN,saclongchampfr.fr
 DOMAIN,sacralsbusby.com
 DOMAIN,sacramentokings.com.data.adobedc.net
-DOMAIN,sacramentokingstar-supply-chain-inc.shop
 DOMAIN,sacredmusicapp.sc.omtrdc.net
 DOMAIN,sacredphoenix.com
 DOMAIN,sacsboutique.fr
@@ -96306,7 +96450,6 @@ DOMAIN,sancdn.net
 DOMAIN,sancydubai.com
 DOMAIN,sandales-enfant.fr
 DOMAIN,sandalon.com
-DOMAIN,sandbanking.xyz
 DOMAIN,sandbella.com
 DOMAIN,sandbox.tinypass.com
 DOMAIN,sandboxle.com.cn
@@ -96355,6 +96498,7 @@ DOMAIN,sanseemp.com
 DOMAIN,sanseracingteam.com
 DOMAIN,sansmadly.com
 DOMAIN,sansyettusk.com
+DOMAIN,santaads.com
 DOMAIN,santander.data.adobedc.net
 DOMAIN,santanderamerica.data.adobedc.net
 DOMAIN,santanderargentina.tt.omtrdc.net
@@ -96594,7 +96738,6 @@ DOMAIN,sc.pages03.net
 DOMAIN,sc.sc-analytics.jp
 DOMAIN,sc.todaytix.com
 DOMAIN,sc0m.co.de
-DOMAIN,sc88-live.net
 DOMAIN,sc9wcrchfa.data.adobedc.net
 DOMAIN,sca.samsung.com
 DOMAIN,scababybrand.112.2o7.net
@@ -97269,7 +97412,6 @@ DOMAIN,securifyprotect.com
 DOMAIN,securifythis.com
 DOMAIN,securite.01net.com
 DOMAIN,securitetotale.fr
-DOMAIN,security-backoffice.com
 DOMAIN,security-corporation.com.ua
 DOMAIN,security-server-landing-page--009wq.replit.app
 DOMAIN,securityannex.net
@@ -97298,6 +97440,7 @@ DOMAIN,seed.by
 DOMAIN,seedapp-creative.s3.amazonaws.com
 DOMAIN,seedierpotoroo.cfd
 DOMAIN,seedilyspottle.com
+DOMAIN,seeding-alliance.de
 DOMAIN,seedkeeping.com
 DOMAIN,seedpodflattop.qpon
 DOMAIN,seedr.ru
@@ -97364,6 +97507,7 @@ DOMAIN,segurorio.store
 DOMAIN,sehiba.com
 DOMAIN,sehtjv.com
 DOMAIN,seifenbrause.de
+DOMAIN,seikeec.com
 DOMAIN,seinesanisoyl.cyou
 DOMAIN,seineslimpsey.cfd
 DOMAIN,seiningspanged.rest
@@ -97445,7 +97589,6 @@ DOMAIN,semrush.net
 DOMAIN,semuadisini.xyz
 DOMAIN,senatesenatorpublicglobalprod.112.2o7.net
 DOMAIN,senbiaojita.com
-DOMAIN,send-wab-whatsapp.com
 DOMAIN,send2fax.com.102.122.2o7.net
 DOMAIN,sendalswaefu.com
 DOMAIN,senddroid.com
@@ -99458,6 +99601,7 @@ DOMAIN,servicelayer.king.com
 DOMAIN,servicemagic.com.ssl.d2.sc.omtrdc.net
 DOMAIN,servicemanagementexpo.co.uk.ssl.sc.omtrdc.net
 DOMAIN,servicenow.com.data.adobedc.net
+DOMAIN,serviceo.online
 DOMAIN,servicepermisdeconduire.fr
 DOMAIN,services-analytics-112152972940.us-central1.run.app
 DOMAIN,services-prod.nsvcs.net
@@ -99627,7 +99771,6 @@ DOMAIN,sfragimbas.casa
 DOMAIN,sfreetummies.cfd
 DOMAIN,sfrundamoluengine.click
 DOMAIN,sfsrch.com
-DOMAIN,sfuji-office.date
 DOMAIN,sfumhmojnljka.online
 DOMAIN,sfyafvkqzyfaj.online
 DOMAIN,sfzy7hwull.data.adobedc.net
@@ -101131,6 +101274,7 @@ DOMAIN,shinybook.mobi
 DOMAIN,shinydawn.com
 DOMAIN,shinyhair.de
 DOMAIN,shinysail.com
+DOMAIN,shinyseek.it
 DOMAIN,shinyspice.com
 DOMAIN,shinystat.com
 DOMAIN,shinystat.it
@@ -102302,6 +102446,7 @@ DOMAIN,smetrics.redhat.com
 DOMAIN,smetrics.seat-italia.it
 DOMAIN,smetrics.td.com
 DOMAIN,smetrics.td.com.edgekey.net
+DOMAIN,smfads.com
 DOMAIN,smhrkykaujlhe.site
 DOMAIN,smi.expert
 DOMAIN,smi24.kz
@@ -103659,6 +103804,7 @@ DOMAIN,spylog.com
 DOMAIN,spylog.ru
 DOMAIN,spynet2.microsoft.com
 DOMAIN,spynetalt.microsoft.com
+DOMAIN,spyover.com
 DOMAIN,spyrep.com
 DOMAIN,spyrix.com
 DOMAIN,spytech-web.com
@@ -104086,6 +104232,7 @@ DOMAIN,ssp-prod-eastus-nonmutt.trafficmanager.net
 DOMAIN,ssp-service.netaddiction.tech
 DOMAIN,ssp-statistics.dsp.nt.technology
 DOMAIN,ssp-swarm.shinobi.jp
+DOMAIN,ssp-tracker.momento.dev
 DOMAIN,ssp.1nmob.com
 DOMAIN,ssp.disqus.com
 DOMAIN,ssp.emol.com
@@ -104937,7 +105084,6 @@ DOMAIN,sst.lekarna.cz
 DOMAIN,sst.lematin.ch
 DOMAIN,sst.leonardo-hotels.de
 DOMAIN,sst.leonidasbonbons.nl
-DOMAIN,sst.lepona.de
 DOMAIN,sst.lernstudio-barbarossa.de
 DOMAIN,sst.leroymerlin.es
 DOMAIN,sst.leroymerlin.fr
@@ -106233,6 +106379,7 @@ DOMAIN,static.scarabresearch.com
 DOMAIN,static.skimlinks.com
 DOMAIN,static.sojern.com
 DOMAIN,static.subiz.com
+DOMAIN,static.telegraph.co.uk
 DOMAIN,static.terratraf.io
 DOMAIN,static.terrhq.ru
 DOMAIN,static.thefifthera.com
@@ -106781,7 +106928,6 @@ DOMAIN,stats.gouv.mc
 DOMAIN,stats.gov.dm
 DOMAIN,stats.govx.com
 DOMAIN,stats.grafana.org
-DOMAIN,stats.graphylabs.com
 DOMAIN,stats.greennet.org.uk
 DOMAIN,stats.greenparty.org.uk
 DOMAIN,stats.gruporeforma.com
@@ -107487,6 +107633,7 @@ DOMAIN,strategic-analytics.ana-strat-p01.gcp.bestbuy.com
 DOMAIN,strategiccoach.com.102.122.2o7.net
 DOMAIN,strategiesforchroniccare.com.data.adobedc.net
 DOMAIN,strategiesforqualitycare.com.data.adobedc.net
+DOMAIN,strategus.com
 DOMAIN,strategyanalytics.com
 DOMAIN,straum-capitnica.com
 DOMAIN,strawberry-3az3-ps0a.6hfgwx79.workers.dev
@@ -107785,6 +107932,7 @@ DOMAIN,suionesoxims.cfd
 DOMAIN,suisai-global.net.ssl.sc.omtrdc.net
 DOMAIN,suite-trezor.co.com
 DOMAIN,suite.linximpulse.net
+DOMAIN,suite66.com
 DOMAIN,suitlybehindsripal.qpon
 DOMAIN,suivi-matomo.fr
 DOMAIN,suivienlignech.info
@@ -107892,6 +108040,7 @@ DOMAIN,sunshinehealth.com.sc.omtrdc.net
 DOMAIN,sunshinehealth.com.ssl.sc.omtrdc.net
 DOMAIN,sunstarsuissesa.tt.omtrdc.net
 DOMAIN,suntanfiscs.cyou
+DOMAIN,suntcontent.com
 DOMAIN,suntcontent.se
 DOMAIN,suntrappliersshifty.cfd
 DOMAIN,suntrust.com.sc.omtrdc.net
@@ -108027,6 +108176,7 @@ DOMAIN,sureshmehrotra.com
 DOMAIN,suressedirektbank.de.data.adobedc.net
 DOMAIN,surettethrou.qpon
 DOMAIN,suretydom.com
+DOMAIN,sureview.tv
 DOMAIN,surfaceavow.com
 DOMAIN,surfaceprivee.com
 DOMAIN,surfbangles.com
@@ -108985,6 +109135,7 @@ DOMAIN,tagmanager.andata.ru
 DOMAIN,tagmanager.doppelherz.de
 DOMAIN,tagmanager.malteser.de
 DOMAIN,tagmanager.meh.com
+DOMAIN,tagmanager.smartadserver.com.edgesuite.net
 DOMAIN,tagmanager.toast.com
 DOMAIN,tagmanager.yodobashi.com
 DOMAIN,tagocecmqsjch.site
@@ -109172,7 +109323,6 @@ DOMAIN,tags.nab.com.au.greylabeldelivery.com
 DOMAIN,tags.nabtrade.com.au.greylabeldelivery.com
 DOMAIN,tags.nba.com.greylabeldelivery.com
 DOMAIN,tags.netmoms.de.greylabeldelivery.com
-DOMAIN,tags.newdreamglobal.com
 DOMAIN,tags.newscgp.com
 DOMAIN,tags.newzealand.com.greylabeldelivery.com
 DOMAIN,tags.novafm.com.au.greylabeldelivery.com
@@ -111944,6 +112094,7 @@ DOMAIN,tnc0-normal-alisg.tiktokv.com
 DOMAIN,tnc0-normal-my.tiktokv.com
 DOMAIN,tnc0-normal-useast1a.tiktokv.com
 DOMAIN,tnc16-alisg.byteoversea.com
+DOMAIN,tnc16-alisg.isnssdk.com
 DOMAIN,tnc16-normal-no1a.tiktokv.eu
 DOMAIN,tnc16-normal-us-ttp.capcutapi.us
 DOMAIN,tnc16-normal-us-ttp2.capcutapi.us
@@ -111955,6 +112106,7 @@ DOMAIN,tnc16-platform-useast1a.tiktokv.com
 DOMAIN,tnc16-platform-useast2a.tiktokv.com
 DOMAIN,tnc16-sg.hypic.com
 DOMAIN,tnc16-useast1a.byteoversea.com
+DOMAIN,tnc16-useast1a.isnssdk.com
 DOMAIN,tnc19-normal-no1a.tiktokv.eu
 DOMAIN,tnc19-normal-useast5.tiktokv.us
 DOMAIN,tnc19-normal-useast8.tiktokv.us
@@ -112206,6 +112358,7 @@ DOMAIN,top50boutiquehotels.com.data.adobedc.net
 DOMAIN,top50cocktailbars.com.data.adobedc.net
 DOMAIN,top50gastropubs.com.data.adobedc.net
 DOMAIN,top90.ro
+DOMAIN,topadserver.com
 DOMAIN,topadsua.xyz
 DOMAIN,topadvert.ru
 DOMAIN,topalter.org
@@ -112904,7 +113057,6 @@ DOMAIN,track.olx.com.br
 DOMAIN,track.onef.pro
 DOMAIN,track.opentable.com
 DOMAIN,track.opentable.de
-DOMAIN,track.paddlewaver.com
 DOMAIN,track.peavoidud.com
 DOMAIN,track.pexi.nl.edgesuite.net
 DOMAIN,track.pixelfly.io
@@ -113612,6 +113764,7 @@ DOMAIN,trafficanalytics.info
 DOMAIN,trafficbass.com
 DOMAIN,trafficbroker.com
 DOMAIN,trafficbull.goadserver.com
+DOMAIN,trafficcenter.com
 DOMAIN,trafficdevils.club
 DOMAIN,trafficdok.com
 DOMAIN,trafficfabrik.com
@@ -113643,6 +113796,8 @@ DOMAIN,trafficmediaserver.com
 DOMAIN,trafficmoon.com
 DOMAIN,trafficmoose.com
 DOMAIN,trafficmp.com
+DOMAIN,trafficnomads.com
+DOMAIN,trafficox.com
 DOMAIN,trafficpace.com
 DOMAIN,trafficpimps.com
 DOMAIN,trafficregenerator.com
@@ -113868,6 +114023,7 @@ DOMAIN,trezosuite.to
 DOMAIN,trfpossiesmola.cfd
 DOMAIN,trfppaapclyvo.online
 DOMAIN,trfpump.com
+DOMAIN,trg.de
 DOMAIN,trgde.adocean.pl
 DOMAIN,trgjdbjmhnnxn.website
 DOMAIN,tri-table.com
@@ -114943,6 +115099,7 @@ DOMAIN,twsojsbhalcbn.online
 DOMAIN,twu-hwt.org
 DOMAIN,twu68c6fmq.data.adobedc.net
 DOMAIN,twyn.com
+DOMAIN,twyne.io
 DOMAIN,tx-ad.a.yximgs.com
 DOMAIN,tx-kmpaudio.pull.yximgs.com
 DOMAIN,tx-p2p-v2.pull.yximgs.com
@@ -115076,6 +115233,7 @@ DOMAIN,u1sdata.webullfintech.com
 DOMAIN,u299.libelle-lekker.be
 DOMAIN,u2fihgmy0j.data.adobedc.net
 DOMAIN,u2ghc8hfzs.data.adobedc.net
+DOMAIN,u2i5wwueyiwvf1r3owyl.cfd
 DOMAIN,u3.ucweb.com
 DOMAIN,u300.dailybulletin.com
 DOMAIN,u328.forssanlehti.fi
@@ -115831,7 +115989,6 @@ DOMAIN,umami.launcherdg.com
 DOMAIN,umami.layered.work
 DOMAIN,umami.lea-systems.com
 DOMAIN,umami.leekwars.com
-DOMAIN,umami.lg.media
 DOMAIN,umami.lmd.gg
 DOMAIN,umami.lmt-infra.cc
 DOMAIN,umami.lok1.dev
@@ -116671,6 +116828,7 @@ DOMAIN,uprock.com
 DOMAIN,ups.com.sc.omtrdc.net
 DOMAIN,ups.com.ssl.sc.omtrdc.net
 DOMAIN,upsales.com
+DOMAIN,upscale.digital
 DOMAIN,upscri.be
 DOMAIN,upsell.alphwidget.com
 DOMAIN,upseller-analytics.vercel.app
@@ -117694,6 +117852,7 @@ DOMAIN,vconf.f.360.cn
 DOMAIN,vcpi21bg6kmj3ghgkkqf.cfd
 DOMAIN,vcplcahjboitn.website
 DOMAIN,vcppfypvjjowy.site
+DOMAIN,vcs-ads.agency
 DOMAIN,vcs.zijieapi.com
 DOMAIN,vcsobvsytynrv.online
 DOMAIN,vcstar.com.ssl.sc.omtrdc.net
@@ -117847,6 +118006,7 @@ DOMAIN,vendisfunli.com
 DOMAIN,vendoradvocatemelb.com.au
 DOMAIN,vendorsfetuses.com
 DOMAIN,venduncloakident.cyou
+DOMAIN,veneficus.co.uk
 DOMAIN,venenosas.com.br
 DOMAIN,veneriskilldee.com
 DOMAIN,venetianlasvegas.com.data.adobedc.net
@@ -117889,6 +118049,7 @@ DOMAIN,veranivavane.com
 DOMAIN,veranstaltungen.lenggries.de
 DOMAIN,veranstaltungsticket-bahn.de.data.adobedc.net
 DOMAIN,veratsfogn.casa
+DOMAIN,veraviews.com
 DOMAIN,verbaucher-highlights.de
 DOMAIN,verbraucherzentrale-finanzen.org
 DOMAIN,verbsponsor.com
@@ -118218,6 +118379,7 @@ DOMAIN,video-api-ru.heytapmobile.com
 DOMAIN,video-content.gumgum.com
 DOMAIN,video-dsp.pddpic.com
 DOMAIN,video-markt.com
+DOMAIN,video-mech.ru
 DOMAIN,video-outstream.rubiconproject.com
 DOMAIN,video-stats.video.google.com
 DOMAIN,video.112.2o7.net
@@ -118242,6 +118404,7 @@ DOMAIN,videocdnmetrika.com
 DOMAIN,videocdnmetrika21.com
 DOMAIN,videocdnmetrika72.com
 DOMAIN,videocdnshop.com
+DOMAIN,videochart.net
 DOMAIN,videochat.guru
 DOMAIN,videochat.world
 DOMAIN,videococcy.casa
@@ -118414,6 +118577,7 @@ DOMAIN,vilmmnuzwgpnq.site
 DOMAIN,vilytaku.com
 DOMAIN,vimforborn.cyou
 DOMAIN,vimj9zk0kz.data.adobedc.net
+DOMAIN,vimmy.com
 DOMAIN,vimn.com.ssl.sc.omtrdc.net
 DOMAIN,vimond-playerevents.eyevinn-player-analytics-eventsink.auto.prod-se.osaas.io
 DOMAIN,vimvqukyxpaso.site
@@ -118791,6 +118955,7 @@ DOMAIN,vm5hqqbopo.data.adobedc.net
 DOMAIN,vma.mts.ru
 DOMAIN,vmat.gtimg.com
 DOMAIN,vmax-ads.fancode.com
+DOMAIN,vmax.com
 DOMAIN,vmcsatellite.com
 DOMAIN,vmeasuredl.dishaccess.tv
 DOMAIN,vmedmqbfgkcmv.site
@@ -119563,7 +119728,6 @@ DOMAIN,wadzexkuhqini.online
 DOMAIN,wae6ia92lh.data.adobedc.net
 DOMAIN,waeschicote.cfd
 DOMAIN,waetrgruopbe.info
-DOMAIN,wafcmkroqmkwy.space
 DOMAIN,waffingmythism.cyou
 DOMAIN,wafmedia6.com
 DOMAIN,wagatihobble.click
@@ -120077,6 +120241,7 @@ DOMAIN,web3ads.net
 DOMAIN,webaccess-email.com
 DOMAIN,webads.co.nz
 DOMAIN,webads.co.uk
+DOMAIN,webads.es
 DOMAIN,webads.eu
 DOMAIN,webads.mgr.consensu.org.cdn.cloudflare.net
 DOMAIN,webads.nl
@@ -121292,7 +121457,6 @@ DOMAIN,wknd.ai
 DOMAIN,wksaehkexiwue.site
 DOMAIN,wkxoekfewmfur.space
 DOMAIN,wl-analytics.tsp.li
-DOMAIN,wl-pixel.index.digital
 DOMAIN,wl-pixel.sitescout.com
 DOMAIN,wl.aniview.com.edgekey.net
 DOMAIN,wlbsrcojwcrzo.site
@@ -121621,12 +121785,14 @@ DOMAIN,wp.24smi.org
 DOMAIN,wp.hit.gemius.pl
 DOMAIN,wp.services
 DOMAIN,wp3.xyz
+DOMAIN,wp3advesting.com
 DOMAIN,wp3qhtu5.pro
 DOMAIN,wp9rg2rsty.data.adobedc.net
 DOMAIN,wpad.casa
 DOMAIN,wpad.software
 DOMAIN,wpad.top
 DOMAIN,wpadmngr.com
+DOMAIN,wpadvancedads.com
 DOMAIN,wpcu.ca.ssl.sc.omtrdc.net
 DOMAIN,wpdebqdqisagw.site
 DOMAIN,wpdstat.com
@@ -121956,6 +122122,7 @@ DOMAIN,wwopenclick.space
 DOMAIN,wwopenclick.vip
 DOMAIN,wwpiptrvhxuil.online
 DOMAIN,wwpvpbktgoets.space
+DOMAIN,wwsercher.biz
 DOMAIN,wwteam.top
 DOMAIN,wwtucxtfjczpn.site
 DOMAIN,wwukvmgeutahv.website
@@ -122760,6 +122927,7 @@ DOMAIN,xsxkccxdvuxoi.space
 DOMAIN,xt4nv3tseo.data.adobedc.net
 DOMAIN,xt5cdxyquu.data.adobedc.net
 DOMAIN,xtds3.com
+DOMAIN,xtendad.com
 DOMAIN,xtendmedia.com
 DOMAIN,xtianqi.com.cn
 DOMAIN,xtify.com
@@ -122936,6 +123104,7 @@ DOMAIN,yaeby.com
 DOMAIN,yafi.pro
 DOMAIN,yaguamarmo.casa
 DOMAIN,yahkkiogwfxilc.com
+DOMAIN,yaho.com
 DOMAIN,yahoo-match.dotomi.com
 DOMAIN,yahoo.com.cn
 DOMAIN,yahoojagged.com
@@ -123156,6 +123325,7 @@ DOMAIN,yieldmo.com
 DOMAIN,yieldmrm.com
 DOMAIN,yieldoptimizer.com
 DOMAIN,yieldovex.online
+DOMAIN,yieldoz.com
 DOMAIN,yieldscale.com
 DOMAIN,yieldsoftware.com
 DOMAIN,yieldtraffic.com
@@ -123816,6 +123986,7 @@ DOMAIN,zersnty.bond
 DOMAIN,zertifiziert.de
 DOMAIN,zesemen.cz
 DOMAIN,zesty-career.com
+DOMAIN,zesty.market
 DOMAIN,zestybass.com
 DOMAIN,zestybrick.me
 DOMAIN,zestycreek.com
@@ -124076,6 +124247,7 @@ DOMAIN,zoologyfibre.com
 DOMAIN,zoomanalytics.co
 DOMAIN,zoomd.com
 DOMAIN,zoomengage.com
+DOMAIN,zoommediaconnect.com
 DOMAIN,zoommeetingsclassaction.com
 DOMAIN,zoompegs.com
 DOMAIN,zoophys.com
@@ -124162,7 +124334,6 @@ DOMAIN,zsojqvspyb.data.adobedc.net
 DOMAIN,zsp1.ah.nl
 DOMAIN,zsthrkv.bond
 DOMAIN,zsujnaquvmknf.website
-DOMAIN,zsupplyclothingmall.sbs
 DOMAIN,zsvwiiqkwzswu.site
 DOMAIN,zsxhvsthrk.data.adobedc.net
 DOMAIN,zsyoqmtpsguex.website
