@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: crypto
 # Rule Type: all-in-one (rule-set)
-# Total Rules: 66
-# Generated At: 2026-12-24 19:28:09 +0800
+# Total Rules: 67
+# Generated At: 2026-12-25 18:40:54 +0800
 
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,binance.us
 DOMAIN-SUFFIX,binance.vision
 DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,binancecnt.com
+DOMAIN-SUFFIX,binancefuture.com
 DOMAIN-SUFFIX,binanceru.net
 DOMAIN-SUFFIX,binancezh.be
 DOMAIN-SUFFIX,binancezh.biz

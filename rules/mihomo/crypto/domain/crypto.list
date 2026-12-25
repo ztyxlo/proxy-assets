@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: crypto
 # Rule Type: domain
-# Total Rules: 66
-# Generated At: 2026-12-24 19:27:54 +0800
+# Total Rules: 67
+# Generated At: 2026-12-25 18:40:38 +0800
 
 +.binance.cc
 +.binance.charity
@@ -17,6 +17,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.be
 +.binancezh.biz
