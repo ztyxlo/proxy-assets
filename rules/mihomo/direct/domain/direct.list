@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: direct
 # Rule Type: domain
-# Total Rules: 140
-# Generated At: 2026-12-25 18:40:38 +0800
+# Total Rules: 141
+# Generated At: 2026-12-26 01:00:28 +0800
 
 +.1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 +.10.in-addr.arpa
@@ -124,6 +124,7 @@
 +.zte.home
 asusrouter.com
 captive.apple.com
+connectivitycheck.gstatic.com
 dns.msftncsi.com
 instant.arubanetworks.com
 ipv6.msftconnecttest.com

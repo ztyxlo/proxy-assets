@@ -4,6 +4,7 @@
     {
       "domain": [
         "captive.apple.com",
+        "connectivitycheck.gstatic.com",
         "dns.msftncsi.com",
         "ipv6.msftconnecttest.com",
         "time-ios.apple.com",

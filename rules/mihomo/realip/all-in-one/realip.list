@@ -1,10 +1,11 @@
 # Client: mihomo
 # Rule Name: realip
 # Rule Type: all-in-one (classical)
-# Total Rules: 21
-# Generated At: 2026-12-25 18:40:39 +0800
+# Total Rules: 22
+# Generated At: 2026-12-26 01:00:29 +0800
 
 DOMAIN,captive.apple.com
+DOMAIN,connectivitycheck.gstatic.com
 DOMAIN,dns.msftncsi.com
 DOMAIN,ipv6.msftconnecttest.com
 DOMAIN,time-ios.apple.com

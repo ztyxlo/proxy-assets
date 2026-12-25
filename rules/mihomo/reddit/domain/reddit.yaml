@@ -1,0 +1,20 @@
+# Client: mihomo
+# Rule Name: reddit
+# Rule Type: domain
+# Total Rules: 13
+# Generated At: 2026-12-26 01:00:29 +0800
+
+payload:
+  - +.redd.it
+  - +.reddit.app.link
+  - +.reddit.com
+  - +.reddit.map.fastly.net
+  - +.redditblog.com
+  - +.reddithelp.com
+  - +.redditinc.com
+  - +.redditmail.com
+  - +.redditmedia.com
+  - +.redditspace.com
+  - +.redditstatic.com
+  - +.redditstatus.com
+  - +.reddituploads.com

@@ -2,7 +2,7 @@
 # Rule Name: final-cn
 # Rule Type: ipcidr
 # Total Rules: 5404
-# Generated At: 2026-12-25 18:40:39 +0800
+# Generated At: 2026-12-26 01:00:29 +0800
 
 payload:
   - 1.1.8.0/24

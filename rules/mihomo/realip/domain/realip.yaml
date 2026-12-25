@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: realip
 # Rule Type: domain
-# Total Rules: 21
-# Generated At: 2026-12-25 18:40:39 +0800
+# Total Rules: 22
+# Generated At: 2026-12-26 01:00:29 +0800
 
 payload:
   - +.example
@@ -19,6 +19,7 @@ payload:
   - +.service.arpa
   - +.test
   - captive.apple.com
+  - connectivitycheck.gstatic.com
   - dns.msftncsi.com
   - ipv6.msftconnecttest.com
   - time-ios.apple.com

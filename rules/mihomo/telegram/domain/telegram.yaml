@@ -2,7 +2,7 @@
 # Rule Name: telegram
 # Rule Type: domain
 # Total Rules: 21
-# Generated At: 2026-12-25 18:40:42 +0800
+# Generated At: 2026-12-26 01:00:29 +0800
 
 payload:
   - +.cdn-telegram.org

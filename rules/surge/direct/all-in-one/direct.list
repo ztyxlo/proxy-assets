@@ -1,11 +1,12 @@
 # Client: surge
 # Rule Name: direct
 # Rule Type: all-in-one (rule-set)
-# Total Rules: 169
-# Generated At: 2026-12-25 18:40:54 +0800
+# Total Rules: 170
+# Generated At: 2026-12-26 01:00:41 +0800
 
 DOMAIN,asusrouter.com
 DOMAIN,captive.apple.com
+DOMAIN,connectivitycheck.gstatic.com
 DOMAIN,dns.msftncsi.com
 DOMAIN,instant.arubanetworks.com
 DOMAIN,ipv6.msftconnecttest.com
