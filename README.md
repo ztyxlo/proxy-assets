@@ -1,1 +1,1 @@
-# proxy-assets
+# Proxy Assets

@@ -1,4 +1,7 @@
-bypass: {}
+# global-rules:
+#   excludes:
+#     - domain:
+#         - "*"
 
 global:
   includes: {}
@@ -32,6 +35,7 @@ rules:
           - time-ios.apple.com
           - time.apple.com
           - time-macos.apple.com
+          - connectivitycheck.gstatic.com
 
   direct:
     remote:
@@ -47,41 +51,135 @@ rules:
           - time-ios.apple.com
           - time.apple.com
           - time-macos.apple.com
+          - connectivitycheck.gstatic.com
       - process_name:
           - localsend_app.exe
           - qbittorrent.exe
 
-  direct-china: {}
+  direct-cn: {}
 
-  reject:
-    remote:
-      db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini-onlydomains.txt
+  # reject:
+  #   remote:
+  #     db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini.txt
 
-  reject-china:
-    remote:
-      aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
+  # reject-lite:
+  #   domain:
+  #     remote:
+  #       db-light: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light.txt
 
-  united-states: {}
+  # reject-cn:
+  #   remote:
+  #     aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt
+
+  # reject-cn-lite: {}
+
+  entertainment: {}
 
   youtube:
     remote:
       mrd-site-youtube: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/youtube.json
+
+  bilibili:
+    remote:
+      mrd-site-bilibili: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/bilibili.json
+
+  x:
+    remote:
+      mrd-site-x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/x.json
+
+  tiktok:
+    remote:
+      mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/tiktok.json
+
+  reddit:
+    remote:
+      mrd-site-reddit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/reddit.json
+
+  videos: {}
 
   netflix:
     remote:
       mrd-site-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/netflix.json
       mrd-ip-netflix: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/netflix.json
 
+  disney+:
+    remote:
+      mrd-site-disney: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/disney.json
+
+  hbo-max:
+    remote:
+      mrd-site-hbo: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/hbo.json
+
+  prime-video:
+    remote:
+      mrd-site-primevideo: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/primevideo.json
+
+  apple-tv:
+    remote:
+      mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-tvplus.json
+
+  anime: {}
+
+  crunchyroll: {}
+
+  comics:
+    remote:
+      mrd-site-copymanga: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/copymanga.json
+      mrd-site-manhuaren: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/manhuaren.json
+    inline:
+      - domain_suffix:
+          - copy5000.com
+          - soman.com
+          - hisoman.com
+          - mangabz.com
+          - komiic.com
+          - m.g-mh.org
+          - baozimh.org
+          - cloudme.one
+          - tomereader.cc
+          - hipmh.com
+          - hippescans.com
+          - xipmh.com
+          - idxbase.com
+          - hipmh.top
+          - s3file.top
+          - s3imgs.top
+
+  webtoon:
+    remote:
+      mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/naver.json
+      mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/kakao.json
+
+  games: {}
+
+  steam:
+    remote:
+      mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.json
+
+  music: {}
+
   spotify:
     remote:
       mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/spotify.json
 
-  webtoon:
-    inline:
-      - domain_suffix:
-          - webtoons.com
-          - webtoon-phinf.pstatic.net
-          - webtoons-static.pstatic.net
+  apple-music:
+    remote:
+      mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-music.json
+
+  comms: {}
+
+  telegram:
+    remote:
+      mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.json
+      mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.json
+
+  dev: {}
+
+  github:
+    remote:
+      mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.json
+
+  finance: {}
 
   paypal:
     remote:
@@ -96,20 +194,22 @@ rules:
       - domain_suffix:
           - hyperliquid.xyz
 
-  telegram:
+  microsoft-cn:
     remote:
-      mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.json
-      mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.json
+      mrd-site-microsoft@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft@cn.json
+      mrd-site-win-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/win-update.json
 
-  github:
+  apple-cn:
     remote:
-      mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.json
+      mrd-site-apple@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple@cn.json
+      mrd-site-apple-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-update.json
 
-  steam:
-    remote:
-      mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.json
-
-  final-china:
+  final-cn:
     remote:
       mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.json
       mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.json
+
+  final-cn-lite:
+    remote:
+      mrd-lite-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geosite/cn.json
+      mrd-lite-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/cn.json
