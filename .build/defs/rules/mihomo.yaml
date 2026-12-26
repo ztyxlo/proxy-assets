@@ -1,16 +1,10 @@
-# global-rules:
-#   domain:
-#     excludes:
-#       - "*"
-
-global:
-  includes: {}
-  excludes:
-    domain:
+global-rules:
+  domain:
+    excludes:
       - "*"
 
 rules:
-  realip:
+  real-ip:
     domain:
       inline:
         - +.home.arpa
@@ -58,26 +52,30 @@ rules:
         - PROCESS-NAME,localsend_app.exe
         - PROCESS-NAME,qbittorrent.exe
 
-  direct-cn: {}
+  reject:
+    domain:
+      remote:
+        db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini.txt
 
-  # reject:
-  #   domain:
-  #     remote:
-  #       db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini.txt
+  reject-lite:
+    domain:
+      remote:
+        db-light: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light.txt
 
-  # reject-lite:
-  #   domain:
-  #     remote:
-  #       db-light: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light.txt
+  reject-cn:
+    domain:
+      remote:
+        anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-clash.yaml
 
-  # reject-cn:
-  #   domain:
-  #     remote:
-  #       aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-clash.yaml
+  reject-cn-lite:
+    domain:
+      remote:
+        awavenue-ads-rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Only.Ads.yaml
 
-  # reject-cn-lite: {}
-
-  entertainment: {}
+  entertainment:
+    domain:
+      remote:
+        mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list
 
   youtube:
     domain:
@@ -89,20 +87,21 @@ rules:
       remote:
         mrd-site-bilibili: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bilibili.list
 
-  x:
+  bahamut:
+    domain:
+      remote:
+        mrd-site-bahamut: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list
+
+  social:
     domain:
       remote:
         mrd-site-x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list
-
-  tiktok:
-    domain:
-      remote:
-        mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list
-
-  reddit:
-    domain:
-      remote:
+        mrd-site-threads: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/threads.list
+        mrd-site-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.list
         mrd-site-reddit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.list
+    ipcidr:
+      remote:
+        mrd-ip-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list
 
   videos: {}
 
@@ -134,11 +133,13 @@ rules:
       remote:
         mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.list
 
-  anime: {}
+  animation: {}
 
   crunchyroll: {}
 
-  comics:
+  comics: {}
+
+  comics-ex:
     domain:
       remote:
         mrd-site-copymanga: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/copymanga.list
@@ -148,7 +149,11 @@ rules:
         - +.soman.com
         - +.hisoman.com
         - +.mangabz.com
+        - +.xmanhua.com
+        - +.yymanhua.com
+        - +.zaimanhua.com
         - +.komiic.com
+        - +.zerobyw33.com
         - +.m.g-mh.org
         - +.baozimh.org
         - +.cloudme.one
@@ -161,15 +166,17 @@ rules:
         - +.s3file.top
         - +.s3imgs.top
 
-  webtoon:
+  naver-webtoon:
     domain:
       remote:
         mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/naver.list
+
+  kakao-webtoon:
+    domain:
+      remote:
         mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kakao.list
 
-  games: {}
-
-  steam:
+  games:
     domain:
       remote:
         mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
@@ -186,7 +193,10 @@ rules:
       remote:
         mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.list
 
-  comms: {}
+  comms:
+    domain:
+      remote:
+        mrd-site-discord: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.list
 
   telegram:
     domain:
@@ -196,19 +206,26 @@ rules:
       remote:
         mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
 
-  dev: {}
+  ai: {}
 
-  github:
+  dev:
     domain:
       remote:
         mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
 
-  finance: {}
+  finance:
+    domain:
+      remote:
+        mrd-site-wise: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/wise.list
 
   paypal:
     domain:
       remote:
         mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
+
+  markets:
+    domain:
+      inline:
 
   crypto:
     domain:
