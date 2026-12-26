@@ -103,7 +103,10 @@ rules:
       remote:
         mrd-ip-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list
 
-  videos: {}
+  videos:
+    domain:
+      inline:
+        +.letterboxd.com
 
   netflix:
     domain:
@@ -133,11 +136,38 @@ rules:
       remote:
         mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.list
 
-  animation: {}
+  animation:
+    domain:
+      inline:
+        - +.anilist.co
+        - +.myanimelist.net
+
+  animation-ex:
+    domain:
+      remote:
+        mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
+        mrd-site-nyaa: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nyaa.list
+      inline:
+        - +.mgnacg.com
+        - +.mknacg.top
+        - +.jzacg.com
+        - +.mutedm.com
+        - +.zakoway.com
+        - +.mikanani.me
+        - +.fitacg.com
+        - +.acg.rip
+        - +.bangumi.moe
+        - +.share.dmhy.org
+        - +.vcb-s.com
+        - +.bbs.acgrip.com
 
   crunchyroll: {}
 
-  comics: {}
+  comics:
+    domain:
+      inline:
+        - +.mangadex.org
+        - +.mangadex.network
 
   comics-ex:
     domain:
