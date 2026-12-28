@@ -1,0 +1,17 @@
+# Client: mihomo
+# Rule Name: prefer-cn
+# Rule Type: all-in-one (classical)
+# Total Rules: 11
+# Generated At: 2026-12-29 02:27:14 +0800
+
+DOMAIN-SUFFIX,assrt.net
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,douban.fm
+DOMAIN-SUFFIX,doubanio.com
+DOMAIN-SUFFIX,galaxydvd.com
+DOMAIN-SUFFIX,gkxue8.com
+DOMAIN-SUFFIX,nf.video
+DOMAIN-SUFFIX,subhd.me
+DOMAIN-SUFFIX,subhd.one
+DOMAIN-SUFFIX,vipc6.com
+DOMAIN-SUFFIX,yhlxj.com

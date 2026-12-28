@@ -1,0 +1,7 @@
+# Client: surge
+# Rule Name: crunchyroll
+# Rule Type: domain-set
+# Total Rules: 1
+# Generated At: 2026-12-29 02:27:41 +0800
+
+.crunchyroll.com

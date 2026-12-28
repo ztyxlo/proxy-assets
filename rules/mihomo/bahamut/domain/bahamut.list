@@ -1,0 +1,11 @@
+# Client: mihomo
+# Rule Name: bahamut
+# Rule Type: domain
+# Total Rules: 5
+# Generated At: 2026-12-29 02:27:13 +0800
+
++.bahamut.akamaized.net
++.bahamut.com.tw
++.gamer.com.tw
+gamer-cds.cdn.hinet.net
+gamer2-cds.cdn.hinet.net

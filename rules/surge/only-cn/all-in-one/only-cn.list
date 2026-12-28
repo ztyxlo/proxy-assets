@@ -1,0 +1,10 @@
+# Client: surge
+# Rule Name: only-cn
+# Rule Type: all-in-one (rule-set)
+# Total Rules: 4
+# Generated At: 2026-12-29 02:27:41 +0800
+
+DOMAIN-SUFFIX,jzacg.com
+DOMAIN-SUFFIX,mgnacg.com
+DOMAIN-SUFFIX,mknacg.top
+DOMAIN-SUFFIX,srtku.com

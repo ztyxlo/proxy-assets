@@ -1,0 +1,13 @@
+# Client: surge
+# Rule Name: markets
+# Rule Type: domain-set
+# Total Rules: 7
+# Generated At: 2026-12-29 02:27:41 +0800
+
+.bls.gov
+.coinglass.com
+.coinglass.io
+.federalreserve.gov
+.tradingview.com
+.tree.news
+.treeofalpha.com

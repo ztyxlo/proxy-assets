@@ -1,0 +1,14 @@
+# Client: mihomo
+# Rule Name: markets
+# Rule Type: domain
+# Total Rules: 7
+# Generated At: 2026-12-29 02:27:14 +0800
+
+payload:
+  - +.bls.gov
+  - +.coinglass.com
+  - +.coinglass.io
+  - +.federalreserve.gov
+  - +.tradingview.com
+  - +.tree.news
+  - +.treeofalpha.com

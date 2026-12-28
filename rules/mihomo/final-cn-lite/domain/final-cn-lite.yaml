@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: final-cn-lite
 # Rule Type: domain
-# Total Rules: 6855
-# Generated At: 2026-12-26 01:00:29 +0800
+# Total Rules: 6857
+# Generated At: 2026-12-29 02:27:14 +0800
 
 payload:
   - +.00cdn.com
@@ -2568,6 +2568,7 @@ payload:
   - +.geektool.top
   - +.geely.com
   - +.geetest.com
+  - +.geevisit.com
   - +.gei6.com
   - +.geilicdn.com
   - +.gelaiyun.net
@@ -2654,6 +2655,7 @@ payload:
   - +.grzq.com
   - +.gsadds.com
   - +.gseen.com
+  - +.gsensebot.com
   - +.gslbdns.com
   - +.gslbdns.net
   - +.gszq.com
