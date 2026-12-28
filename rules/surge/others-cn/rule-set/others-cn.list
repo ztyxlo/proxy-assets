@@ -2,7 +2,7 @@
 # Rule Name: others-cn
 # Rule Type: rule-set
 # Total Rules: 125
-# Generated At: 2026-12-29 02:27:41 +0800
+# Generated At: 2026-12-29 04:40:35 +0800
 
 IP-CIDR,102.132.112.0/24
 IP-CIDR,102.132.115.0/24

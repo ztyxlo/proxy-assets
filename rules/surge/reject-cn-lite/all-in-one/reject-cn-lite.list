@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: reject-cn-lite
 # Rule Type: all-in-one (rule-set)
-# Total Rules: 674
-# Generated At: 2026-12-29 02:27:41 +0800
+# Total Rules: 676
+# Generated At: 2026-12-29 04:40:35 +0800
 
 DOMAIN-SUFFIX,1500020991.vodplayer.wxamedia.com
 DOMAIN-SUFFIX,1500022744.vodplayer.wxamedia.com
@@ -236,6 +236,7 @@ DOMAIN-SUFFIX,bdad.123pan.cn
 DOMAIN-SUFFIX,bdapi-ads.realmemobile.com
 DOMAIN-SUFFIX,bdapi-in-ads.realmemobile.com
 DOMAIN-SUFFIX,bdapi.ads.oppomobile.com
+DOMAIN-SUFFIX,bdlog.tanx.com
 DOMAIN-SUFFIX,beizi.biz
 DOMAIN-SUFFIX,bgg.baidu.com
 DOMAIN-SUFFIX,bianxian.com
@@ -550,6 +551,7 @@ DOMAIN-SUFFIX,service.vmos.cn
 DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com
 DOMAIN-SUFFIX,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN-SUFFIX,sf6-fe-tos.pglstatp-toutiao.com
+DOMAIN-SUFFIX,sh.jd.com
 DOMAIN-SUFFIX,sigmob.com
 DOMAIN-SUFFIX,skdisplay.jd.com
 DOMAIN-SUFFIX,sl.hpplay.cn

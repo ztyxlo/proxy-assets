@@ -2,7 +2,7 @@
 # Rule Name: final-cn-lite
 # Rule Type: ipcidr
 # Total Rules: 7513
-# Generated At: 2026-12-29 02:27:14 +0800
+# Generated At: 2026-12-29 04:40:07 +0800
 
 payload:
   - 1.0.1.0/24

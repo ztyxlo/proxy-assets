@@ -2,7 +2,7 @@
 # Rule Name: final-cn-lite
 # Rule Type: rule-set
 # Total Rules: 7513
-# Generated At: 2026-12-29 02:27:41 +0800
+# Generated At: 2026-12-29 04:40:35 +0800
 
 IP-CIDR,1.0.1.0/24
 IP-CIDR,1.0.2.0/23

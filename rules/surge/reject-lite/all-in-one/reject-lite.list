@@ -2,7 +2,7 @@
 # Rule Name: reject-lite
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 101123
-# Generated At: 2026-12-29 02:27:41 +0800
+# Generated At: 2026-12-29 04:40:35 +0800
 
 DOMAIN-SUFFIX,0--d.com
 DOMAIN-SUFFIX,0-02.net

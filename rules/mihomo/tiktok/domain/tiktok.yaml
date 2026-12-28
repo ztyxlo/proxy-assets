@@ -2,7 +2,7 @@
 # Rule Name: tiktok
 # Rule Type: domain
 # Total Rules: 40
-# Generated At: 2026-12-29 02:27:21 +0800
+# Generated At: 2026-12-29 04:40:16 +0800
 
 payload:
   - +.analytics.tiktok.com

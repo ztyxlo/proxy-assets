@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: reject-cn-lite
 # Rule Type: all-in-one (classical)
-# Total Rules: 679
-# Generated At: 2026-12-29 02:27:19 +0800
+# Total Rules: 681
+# Generated At: 2026-12-29 04:40:14 +0800
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -232,6 +232,7 @@ DOMAIN,bdad.123pan.cn
 DOMAIN,bdapi-ads.realmemobile.com
 DOMAIN,bdapi-in-ads.realmemobile.com
 DOMAIN,bdapi.ads.oppomobile.com
+DOMAIN,bdlog.tanx.com
 DOMAIN,beizi.biz
 DOMAIN,bgg.baidu.com
 DOMAIN,bianxian.com
@@ -546,6 +547,7 @@ DOMAIN,service.vmos.cn
 DOMAIN,sf16-static.i18n-pglstatp.com
 DOMAIN,sf3-fe-tos.pglstatp-toutiao.com
 DOMAIN,sf6-fe-tos.pglstatp-toutiao.com
+DOMAIN,sh.jd.com
 DOMAIN,sigmob.com
 DOMAIN,skdisplay.jd.com
 DOMAIN,sl.hpplay.cn

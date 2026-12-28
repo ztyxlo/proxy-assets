@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: reject-cn-lite
 # Rule Type: domain
-# Total Rules: 679
-# Generated At: 2026-12-29 02:27:19 +0800
+# Total Rules: 681
+# Generated At: 2026-12-29 04:40:14 +0800
 
 +.1rtb.com
 +.a.market.xiaomi.com
@@ -245,6 +245,7 @@ bdad.123pan.cn
 bdapi-ads.realmemobile.com
 bdapi-in-ads.realmemobile.com
 bdapi.ads.oppomobile.com
+bdlog.tanx.com
 beizi.biz
 bgg.baidu.com
 bianxian.com
@@ -559,6 +560,7 @@ service.vmos.cn
 sf16-static.i18n-pglstatp.com
 sf3-fe-tos.pglstatp-toutiao.com
 sf6-fe-tos.pglstatp-toutiao.com
+sh.jd.com
 sigmob.com
 skdisplay.jd.com
 sl.hpplay.cn
