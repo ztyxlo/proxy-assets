@@ -72,11 +72,6 @@ rules:
       remote:
         awavenue-ads-rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash-Only.Ads.yaml
 
-  entertainment:
-    domain:
-      remote:
-        mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list
-
   youtube:
     domain:
       remote:
@@ -92,21 +87,25 @@ rules:
       remote:
         mrd-site-bahamut: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bahamut.list
 
-  social:
+  tiktok: # cn
+    domain:
+      remote:
+        mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.list
+
+  social: # cn
     domain:
       remote:
         mrd-site-x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list
         mrd-site-threads: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/threads.list
         mrd-site-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.list
         mrd-site-reddit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.list
+        mrd-site-discord: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.list
+        mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+        mrd-site-whatsapp: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/whatsapp.list
     ipcidr:
       remote:
         mrd-ip-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list
-
-  videos:
-    domain:
-      inline:
-        +.letterboxd.com
+        mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
 
   netflix:
     domain:
@@ -131,43 +130,23 @@ rules:
       remote:
         mrd-site-primevideo: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/primevideo.list
 
-  apple-tv:
+  apple-tv: # cn
     domain:
       remote:
         mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-tvplus.list
 
-  animation:
+  crunchyroll:
     domain:
       inline:
-        - +.anilist.co
-        - +.myanimelist.net
-
-  animation-ex:
-    domain:
-      remote:
-        mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
-        mrd-site-nyaa: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nyaa.list
-      inline:
-        - +.mgnacg.com
-        - +.mknacg.top
-        - +.jzacg.com
-        - +.mutefun.cc
-        - +.mutedm.com
-        - +.mutefun.tv
-        - +.zakoway.com
-        - +.mikanani.me
-        - +.fitacg.com
-        - +.acg.rip
-        - +.bangumi.moe
-        - +.share.dmhy.org
-        - +.vcb-s.com
-        - +.bbs.acgrip.com
-
-  crunchyroll: {}
+        +.crunchyroll.com
 
   comics:
     domain:
+      remote:
+        mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/naver.list
+        mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kakao.list
       inline:
+        - +.mangaplus.shueisha.co.jp
         - +.mangadex.org
         - +.mangadex.network
 
@@ -203,12 +182,12 @@ rules:
   naver-webtoon:
     domain:
       remote:
-        mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/naver.list
+        
 
   kakao-webtoon:
     domain:
       remote:
-        mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kakao.list
+
 
   games:
     domain:
@@ -232,13 +211,7 @@ rules:
       remote:
         mrd-site-discord: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.list
 
-  telegram:
-    domain:
-      remote:
-        mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
-    ipcidr:
-      remote:
-        mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
+
 
   ai: {}
 
@@ -282,6 +255,37 @@ rules:
         mrd-site-apple@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.list
         mrd-site-apple-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.list
 
+  proxy-cn:
+    domain:
+      remote:
+        mrd-site-imdb: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/imdb.list
+        mrd-site-tmdb: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tmdb.list
+        mrd-site-1337x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/1337x.list
+        mrd-site-bitig: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/btdig.list
+        mrd-site-nyaa: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nyaa.list
+        mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
+        mrd-site-z-library: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/z-library.list
+        mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
+      inline:
+        - +.letterboxd.com
+        - +.opensubtitles.com
+        - +.opensubtitles.org
+        - +.anilist.co
+        - +.myanimelist.net
+        - +.mutefun.cc
+        - +.mutedm.com
+        - +.mutefun.tv
+        - +.zakoway.com
+        - +.mikanani.me
+        - +.fitacg.com
+        - +.acg.rip
+        - +.bangumi.moe
+        - +.dmhy.org
+        - +.vcb-s.com
+        - +.acgrip.com
+        - +.gutenberg.org
+
+
   final-cn:
     domain:
       remote:
@@ -294,6 +298,19 @@ rules:
     domain:
       remote:
         mrd-lite-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geosite/cn.list
+        mrd-lite-site-douban: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geosite/douban.list
+      inline:
+        - +.galaxydvd.com
+        - +.yhlxj.com
+        - +.nf.video
+        - +.subhd.me
+        - +.subhd.one
+        - +.srtku.com
+        - +.assrt.net
+        - +.mgnacg.com
+        - +.mknacg.top
+        - +.jzacg.com
+
     ipcidr:
       remote:
         mrd-lite-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/cn.list
