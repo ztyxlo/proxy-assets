@@ -143,8 +143,8 @@ generate_rules() {
         while IFS= read -r type; do
           inline=$(yq -r ".rules[\"$rule\"][\"$type\"].inline // [] | .[]" "$def_f")
           excludes=$(yq -r ".rules[\"$rule\"][\"$type\"].excludes // [] | .[]" "$def_f")
-          global_includes=$(yq -r ".global.includes[\"$type\"] // [] | .[]" "$def_f")
-          global_excludes=$(yq -r ".global.excludes[\"$type\"] // [] | .[]" "$def_f")
+          global_includes=$(yq -r ".global-rules[\"$type\"].includes // [] | .[]" "$def_f")
+          global_excludes=$(yq -r ".global-rules[\"$type\"].excludes // [] | .[]" "$def_f")
 
           target_dir="$src_dir/$rule/$type"
 
@@ -159,8 +159,8 @@ generate_rules() {
       sing-box)
         inline=$(yq -o=json ".rules[\"$rule\"].inline // []" "$def_f")
         excludes=$(yq -o=json ".rules[\"$rule\"].excludes // []" "$def_f")
-        global_includes=$(yq -o=json ".global.includes // []" "$def_f")
-        global_excludes=$(yq -o=json ".global.excludes // []" "$def_f")
+        global_includes=$(yq -o=json ".global-rules.includes // []" "$def_f")
+        global_excludes=$(yq -o=json ".global-rules.excludes // []" "$def_f")
 
         target_dir="$src_dir/$rule"
 

@@ -47,8 +47,14 @@ def exclude_text_rules(text_rules: list[str], excludes: list[str]) -> list[str]:
 
   return [rule for rule in text_rules if rule not in exclude_set]
 
+def convert_to_mihomo_domain_rule(rule: str) -> str:
+  if rule.startswith("*."):
+    return f"+.{rule[2:]}"
+
+  return rule
+
 def convert_to_surge_domain_set_rule(rule: str) -> str:
-  if rule.startswith("+."):
+  if rule.startswith(("+.", "*.")):
     return f".{rule[2:]}"
 
   return rule
@@ -172,7 +178,10 @@ def process_text_rules(client: str, src_dir: Path, dst_dir: Path):
       text_rules = exclude_text_rules(text_rules, excludes)
       text_rules.extend(includes)
 
-      if client == "surge":
+      if client == "mihomo" and rule_type == "domain":
+        text_rules = [convert_to_mihomo_domain_rule(rule) for rule in text_rules]
+
+      elif client == "surge":
         if rule_type == "domain-set":
           text_rules = [convert_to_surge_domain_set_rule(rule) for rule in text_rules]
         elif rule_type == "rule-set":

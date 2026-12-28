@@ -1,12 +1,20 @@
 icons:
   brands:
     youtube: https://cdn.worldvectorlogo.com/logos/youtube-icon-8.svg
-    netflix: https://cdn.worldvectorlogo.com/logos/netflix-logo-icon.svg
-    spotify: https://cdn.worldvectorlogo.com/logos/spotify-2.svg
-    webtoon: https://cdn.worldvectorlogo.com/logos/webtoon-logo.svg
-    paypal: https://cdn.worldvectorlogo.com/logos/paypal-4.svg
-    binance: https://cdn.worldvectorlogo.com/logos/binance-logo.svg
+    bilibili: https://cdn.worldvectorlogo.com/logos/bilibili.svg
+    tiktok: https://cdn.worldvectorlogo.com/logos/tiktok-1.svg
     telegram: https://cdn.worldvectorlogo.com/logos/telegram-2019-logo.svg
+    netflix: https://cdn.worldvectorlogo.com/logos/netflix-logo-icon.svg
+    disney+: https://cdn.worldvectorlogo.com/logos/disney--1.svg
+    hbo-max: https://cdn.worldvectorlogo.com/logos/hbo-max-svgrepo-com.svg
+    prime-video: https://cdn.worldvectorlogo.com/logos/prime-video-1.svg
+    apple-tv: https://cdn.worldvectorlogo.com/logos/apple-tv-logo.svg
+    crunchyroll: https://cdn.worldvectorlogo.com/logos/crunchyroll-logo.svg
+    spotify: https://cdn.worldvectorlogo.com/logos/spotify-2.svg
+    apple-music: https://cdn.worldvectorlogo.com/logos/apple-music-icon.svg
+    paypal: https://cdn.worldvectorlogo.com/logos/paypal-4.svg
+    wise: https://cdn.worldvectorlogo.com/logos/wise-1.svg
+    binance: https://cdn.worldvectorlogo.com/logos/binance-logo.svg
 
   flags:
     ch: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ch.svg

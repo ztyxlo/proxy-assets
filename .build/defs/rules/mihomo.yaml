@@ -99,6 +99,9 @@ rules:
     ipcidr:
       remote:
         mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
+    classical:
+      inline:
+        - PROCESS-NAME,Telegram.exe
 
   netflix:
     domain:
@@ -131,12 +134,15 @@ rules:
   crunchyroll:
     domain:
       inline:
-        +.crunchyroll.com
+        - +.crunchyroll.com
 
   spotify:
     domain:
       remote:
         mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+    classical:
+      inline:
+        - PROCESS-NAME,Spotify.exe
 
   apple-music:
     domain:
@@ -165,7 +171,7 @@ rules:
         - +.federalreserve.gov
     classical:
       inline:
-        - PROCESS-NAME,tradingview.exe
+        - PROCESS-NAME,TradingView.exe
 
   crypto:
     domain:
@@ -175,29 +181,40 @@ rules:
         mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huobi.list
       inline:
         - +.hyperliquid.xyz
-        - +.htx.com
     classical:
       inline:
         - PROCESS-NAME,Binance.exe
         - PROCESS-NAME,OKX.exe
 
-  microsoft-cn:
+  only-cn:
     domain:
-      remote:
-        mrd-site-microsoft@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.list
-        mrd-site-win-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-update.list
+      inline:
+        - +.srtku.com
+        - +.mgnacg.com
+        - +.jzacg.com
+        - +.mknacg.top
 
-  apple-cn:
+  prefer-cn:
     domain:
       remote:
-        mrd-site-apple@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.list
-        mrd-site-apple-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.list
+        mrd-site-douban: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/douban.list
+      inline:
+        - +.galaxydvd.com
+        - +.yhlxj.com
+        - +.nf.video
+        - +.subhd.me
+        - +.subhd.one
+        - +.assrt.net
+        - +.vipc6.com
+        - +.gkxue8.com
 
-  proxy-cn:
+  others-cn:
     domain:
       remote:
+        mrd-site-twitch: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/twitch.list
         mrd-site-x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list
         mrd-site-threads: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/threads.list
+        mrd-site-instagram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/instagram.list
         mrd-site-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/facebook.list
         mrd-site-reddit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.list
         mrd-site-discord: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/discord.list
@@ -205,17 +222,31 @@ rules:
         mrd-site-imdb: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/imdb.list
         mrd-site-tmdb: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tmdb.list
         mrd-site-1337x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/1337x.list
-        mrd-site-bitig: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/btdig.list
+        mrd-site-btdig: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/btdig.list
         mrd-site-nyaa: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nyaa.list
         mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
         mrd-site-z-library: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/z-library.list
         mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/naver.list
         mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/kakao.list
+        mrd-site-marvel: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/marvel.list
         mrd-site-copymanga: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/copymanga.list
         mrd-site-manhuaren: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/manhuaren.list
         mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
+        mrd-site-itchio: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/itchio.list
+        mrd-site-protonmail: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/protonmail.list
+        mrd-site-temp-mail: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/temp-mail.list
         mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
-        mrd-site-bangumi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bangumi.list
+        mrd-site-vultr: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/vultr.list
+        mrd-site-hetzner: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/hetzner.list
+        mrd-site-digitalocean: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/digitalocean.list
+        mrd-site-dmit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/dmit.list
+        mrd-site-bandwagonhost: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/bandwagonhost.list
+        mrd-site-internet-archive: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/internet-archive.list
+        mrd-site-wallhaven: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/wallhaven.list
+        mrd-site-pinterest: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/pinterest.list
+        mrd-site-artstation: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/artstation.list
+        mrd-site-deviantart: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/deviantart.list
+        mrd-site-nexitally: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/nexitally.list
       inline:
         - +.letterboxd.com
         - +.opensubtitles.com
@@ -235,6 +266,9 @@ rules:
         - +.acgrip.com
         - +.gutenberg.org
         - +.mangaplus.shueisha.co.jp
+        - +.comic-walker.com
+        - +.marvelcomicsapp.com
+        - +.dcuniverseinfinite.com
         - +.mangadex.org
         - +.mangadex.network
         - +.copy5000.com
@@ -246,22 +280,54 @@ rules:
         - +.zaimanhua.com
         - +.komiic.com
         - +.zerobyw33.com
-        - +.baozimh.org
-        - +.bzmh.org
         - +.m.g-mh.org
         - +.manhuascans.org
+        - +.baozimh.org
+        - +.bzmh.org
         - +.cloudme.one
         - +.tomereader.cc
         - +.hipmh.com
         - +.hippescans.com
-        - +.xipmh.com
-        - +.idxbase.com
         - +.hipmh.top
         - +.s3file.top
         - +.s3imgs.top
+        - +.xipmh.com
+        - +.idxbase.com
+        - +.syosetu.com
+        - +.kakuyomu.jp
+        - +.crazygames.com
+        - +.poki.com
+        - +.mail.tm
+        - +.guerrillamail.com
+        - +.bewild.ai
+        - +.wiki.metacubex.one
+        - +.sing-box.sagernet.org
+        - +.nssurge.com
+        - +.wikipedia.org
+        - +.stackoverflow.co
+        - +.stackoverflow.com
+        - +.statcounter.com
+        - +.distrowatch.com
+        - +.worldbank.org
+        - +.undp.org
+        - +.kuromis.com
+        - +.greasyfork.org
+        - +.sleazyfork.org
     ipcidr:
       remote:
         mrd-ip-facebook: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/facebook.list
+
+  microsoft-cn:
+    domain:
+      remote:
+        mrd-site-microsoft@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft@cn.list
+        mrd-site-win-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/win-update.list
+
+  apple-cn:
+    domain:
+      remote:
+        mrd-site-apple@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple@cn.list
+        mrd-site-apple-update: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-update.list
 
   final-cn:
     domain:
@@ -275,18 +341,6 @@ rules:
     domain:
       remote:
         mrd-lite-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geosite/cn.list
-        mrd-lite-site-douban: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geosite/douban.list
-      inline:
-        - +.galaxydvd.com
-        - +.yhlxj.com
-        - +.nf.video
-        - +.subhd.me
-        - +.subhd.one
-        - +.srtku.com
-        - +.assrt.net
-        - +.mgnacg.com
-        - +.mknacg.top
-        - +.jzacg.com
     ipcidr:
       remote:
         mrd-lite-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo-lite/geoip/cn.list

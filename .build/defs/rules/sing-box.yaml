@@ -1,10 +1,4 @@
-# global-rules:
-#   excludes:
-#     - domain:
-#         - "*"
-
-global:
-  includes: {}
+global-rules:
   excludes:
     - domain:
         - "*"
