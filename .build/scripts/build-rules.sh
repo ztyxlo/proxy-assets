@@ -221,6 +221,9 @@ build_rules() {
   local dst_dir="rules/$client"
 
   install_client "$client"
+
+  rm -rf -- "$src_dir" "$dst_dir"
+
   init_rules_dir "$client" "$def_f"
   download_rules "$client" "$def_f" "$src_dir"
   generate_rules "$client" "$def_f" "$src_dir"
