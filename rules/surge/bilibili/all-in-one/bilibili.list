@@ -2,7 +2,7 @@
 # Rule Name: bilibili
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 53
-# Generated At: 2026-12-30 00:10:20 +0800
+# Generated At: 2026-12-30 00:20:04 +0800
 
 DOMAIN,upos-hz-mirrorakam.akamaized.net
 DOMAIN-SUFFIX,acg.tv

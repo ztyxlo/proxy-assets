@@ -2,7 +2,7 @@
 # Rule Name: direct
 # Rule Type: rule-set
 # Total Rules: 28
-# Generated At: 2026-12-30 00:10:20 +0800
+# Generated At: 2026-12-30 00:20:04 +0800
 
 IP-CIDR,0.0.0.0/8
 IP-CIDR,10.0.0.0/8
