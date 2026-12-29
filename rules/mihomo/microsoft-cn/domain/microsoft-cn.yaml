@@ -2,7 +2,7 @@
 # Rule Name: microsoft-cn
 # Rule Type: domain
 # Total Rules: 552
-# Generated At: 2026-12-30 00:19:44 +0800
+# Generated At: 2026-12-30 01:47:13 +0800
 
 payload:
   - +.21vbc.com

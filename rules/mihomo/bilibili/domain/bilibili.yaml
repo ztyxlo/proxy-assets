@@ -2,7 +2,7 @@
 # Rule Name: bilibili
 # Rule Type: domain
 # Total Rules: 53
-# Generated At: 2026-12-30 00:19:43 +0800
+# Generated At: 2026-12-30 01:47:12 +0800
 
 payload:
   - +.acg.tv
