@@ -50,24 +50,22 @@ rules:
           - localsend_app.exe
           - qbittorrent.exe
 
-  direct-cn: {}
+  reject:
+    remote:
+      db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini.txt
 
-  # reject:
-  #   remote:
-  #     db-pro-mini: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.mini.txt
+  reject-lite:
+    domain:
+      remote:
+        db-light: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light.txt
 
-  # reject-lite:
-  #   domain:
-  #     remote:
-  #       db-light: https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/light.txt
+  reject-cn:
+    remote:
+      anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt
 
-  # reject-cn:
-  #   remote:
-  #     aa-anti-ad: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt
-
-  # reject-cn-lite: {}
-
-  entertainment: {}
+  reject-cn-lite:
+    remote:
+      awavenue-ads-rule: https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Singbox-Only.Ads.json
 
   youtube:
     remote:
@@ -77,19 +75,9 @@ rules:
     remote:
       mrd-site-bilibili: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/bilibili.json
 
-  x:
+  bahamut:
     remote:
-      mrd-site-x: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/x.json
-
-  tiktok:
-    remote:
-      mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/tiktok.json
-
-  reddit:
-    remote:
-      mrd-site-reddit: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/reddit.json
-
-  videos: {}
+      mrd-site-bahamut: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/bahamut.json
 
   netflix:
     remote:
@@ -108,85 +96,35 @@ rules:
     remote:
       mrd-site-primevideo: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/primevideo.json
 
-  apple-tv:
-    remote:
-      mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-tvplus.json
-
-  anime: {}
-
-  crunchyroll: {}
-
-  comics:
-    remote:
-      mrd-site-copymanga: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/copymanga.json
-      mrd-site-manhuaren: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/manhuaren.json
+  crunchyroll:
     inline:
       - domain_suffix:
-          - copy5000.com
-          - soman.com
-          - hisoman.com
-          - mangabz.com
-          - komiic.com
-          - m.g-mh.org
-          - baozimh.org
-          - cloudme.one
-          - tomereader.cc
-          - hipmh.com
-          - hippescans.com
-          - xipmh.com
-          - idxbase.com
-          - hipmh.top
-          - s3file.top
-          - s3imgs.top
-
-  webtoon:
-    remote:
-      mrd-site-naver: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/naver.json
-      mrd-site-kakao: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/kakao.json
-
-  games: {}
-
-  steam:
-    remote:
-      mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.json
-
-  music: {}
+          - crunchyroll.com
 
   spotify:
     remote:
       mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/spotify.json
 
-  apple-music:
+  paypal:
     remote:
-      mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-music.json
+      mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/paypal.json
 
-  comms: {}
+  tiktok:
+    remote:
+      mrd-site-tiktok: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/tiktok.json
 
   telegram:
     remote:
       mrd-site-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/telegram.json
       mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/telegram.json
 
-  dev: {}
-
-  github:
+  apple-tv:
     remote:
-      mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.json
+      mrd-site-apple-tvplus: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-tvplus.json
 
-  finance: {}
-
-  paypal:
+  apple-music:
     remote:
-      mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/paypal.json
-
-  crypto:
-    remote:
-      mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/binance.json
-      mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/okx.json
-      mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/huobi.json
-    inline:
-      - domain_suffix:
-          - hyperliquid.xyz
+      mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-music.json
 
   microsoft-cn:
     remote:

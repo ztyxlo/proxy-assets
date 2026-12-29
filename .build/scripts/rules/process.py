@@ -221,15 +221,33 @@ def extract_json_rules(rule_dir: Path) -> list[dict[str, Any]]:
       continue
 
     if rule_f.suffix == ".txt":
-      with rule_f.open("r", encoding="utf-8") as f:
-        rules = [
-          line.strip()
-          for line in f
-          if line.strip() and not line.lstrip().startswith("#")
-        ]
+      domains = []
+      domain_suffixes = []
 
-      if rules:
-        json_rules.append({"domain": rules})
+      with rule_f.open("r", encoding="utf-8") as f:
+        for line in f:
+          domain = line.strip()
+
+          if not domain or domain.startswith("#"):
+            continue
+
+          if domain.startswith("*."):
+            domain_suffixes.append(domain[2:])
+          elif domain.startswith("."):
+            domain_suffixes.append(domain[1:])
+          else:
+            domains.append(domain)
+
+      rule = {}
+
+      if domains:
+        rule["domain"] = domains
+
+      if domain_suffixes:
+        rule["domain_suffix"] = domain_suffixes
+
+      if rule:
+        json_rules.append(rule)
 
       continue
 

@@ -1,34 +1,26 @@
 icons:
   brands:
-    youtube: https://cdn.worldvectorlogo.com/logos/youtube-icon-8.svg
-    bilibili: https://cdn.worldvectorlogo.com/logos/bilibili.svg
+    youtube: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/youtube.svg
+    bilibili: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/bilibili.svg
+    bahamut: https://i2.bahamut.com.tw/favicon.svg
+    netflix: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/netflix.svg
+    disney+: https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/disney-plus.svg
+    hbo-max: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/hbo-max-light.svg
+    prime-video: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/amazon-prime-video.svg
+    crunchyroll: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/crunchyroll.svg
+    spotify: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/spotify.svg
+    paypal: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/paypal.svg
     tiktok: https://cdn.worldvectorlogo.com/logos/tiktok-1.svg
-    telegram: https://cdn.worldvectorlogo.com/logos/telegram-2019-logo.svg
-    netflix: https://cdn.worldvectorlogo.com/logos/netflix-logo-icon.svg
-    disney+: https://cdn.worldvectorlogo.com/logos/disney--1.svg
-    hbo-max: https://cdn.worldvectorlogo.com/logos/hbo-max-svgrepo-com.svg
-    apple-tv: https://cdn.worldvectorlogo.com/logos/apple-tv-logo.svg
-    crunchyroll: https://cdn.worldvectorlogo.com/logos/crunchyroll-logo.svg
-    spotify: https://cdn.worldvectorlogo.com/logos/spotify-2.svg
-    apple-music: https://cdn.worldvectorlogo.com/logos/apple-music-icon.svg
-    paypal: https://cdn.worldvectorlogo.com/logos/paypal-4.svg
-    wise: https://cdn.worldvectorlogo.com/logos/wise-1.svg
-    binance: https://cdn.worldvectorlogo.com/logos/binance-logo.svg
+    telegram: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/telegram.svg
+    apple-tv: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/apple-tv-light.svg
+    apple-music: https://cdn.jsdelivr.net/gh/selfhst/icons/svg/apple-music-light.svg
 
   flags:
-    ch: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/ch.svg
-    de: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/de.svg
-    au: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/au.svg
     hk: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/hk.svg
-    nl: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/nl.svg
-    sg: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/sg.svg
-    gb: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/gb.svg
-    us: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg
-    kr: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/kr.svg
-    jp: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/jp.svg
-    fr: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/fr.svg
-    in: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/in.svg
     tw: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/tw.svg
+    jp: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/jp.svg
+    sg: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/sg.svg
+    us: https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/us.svg
 
   misc:
     blue-circle: https://uxwing.com/wp-content/themes/uxwing/download/arts-graphic-shapes/blue-circle-icon.svg
