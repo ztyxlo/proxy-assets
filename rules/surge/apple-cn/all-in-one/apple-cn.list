@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: apple-cn
 # Rule Type: all-in-one (rule-set)
-# Total Rules: 325
-# Generated At: 2026-12-29 04:40:35 +0800
+# Total Rules: 326
+# Generated At: 2026-12-30 00:10:20 +0800
 
 DOMAIN,a1.mzstatic.com
 DOMAIN,a2.mzstatic.com
@@ -78,6 +78,7 @@ DOMAIN,cstat.apple.com
 DOMAIN,cstat.cdn-apple.com
 DOMAIN,dd-cdn.origin-apple.com.akadns.net
 DOMAIN,dejavu.apple.com
+DOMAIN,device-config.pcms.apple.com
 DOMAIN,devimages-cdn.apple.com
 DOMAIN,devstreaming-cdn.apple.com
 DOMAIN,discussionschinese.apple.com

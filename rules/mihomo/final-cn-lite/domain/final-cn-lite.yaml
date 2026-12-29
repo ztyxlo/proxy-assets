@@ -2,7 +2,7 @@
 # Rule Name: final-cn-lite
 # Rule Type: domain
 # Total Rules: 6857
-# Generated At: 2026-12-29 04:40:07 +0800
+# Generated At: 2026-12-30 00:09:56 +0800
 
 payload:
   - +.00cdn.com

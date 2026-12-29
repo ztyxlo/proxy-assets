@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: direct
 # Rule Type: rule-set
-# Total Rules: 29
-# Generated At: 2026-12-29 04:40:35 +0800
+# Total Rules: 28
+# Generated At: 2026-12-30 00:10:20 +0800
 
 IP-CIDR,0.0.0.0/8
 IP-CIDR,10.0.0.0/8
@@ -32,4 +32,3 @@ IP-CIDR6,::/127
 IP-CIDR6,fc00::/7
 IP-CIDR6,fe80::/10
 IP-CIDR6,ff00::/8
-PROCESS-NAME,LocalSend
