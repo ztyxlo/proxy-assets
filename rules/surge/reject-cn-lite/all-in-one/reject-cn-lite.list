@@ -2,7 +2,7 @@
 # Rule Name: reject-cn-lite
 # Rule Type: all-in-one (rule-set)
 # Total Rules: 676
-# Generated At: 2026-12-30 20:14:41 +0800
+# Generated At: 2026-12-30 21:50:07 +0800
 
 DOMAIN-SUFFIX,1500020991.vodplayer.wxamedia.com
 DOMAIN-SUFFIX,1500022744.vodplayer.wxamedia.com
