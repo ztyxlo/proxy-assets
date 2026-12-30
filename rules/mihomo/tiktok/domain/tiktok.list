@@ -1,9 +1,13 @@
 # Client: mihomo
 # Rule Name: tiktok
 # Rule Type: domain
-# Total Rules: 40
-# Generated At: 2026-12-30 01:47:17 +0800
+# Total Rules: 44
+# Generated At: 2026-12-30 16:07:16 +0800
 
++.ads-api.tiktok.com
++.ads-sg.tiktok.com
++.ads.tiktok.com
++.analytics-sg.tiktok.com
 +.analytics.tiktok.com
 +.bytedapm.com
 +.muscdn.com

@@ -1,9 +1,13 @@
 # Client: surge
 # Rule Name: tiktok
 # Rule Type: domain-set
-# Total Rules: 40
-# Generated At: 2026-12-30 01:47:34 +0800
+# Total Rules: 44
+# Generated At: 2026-12-30 16:07:31 +0800
 
+.ads-api.tiktok.com
+.ads-sg.tiktok.com
+.ads.tiktok.com
+.analytics-sg.tiktok.com
 .analytics.tiktok.com
 .bytedapm.com
 .muscdn.com

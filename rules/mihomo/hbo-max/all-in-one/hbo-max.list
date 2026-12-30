@@ -1,9 +1,10 @@
 # Client: mihomo
 # Rule Name: hbo-max
 # Rule Type: all-in-one (classical)
-# Total Rules: 65
-# Generated At: 2026-12-30 01:47:13 +0800
+# Total Rules: 66
+# Generated At: 2026-12-30 16:07:08 +0800
 
+DOMAIN,d1mgq2hv32qvw2.cloudfront.net
 DOMAIN-SUFFIX,beforeigners.com
 DOMAIN-SUFFIX,brightline.tv
 DOMAIN-SUFFIX,cinemax.com

@@ -2,7 +2,7 @@
 # Rule Name: real-ip
 # Rule Type: domain
 # Total Rules: 22
-# Generated At: 2026-12-30 01:47:13 +0800
+# Generated At: 2026-12-30 16:07:08 +0800
 
 payload:
   - +.example
