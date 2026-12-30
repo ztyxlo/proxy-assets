@@ -126,6 +126,14 @@ rules:
     remote:
       mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/apple-music.json
 
+  steam:
+    remote:
+      mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/steam.json
+
+  github:
+    remote:
+      mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/github.json
+
   microsoft-cn:
     remote:
       mrd-site-microsoft@cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/microsoft@cn.json

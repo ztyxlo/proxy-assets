@@ -118,6 +118,16 @@ rules:
       remote:
         mrd-site-apple-music: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-music.list
 
+  steam:
+    domain-set:
+      remote:
+        mrd-site-steam: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/steam.list
+
+  github:
+    domain-set:
+      remote:
+        mrd-site-github: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.list
+
   microsoft-cn:
     domain-set:
       remote:
