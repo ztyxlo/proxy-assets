@@ -149,7 +149,23 @@ rules:
       mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.json
       mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.json
 
+  final-cn-domain:
+    remote:
+      mrd-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geosite/cn.json
+
+  final-cn-ipcidr:
+    remote:
+      mrd-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo/geoip/cn.json
+
   final-cn-lite:
     remote:
       mrd-lite-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geosite/cn.json
+      mrd-lite-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/cn.json
+
+  final-cn-lite-domain:
+    remote:
+      mrd-lite-site-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geosite/cn.json
+
+  final-cn-lite-ipcidr:
+    remote:
       mrd-lite-ip-cn: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/sing/geo-lite/geoip/cn.json
