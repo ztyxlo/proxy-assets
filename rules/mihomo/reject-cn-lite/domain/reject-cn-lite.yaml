@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: reject-cn-lite
 # Rule Type: domain
-# Total Rules: 681
-# Generated At: 2026-12-30 21:49:46 +0800
+# Total Rules: 683
+# Generated At: 2026-12-31 04:26:42 +0800
 
 payload:
   - +.1rtb.com
@@ -569,6 +569,8 @@ payload:
   - smartad.10010.com
   - sms.ads.oppomobile.com
   - ssapi.anythinktech.com
+  - ssp-sdk-api.jiguang.cn
+  - ssp-sdk-status.jiguang.cn
   - ssp.cloooud.com
   - static-s.iqiyi.com
   - static.ads-twitter.com

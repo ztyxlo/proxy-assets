@@ -2,7 +2,7 @@
 # Rule Name: reject-cn
 # Rule Type: domain
 # Total Rules: 107233
-# Generated At: 2026-12-30 21:49:45 +0800
+# Generated At: 2026-12-31 04:26:40 +0800
 
 payload:
   - +.0.myikas.com

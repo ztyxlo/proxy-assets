@@ -1,8 +1,8 @@
 # Client: mihomo
 # Rule Name: reject-cn-lite
 # Rule Type: all-in-one (classical)
-# Total Rules: 681
-# Generated At: 2026-12-30 21:49:46 +0800
+# Total Rules: 683
+# Generated At: 2026-12-31 04:26:42 +0800
 
 DOMAIN,1500020991.vodplayer.wxamedia.com
 DOMAIN,1500022744.vodplayer.wxamedia.com
@@ -555,6 +555,8 @@ DOMAIN,smad.ms.zhangyue.net
 DOMAIN,smartad.10010.com
 DOMAIN,sms.ads.oppomobile.com
 DOMAIN,ssapi.anythinktech.com
+DOMAIN,ssp-sdk-api.jiguang.cn
+DOMAIN,ssp-sdk-status.jiguang.cn
 DOMAIN,ssp.cloooud.com
 DOMAIN,static-s.iqiyi.com
 DOMAIN,static.ads-twitter.com

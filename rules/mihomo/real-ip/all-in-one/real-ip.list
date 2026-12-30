@@ -2,7 +2,7 @@
 # Rule Name: real-ip
 # Rule Type: all-in-one (classical)
 # Total Rules: 22
-# Generated At: 2026-12-30 21:49:41 +0800
+# Generated At: 2026-12-31 04:26:35 +0800
 
 DOMAIN,captive.apple.com
 DOMAIN,connectivitycheck.gstatic.com

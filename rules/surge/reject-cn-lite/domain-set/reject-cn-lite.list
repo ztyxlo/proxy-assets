@@ -1,8 +1,8 @@
 # Client: surge
 # Rule Name: reject-cn-lite
 # Rule Type: domain-set
-# Total Rules: 676
-# Generated At: 2026-12-30 21:50:07 +0800
+# Total Rules: 678
+# Generated At: 2026-12-31 04:27:00 +0800
 
 .1500020991.vodplayer.wxamedia.com
 .1500022744.vodplayer.wxamedia.com
@@ -559,6 +559,8 @@
 .smartad.10010.com
 .sms.ads.oppomobile.com
 .ssapi.anythinktech.com
+.ssp-sdk-api.jiguang.cn
+.ssp-sdk-status.jiguang.cn
 .ssp.cloooud.com
 .static-s.iqiyi.com
 .static.ads-twitter.com
