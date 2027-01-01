@@ -2,7 +2,7 @@
 # Rule Name: reject-cn-lite
 # Rule Type: domain
 # Total Rules: 683
-# Generated At: 2026-12-31 04:26:42 +0800
+# Generated At: 2027-01-02 00:23:38 +0800
 
 payload:
   - +.1rtb.com

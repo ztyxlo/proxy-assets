@@ -34,6 +34,11 @@
         "spotifyjobs.com",
         "tospotify.com"
       ]
+    },
+    {
+      "process_name": [
+        "Spotify.exe"
+      ]
     }
   ]
 }
