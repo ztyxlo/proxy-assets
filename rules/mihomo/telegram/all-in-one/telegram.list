@@ -2,7 +2,7 @@
 # Rule Name: telegram
 # Rule Type: all-in-one (classical)
 # Total Rules: 35
-# Generated At: 2027-01-02 00:23:39 +0800
+# Generated At: 2027-01-02 01:59:19 +0800
 
 DOMAIN-SUFFIX,cdn-telegram.org
 DOMAIN-SUFFIX,comments.app

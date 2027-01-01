@@ -2,7 +2,7 @@
 # Rule Name: hbo-max
 # Rule Type: domain
 # Total Rules: 66
-# Generated At: 2027-01-02 00:23:35 +0800
+# Generated At: 2027-01-02 01:59:11 +0800
 
 payload:
   - +.beforeigners.com

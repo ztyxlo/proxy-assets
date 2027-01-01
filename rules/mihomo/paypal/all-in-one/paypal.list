@@ -2,7 +2,7 @@
 # Rule Name: paypal
 # Rule Type: all-in-one (classical)
 # Total Rules: 245
-# Generated At: 2027-01-02 00:23:35 +0800
+# Generated At: 2027-01-02 01:59:11 +0800
 
 DOMAIN,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,account-paypal.info

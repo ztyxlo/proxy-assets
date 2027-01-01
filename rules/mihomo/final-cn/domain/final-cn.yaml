@@ -2,7 +2,7 @@
 # Rule Name: final-cn
 # Rule Type: domain
 # Total Rules: 108691
-# Generated At: 2027-01-02 00:23:34 +0800
+# Generated At: 2027-01-02 01:59:09 +0800
 
 payload:
   - +.0.zone
