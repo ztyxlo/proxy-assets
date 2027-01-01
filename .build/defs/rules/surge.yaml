@@ -95,6 +95,15 @@ rules:
       remote:
         mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
 
+  crypto:
+    domain-set:
+      remote:
+        mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list
+        mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.list
+        mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huobi.list
+      inline:
+        - .hyperliquid.xyz
+
   tiktok:
     domain-set:
       remote:

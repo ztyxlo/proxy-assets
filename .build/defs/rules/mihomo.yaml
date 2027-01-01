@@ -119,11 +119,27 @@ rules:
     domain:
       remote:
         mrd-site-spotify: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/spotify.list
+    classical:
+      inline:
+        - PROCESS-NAME,Spotify.exe
 
   paypal:
     domain:
       remote:
         mrd-site-paypal: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
+
+  crypto:
+    domain:
+      remote:
+        mrd-site-binance: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/binance.list
+        mrd-site-okx: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/okx.list
+        mrd-site-huobi: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/huobi.list
+      inline:
+        - +.hyperliquid.xyz
+    classical:
+      inline:
+        - PROCESS-NAME,Binance.exe
+        - PROCESS-NAME,OKX.exe
 
   tiktok:
     domain:
@@ -137,6 +153,9 @@ rules:
     ipcidr:
       remote:
         mrd-ip-telegram: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.list
+    classical:
+      inline:
+        - PROCESS-NAME,Telegram.exe
 
   apple-tv:
     domain:
