@@ -2,7 +2,7 @@
 # Rule Name: crypto
 # Rule Type: classical
 # Total Rules: 2
-# Generated At: 2027-01-02 01:59:09 +0800
+# Generated At: 2027-01-03 00:49:25 +0800
 
 PROCESS-NAME,Binance.exe
 PROCESS-NAME,OKX.exe

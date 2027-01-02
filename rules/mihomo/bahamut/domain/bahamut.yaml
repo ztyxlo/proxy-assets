@@ -2,7 +2,7 @@
 # Rule Name: bahamut
 # Rule Type: domain
 # Total Rules: 5
-# Generated At: 2027-01-02 01:59:09 +0800
+# Generated At: 2027-01-03 00:49:25 +0800
 
 payload:
   - +.bahamut.akamaized.net

@@ -2,7 +2,7 @@
 # Rule Name: telegram
 # Rule Type: ipcidr
 # Total Rules: 12
-# Generated At: 2027-01-02 01:59:19 +0800
+# Generated At: 2027-01-03 00:49:33 +0800
 
 payload:
   - 149.154.160.0/20

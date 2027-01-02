@@ -2,7 +2,7 @@
 # Rule Name: direct
 # Rule Type: classical
 # Total Rules: 2
-# Generated At: 2027-01-02 01:59:09 +0800
+# Generated At: 2027-01-03 00:49:25 +0800
 
 PROCESS-NAME,localsend_app.exe
 PROCESS-NAME,qbittorrent.exe
